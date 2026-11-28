@@ -12,6 +12,9 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1710700/
+https://sociedadeativa.github.io/noticias/ebc-1710699/
+https://sociedadeativa.github.io/noticias/ebc-1710698/
 https://sociedadeativa.github.io/noticias/ebc-1710695/
 https://sociedadeativa.github.io/noticias/ebc-1710694/
 https://sociedadeativa.github.io/noticias/ebc-1710692/
@@ -53,9 +56,6 @@ https://sociedadeativa.github.io/noticias/ebc-1710562/
 https://sociedadeativa.github.io/noticias/ebc-1710479/
 https://sociedadeativa.github.io/noticias/ebc-1710547/
 https://sociedadeativa.github.io/noticias/ebc-1710545/
-https://sociedadeativa.github.io/noticias/ebc-1710544/
-https://sociedadeativa.github.io/noticias/ebc-1710543/
-https://sociedadeativa.github.io/noticias/ebc-1710542/
 https://sociedadeativa.github.io/noticias/ibge-48794/
 https://sociedadeativa.github.io/noticias/ibge-48780/
 https://sociedadeativa.github.io/noticias/ibge-48781/
