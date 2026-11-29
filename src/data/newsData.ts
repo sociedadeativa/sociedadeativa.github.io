@@ -5,6 +5,120 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1710693",
+    "title": "Ministério da Segurança é chance de enfrentar crime, diz especialista",
+    "summary": "A criação do Ministério da Segurança Pública é uma oportunidade de enfrentar o crime organizado no país e os estados devem aderir às novas políticas públicas. A avaliação é da diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/ministerio-da-seguranca-e-chance-de-enfrentar-crime-diz-especialista",
+    "publishedAt": "29/11/2026 às 16:00",
+    "category": "Justiça",
+    "ingestedAt": "29/11/2026 às 16:30",
+    "imageUrl": "https://imagens.ebc.com.br/7eMGTgZuqeuNqCVaPT0AVF2A99w=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/22/img_4738.jpg?itok=eO9cdRY9",
+    "imageCaption": "Ministério da Segurança é chance de enfrentar crime, diz especialista",
+    "imageCredit": "Isabela Vieira - Repórter da Agência Brasil",
+    "imageAlt": "Ministério da Segurança é chance de enfrentar crime, diz especialista",
+    "author": "Isabela Vieira - Repórter da Agência Brasil",
+    "tags": [
+      "Justiça",
+      "PEC da Segurança Pública",
+      "instituto fogo cruzado"
+    ],
+    "content": [
+      "A criação do Ministério da Segurança Pública é uma oportunidade de enfrentar o crime organizado no país e os estados devem aderir às novas políticas públicas. A avaliação é da diretora e fundadora do Instituto Fogo Cruzado, Cecília Olliveira.",
+      "A organização não governamental monitora e divulga dados sobre violência armada e crime organizado no Brasil.",
+      "De acordo com Cecília, o novo ministério terá o desafio de coordenar políticas em diálogo com os governos estaduais, de diferentes espectros, e dissipar divergências.",
+      "Para ela, os governadores precisam compreender que as novas políticas nacionais são uma chance de corrigir problemas históricos de cada território e melhorar a vida das pessoas mais atingidas pela violência.",
+      "O tema foi debatido em evento sobre políticas de segurança e justiça, organizado pelo Núcleo de Pesquisa Dara Dados, da Universidade do Rio de Janeiro (Uerj), na capital fluminense, na semana passada.",
+      "A nova pasta da Segurança Pública será criada pelo governo federal no âmbito da PEC da Segurança Pública, que foi aprovada no início de novembro pelo Congresso Nacional .",
+      "Porém, segundo Cecília, algumas atribuições do ministério levantaram críticas de governadores, como Tarcísio de Freitas (Republicanos), de São Paulo, e Jerônimo Rodrigues (PT), da Bahia.",
+      "Na época da tramitação da proposta, as resistências se concentraram no dispositivo que atribuía à União a elaboração do plano nacional de segurança pública e que deverá ser observado pelos estados e Distrito Federal. Essa proposta foi uma das prioridades do atual governo para a área.",
+      "De acordo com Cecília, o plano nacional é uma oportunidade de corrigir problemas antigos no país e aprimorar políticas públicas por meio, por exemplo, da padronização de dados de homicídio e mortes provocadas por agentes do Estado.",
+      "\"O ministério vai determinar quais tipos de informações a gente vai produzir, e teremos, pela primeira vez, a oportunidade de produzir dados de maneira padronizada\", avalia a especialista.",
+      "O combate ao crime organizado é uma das principais metas da PEC, que entra em vigor no fim do mês.",
+      "Cecília também defendeu que a questão racial deve pautar a pasta, uma vez que pretos e pardos, os negros, são as maiores vítimas da violência no país.",
+      "\"Sabemos quem morre, a gente sabe onde morre, então, o novo ministro precisa [de dados] para evitar que isso continue\", disse em referência a pessoas negras periféricas.",
+      "No seminário, Cecília também destacou preocupação com os nomes apontados pela imprensa como favoritos para o cargo de ministro. Na avaliação dela, o perfil deve reunir habilidades políticas e técnicas, uma vez que a articulação com diferentes governadores exigirá construir consensos.",
+      "\"Serão muitos desafios, comandar as polícias, as guardas, tomar decisões com os governadores, mas também oportunidade de fazer direito\", afirmou.",
+      "Para começar a valer, a PEC deve ser promulgada pelo Congresso Nacional, o que deve acontecer nos próximos dias.",
+      "No evento do Dara Dados, palestrantes reforçaram a importância de informações padronizadas para políticas públicas antirracistas, tanto no âmbito do Executivo, quanto do judiciário.",
+      "Uma das estratégias de movimentos da sociedade tem sido acionar os tribunais superiores como forma de garantir direitos constitucionais e, nessa agenda, o Supremo Tribunal Federal (STF) teve papel decisivo, afirmou Juliana Victoriano, pesquisadora e gerente do Instituto Ibirapitanga.",
+      "Ela lembrou que, ao se manifestar a favor, o STF manteve as políticas de ações afirmativas, o decreto que criou procedimentos para regularização de terras quilombolas, e, mais recentemente, impôs limites às operações policiais nas favelas fluminenses, que terminavam com alta letalidade.",
+      "Ao refletir sobre o futuro do órgão, a gestora demonstrou preocupação.",
+      "A defensora pública Lívia Casseres, presente ao evento, pontuou avanços no sistema judiciário nos últimos anos, para reduzir desigualdade e garantir acesso à Justiça , apesar dos desafios de implementação, como o protocolo de julgamento com perspectiva racial na análise de processos.",
+      "\"Saímos daquele gueto, daquela janela aberta para as questões de preconceito e discriminação que existem, de fato, [para] um programa público voltado às políticas de justiça, voltado ao poder judiciário e às suas instituições que precisa ser implementado para a gente avançar\", disse.",
+      "A defensora recordou que até 2018, não tinha sido feito um censo sobre os membros do Judiciário mostrando a ausência de pessoas negras no Poder.",
+      "Por outro lado, Lívia, que é coordenadora de Justiça Étnico-racial na Secretaria Nacional de Políticas sobre Drogas do atual Ministério da Justiça e Segurança Pública, também fez ponderações sobre a necessidade de avanços.",
+      "Ao listar políticas públicas de equidade racial, ela criticou o orçamento restrito nos estados e na União, entre outros desafios institucionais.",
+      "Para o próximo governo, ela avalia a necessidade de incluir a questão racial como um desafio democrático. \"Isso resulta numa sistemática violação de direitos das nossas populações e territórios periféricos, sem resultados para uma sociedade mais segura e para mais cidadania\"."
+    ]
+  },
+  {
+    "id": "ebc-1710749",
+    "title": "PF prende investigado em 11ª fase da Operação Compliance Zero",
+    "summary": "A Polícia Federal cumpriu nesse sábado (28) um mandado de prisão preventiva durante a 11ª fase da Operação Compliance Zero, que investiga suspeitas de fraudes envolvendo o Banco Master.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/pf-prende-investigado-em-11a-fase-da-operacao-compliance-zero",
+    "publishedAt": "29/11/2026 às 15:20",
+    "category": "Justiça",
+    "ingestedAt": "29/11/2026 às 16:30",
+    "imageUrl": "https://imagens.ebc.com.br/jbQaSeMSyFqHt1BTUG4ko3k1VGY=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/780fa474-5854-41f4-9502-dc65d01e640a.jpeg?itok=IkBAd34q",
+    "imageCaption": "PF prende investigado em 11ª fase da Operação Compliance Zero",
+    "imageCredit": "Wellton Máximo - Repórter da Agência Brasil",
+    "imageAlt": "PF prende investigado em 11ª fase da Operação Compliance Zero",
+    "author": "Wellton Máximo - Repórter da Agência Brasil",
+    "tags": [
+      "Justiça",
+      "Polícia Federal",
+      "Operação Compliance Zero",
+      "Banco Master"
+    ],
+    "content": [
+      "A Polícia Federal cumpriu nesse sábado (28) um mandado de prisão preventiva durante a 11ª fase da Operação Compliance Zero, que investiga suspeitas de fraudes envolvendo o Banco Master. A medida foi autorizada pelo presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, após o descumprimento de determinações judiciais impostas ao investigado, que não teve o nome oficialmente divulgado.",
+      "Segundo a PF e o STF, a prisão decorre da violação de medidas cautelares alternativas à prisão que haviam sido estabelecidas pelo Tribunal Regional Federal da 1ª Região (TRF1) em dezembro de 2025.",
+      "A Operação Compliance Zero apura a suposta prática dos crimes de organização criminosa, lavagem de dinheiro e infrações contra o sistema financeiro nacional, no contexto de suspeitas de fraudes envolvendo o Banco Master.",
+      "Em nota, o STF informou que as medidas determinadas pela Corte foram pedidas pela Procuradoria-Geral da República (PGR) e têm caráter estritamente cautelar, com o objetivo de preservar provas e garantir o andamento regular das investigações sobre as irregularidades vinculadas ao banco.",
+      "\"A Presidência do Supremo Tribunal Federal (STF) informa que, no exercício temporário da relatoria dos procedimentos investigatórios relacionados ao Banco Master, foram deferidas algumas medidas cautelares requeridas pela Procuradoria-Geral da República (PGR).\"",
+      "O Banco Master tornou-se alvo de investigações após a identificação de operações financeiras consideradas suspeitas por órgãos de controle e investigação.",
+      "O caso ganhou maior repercussão em 2025, quando o Banco Central decretou a liquidação da instituição financeira. Entre os negócios analisados pelos investigadores está a tentativa de aquisição do Master pelo Banco de Brasília (BRB), operação que passou a integrar o conjunto de apurações sobre movimentações financeiras realizadas pela instituição.",
+      "As suspeitas envolvem possíveis mecanismos de ocultação de recursos, fraudes financeiras e outras irregularidades que podem ter causado impactos ao sistema financeiro nacional.",
+      "Em dezembro de 2025, o ministro Dias Toffoli decidiu levar para o STF os processos relacionados às investigações do Banco Master. Com isso, as decisões envolvendo medidas cautelares e demais providências relativas aos investigados deixaram de tramitar no TRF1.",
+      "Desde então, os desdobramentos do caso passaram a ser conduzidos sob supervisão da Suprema Corte.",
+      "A nova prisão preventiva representa mais um capítulo da Operação Compliance Zero, que chega à sua 11ª fase tendo como principal eixo a apuração de possíveis crimes financeiros ligados às atividades e transações do extinto Banco Master."
+    ]
+  },
+  {
+    "id": "ebc-1710748",
+    "title": "Seleção feminina valoriza empate com Japão no 50º jogo de Arthur Elias",
+    "summary": "A seleção feminina de futebol empatou em 2 a 2 no primeiro de dois amistosos contra o Japão, na casa das adversárias.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/selecao-feminina-valoriza-empate-com-japao-no-50o-jogo-de-arthur-elias",
+    "publishedAt": "29/11/2026 às 14:51",
+    "category": "Esportes",
+    "ingestedAt": "29/11/2026 às 16:30",
+    "imageUrl": "https://imagens.ebc.com.br/UawswC_lss6GnXTfVJsA0AotdE4=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/japao_x_brasil_-_1_-_jogo-14.jpg?itok=kQ_YkOVF",
+    "imageCaption": "Seleção feminina valoriza empate com Japão no 50º jogo de Arthur Elias",
+    "imageCredit": "Lincoln Chaves - Repórter da EBC",
+    "imageAlt": "Seleção feminina valoriza empate com Japão no 50º jogo de Arthur Elias",
+    "author": "Lincoln Chaves - Repórter da EBC",
+    "tags": [
+      "Esportes",
+      "Futebol Feminino",
+      "Brasil"
+    ],
+    "content": [
+      "A seleção feminina de futebol empatou em 2 a 2 no primeiro de dois amistosos contra o Japão, na casa das adversárias. Na madrugada deste domingo (29), pelo horário de Brasília, no Edion Peace Wing, em Hiroshima, as brasileiras ficaram à frente duas vezes, graças a gols contra, mas cederam a igualdade às anfitriãs, no duelo que marcou o 50º jogo do técnico Arthur Elias à frente da Amarelinha.",
+      "O técnico acumula 31 vitórias, sete empates e 12 derrotas no comando do Brasil.",
+      "O confronto opôs duas seleções que estão entre as dez primeiras do ranking da Federação Internacional de Futebol (Fifa). O Japão está em quinto, duas posições à frente das brasileiras. Esse foi o 18º jogo entre os dois países, com sete triunfos para cada lado e agora quatro empates.",
+      "Aos 28 minutos do primeiro tempo, após cobrança de escanteio pela esquerda, a zagueira Lauren cabeceou, e a volante Fuka Nagano desviou para o próprio gol. O empate veio aos 35, com Hinata Miyazawa completando para as redes o cruzamento rasteiro da também meia Momoko Tanikawa pela direita.",
+      "Na etapa final, aos 19, a volante Duda Sampaio cobrou falta, e a goleira Ayaka Yamashita rebateu nos pés da atacante Geyse, que completou de calcanhar. A meia Yui Hasegawa tentou afastar, mas acertou Rion Ishikawa e a bola foi para o gol japonês. Quatro minutos depois, a também zagueira Hana Takahashi entrou na área pela direita, rolou na área, e Miyasawa, de novo, deixou tudo igual.",
+      "\"Acho que fizemos um bom jogo, criamos muitas oportunidades que poderiam ter finalizado em gol. Vamos focar nas coisas que a gente tem que melhorar e nos gols que a gente tomou, mas a preparação segue muito forte e a gente está muito feliz com o trabalho que está sendo feito\", disse a volante Angelina, em declaração ao site oficial da Confederação Brasileira de Futebol (CBF).",
+      "As duas seleções se reencontram no próximo sábado (5), às 3h (horário de Brasília), no JFE Staff Stadium, em Okayama. O duelo será o último da equipe canarinho em 2026."
+    ]
+  },
+  {
     "id": "ebc-1710746",
     "title": "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas",
     "summary": "O jornalista Oswaldo Lopes Filho, ex-presidente da TV Encontro das Águas, morreu neste sábado (28), aos 72 anos, em São Paulo.",
@@ -178,6 +292,37 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     ]
   },
   {
+    "id": "ebc-1710738",
+    "title": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+    "summary": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
+    "publishedAt": "29/11/2026 às 12:07",
+    "category": "Política",
+    "ingestedAt": "29/11/2026 às 14:27",
+    "imageUrl": "https://imagens.ebc.com.br/599Bad8LLgeQdG34HiThLnC8HtI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=EtoBBvcS",
+    "imageCaption": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+    "imageCredit": "Douglas Corrêa - Repórter da Agência Brasil",
+    "imageAlt": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
+    "author": "Douglas Corrêa - Repórter da Agência Brasil",
+    "tags": [
+      "Saúde",
+      "covid-19",
+      "Rio de Janeiro",
+      "Política"
+    ],
+    "content": [
+      "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro.",
+      "Com aumento de casos no estado, a Secretaria de Estado de Saúde (SES-RJ) retomou a divulgação do Panorama Covid, boletim epidemiológico que avalia indicadores da doença, como o número de atendimentos em Unidades de Pronto Atendimento (UPAs) e a taxa de testes positivos.",
+      "De acordo com a secretaria, o número de solicitações de leitos manteve-se estável, o que sugere menor gravidade dos casos.",
+      "“A vacinação é a forma mais eficaz de se proteger contra a covid-19. Observamos que, apesar do aumento na circulação do vírus, as solicitações de leitos para pacientes com covid-19 e os óbitos não têm acompanhado esse ritmo. Para nós, isso significa um padrão de menor gravidade da sublinhagem que circula no estado”, explica a superintendente de Informações Estratégicas de Vigilância em Saúde, Luciane Velasque.",
+      "Durante este ano, a variante Ômicron permaneceu predominante entre as amostras analisadas. A partir do fim de agosto, conforme a secretaria, foi identificada a circulação da sublinhagem MC.10.1.7, que apresentou maior presença nas amostras de setembro e outubro.",
+      "Até o dia 24 de novembro, foram aplicadas 721.950 doses da vacina em todo o estado. Em 2025, foram aplicadas 679.322, conforme dados de vacinação são do Ministério da Saúde.",
+      "O público-alvo é pessoas a partir dos 60 anos, gestantes, puérperas, imunocomprometidas, trabalhadores da saúde, com comorbidade e com deficiência permanente com 12 anos ou mais."
+    ]
+  },
+  {
     "id": "ebc-1710737",
     "title": "Inmet emite alerta de chuvas e risco de alagamentos em 11 estados",
     "summary": "O Instituto Nacional de Meteorologia (Inmet) emitiu neste domingo (29) alertas meteorológicos para diversas regiões do Brasil, indicando risco de chuvas intensas, alagamentos, transbordamentos de rios e deslizamentos de encostas.",
@@ -213,37 +358,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Também é recomendado desligar aparelhos elétricos e, se possível, o quadro geral de energia.",
       "Em situações de emergência, a população deve acionar a Defesa Civil pelo telefone 199 ou o Corpo de Bombeiros pelo telefone 193.",
       "Os alertas meteorológicos são atualizados periodicamente pelo Inmet e podem ser consultados no portal oficial do instituto. Para acompanhar a previsão do tempo e os avisos vigentes, os moradores das áreas afetadas devem monitorar os canais oficiais de meteorologia e defesa civil."
-    ]
-  },
-  {
-    "id": "ebc-1710738",
-    "title": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
-    "summary": "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-11/rio-de-janeiro-registra-mais-de-20-mil-casos-de-covid-19-em-2026",
-    "publishedAt": "29/11/2026 às 12:07",
-    "category": "Política",
-    "ingestedAt": "29/11/2026 às 14:27",
-    "imageUrl": "https://imagens.ebc.com.br/599Bad8LLgeQdG34HiThLnC8HtI=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/10/15/orientacao-da-secretaria-de-saude-e-que-todas-as-175-ubss-facam-a-testagem.-foto-tony-winston-4-2048x1343.jpg?itok=EtoBBvcS",
-    "imageCaption": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
-    "imageCredit": "Douglas Corrêa - Repórter da Agência Brasil",
-    "imageAlt": "Rio de Janeiro registra mais de 20 mil casos de covid-19 em 2026",
-    "author": "Douglas Corrêa - Repórter da Agência Brasil",
-    "tags": [
-      "Saúde",
-      "covid-19",
-      "Rio de Janeiro",
-      "Política"
-    ],
-    "content": [
-      "Do início de 2026 até 27 de novembro, foram registrados 20.196 casos confirmados, 656 internações e 81 óbitos por covid-19 no estado do Rio de Janeiro. Desse total, 2.424 foram registrados na última semana epidemiológica, entre 15 e 21 de novembro.",
-      "Com aumento de casos no estado, a Secretaria de Estado de Saúde (SES-RJ) retomou a divulgação do Panorama Covid, boletim epidemiológico que avalia indicadores da doença, como o número de atendimentos em Unidades de Pronto Atendimento (UPAs) e a taxa de testes positivos.",
-      "De acordo com a secretaria, o número de solicitações de leitos manteve-se estável, o que sugere menor gravidade dos casos.",
-      "“A vacinação é a forma mais eficaz de se proteger contra a covid-19. Observamos que, apesar do aumento na circulação do vírus, as solicitações de leitos para pacientes com covid-19 e os óbitos não têm acompanhado esse ritmo. Para nós, isso significa um padrão de menor gravidade da sublinhagem que circula no estado”, explica a superintendente de Informações Estratégicas de Vigilância em Saúde, Luciane Velasque.",
-      "Durante este ano, a variante Ômicron permaneceu predominante entre as amostras analisadas. A partir do fim de agosto, conforme a secretaria, foi identificada a circulação da sublinhagem MC.10.1.7, que apresentou maior presença nas amostras de setembro e outubro.",
-      "Até o dia 24 de novembro, foram aplicadas 721.950 doses da vacina em todo o estado. Em 2025, foram aplicadas 679.322, conforme dados de vacinação são do Ministério da Saúde.",
-      "O público-alvo é pessoas a partir dos 60 anos, gestantes, puérperas, imunocomprometidas, trabalhadores da saúde, com comorbidade e com deficiência permanente com 12 anos ou mais."
     ]
   },
   {
@@ -1559,83 +1673,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     ]
   },
   {
-    "id": "ebc-1710601",
-    "title": "Mostra no Recife destaca diversidade de filmes de animação africanos",
-    "summary": "No mês da Consciência Negra, Recife recebe neste fim de semana uma mostra especial de curta-metragens de animação de diretores africanos. São dez obras de diferentes países. Entre elas, o filme A Morte de Gandji , do nigeriano Moustapha Alassane, de 1965.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/mostra-no-recife-destaca-diversidade-de-filmes-de-animacao-africanos",
-    "publishedAt": "27/11/2026 às 17:35",
-    "category": "Política",
-    "ingestedAt": "27/11/2026 às 22:47",
-    "imageUrl": "https://imagens.ebc.com.br/lt8TaOL5CN5l3tP4hky35FH5Fio=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/copia-de-filme-amadeo-e-o-hipotetico-mundo-novo-credito-still-gab-felistoque-e-will-prado-224-1920x1038.jpg?itok=SzRC_viY",
-    "imageCaption": "Mostra no Recife destaca diversidade de filmes de animação africanos",
-    "imageCredit": "Iara Balduino - Enviada Especial*",
-    "imageAlt": "Mostra no Recife destaca diversidade de filmes de animação africanos",
-    "author": "Iara Balduino - Enviada Especial*",
-    "tags": [
-      "Cultura",
-      "animação",
-      "filmes de animação",
-      "África",
-      "festival animage"
-    ],
-    "content": [
-      "No mês da Consciência Negra, Recife recebe neste fim de semana uma mostra especial de curta-metragens de animação de diretores africanos. São dez obras de diferentes países.",
-      "Entre elas, o filme A Morte de Gandji , do nigeriano Moustapha Alassane, de 1965. A obra tem quatro minutos de duração e é considerada a primeira animação do continente. Alassane usa sapos para construir uma sátira política, tendo como pano de fundo as jovens nações africanas pós independência.",
-      "A curadora da mostra, Kalor Pacheco, diz que para fazer a seleção, o primeiro passo foi entender o continente e sua multiplicidade de idiomas . “O intuito foi contemplar filmes em contexto de formação, filmes universitários, poder revelar diretores iniciantes”, explica.",
-      "Kalor também disse que outro critério foi não ficar restrita aos principais eixos de produção cinematográfica do continente, como Nigéria e África do Sul.",
-      "O Festival de Annecy, na França, é o principal evento mundial dedicado à animação.",
-      "O diretor-geral do Animage, Antonio “Gutie” Gutierrez, conta que a ideia de uma mostra africana surgiu justamente da percepção de que faltavam produções do continente.",
-      "Fora da mostra especial africana, outros filmes do continente e filmes indígenas aparecem esse ano na mostra competitiva de curta-metragens do Animage. Um deles é Planos (2026), do angolano Jesualdo Mavuna. No ano passado Jesualdo participou da mostra africana com o filme 50 Kwanzas .",
-      "“O nosso desejo é que os filmes de diretores africanos possam disputar as competições e os mercados internacionais, e não fiquem restritos às mostras especiais”, diz Kalor.",
-      "Além da mostra africana, o Animage trouxe este ano a mostra Colômbia, com filmes de diretores do país sulamericano. Há ainda uma mostra de longa-metragens especiais, incluindo As Aventuras do Príncipe Achmed , de Lotte Reiniger, que completa 100 anos em 2026, e Persépolis , da iraniana Marjane Satrapi, que morreu em junho deste ano.",
-      "Outro destaque entre os longas especiais é o brasileiro Amadeo e o Hipotético Mundo Novo , de Brenda Lígia e Edu Felistoque. A obra conta a história de Amadeo, um jovem africano genial que inventou a câmera fotográfica antes dos europeus.",
-      "O filme será exibido amanhã (28) durante o Festival Animage e estreia nas nas salas de cinema comerciais no dia 3 de dezembro.",
-      "Confira a programação completa do Festival",
-      "A cineasta Brenda Lígia, uma das diretoras do filme, e mulher negra, conta que o roteiro de Amadeo e o Hipotético Mundo Novo surgiu de uma reflexão sobre o apagamento histórico de homens e mulheres negras responsáveis por invenções que contribuíram para a humanidade.",
-      "“Na escola nós estudamos a história no negro apenas como vítimas da escravidão e está na hora de a gente mudar esse olhar. Nós construímos e continuamos a construir coisas incríveis”, diz.",
-      "A cineasta também ressalta que o cinema, de animação ou não, precisa ser feito por pessoas com olhares plurais. De acordo com a Agência Nacional do Cinema (Ancine), 94% dos filmes com orçamento público superior a R$5 milhões foram dirigidos por pessoas brancas .",
-      "*A repórter viajou a convite do Festival Animage"
-    ]
-  },
-  {
-    "id": "ebc-1710626",
-    "title": "Enem 2026: resultado de pedidos de reaplicação já está disponível",
-    "summary": "Os inscritos no Exame Nacional do Ensino Médio (Enem) de 2026 que solicitaram a reaplicação de um ou dos dois dias de provas já podem conferir se o pedido foi aceito ou não.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/enem-2026-resultado-de-pedidos-de-reaplicacao-ja-esta-disponivel",
-    "publishedAt": "27/11/2026 às 17:30",
-    "category": "Política",
-    "ingestedAt": "27/11/2026 às 22:47",
-    "imageUrl": "https://imagens.ebc.com.br/NxiXiNzc9YG_RAqbgtsMChGcxak=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/15/pzzb0407.jpg?itok=mPx2lMA5",
-    "imageCaption": "Enem 2026: resultado de pedidos de reaplicação já está disponível",
-    "imageCredit": "Daniella Almeida - Repórter da Agência Brasil",
-    "imageAlt": "Enem 2026: resultado de pedidos de reaplicação já está disponível",
-    "author": "Daniella Almeida - Repórter da Agência Brasil",
-    "tags": [
-      "Educação",
-      "Enem",
-      "Enem 2026",
-      "Inep",
-      "MEC"
-    ],
-    "content": [
-      "Os inscritos no Exame Nacional do Ensino Médio (Enem) de 2026 que solicitaram a reaplicação de um ou dos dois dias de provas já podem conferir se o pedido foi aceito ou não. O Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep) publicou o resultado nesta sexta-feira (27) e os interessados devem conferir as informações na Página do Participante .",
-      "O Enem 2026 ocorreu nos dias 8 e 15 de novembro. Para quem teve a solicitação aprovada pelo Inep, as provas serão reaplicadas nos dias 15 e 16 de dezembro, respectivamente, uma terça-feira e uma quarta-feira.",
-      "No primeiro dia, os candidatos responderão a 45 questões de linguagens (língua portuguesa, literatura, língua estrangeira, artes, educação física e tecnologias da informação e comunicação) e mais 45 itens de ciências humanas (história, geografia, filosofia e sociologia). Também deverão produzir uma redação, com tema diferente do apresentado no dia da aplicação regular. A prova terá a duração de 5 horas e 30 minutos.",
-      "No segundo dia, serão aplicadas em 5 horas, 90 questões objetivas, sendo 45 de matemática e 45 de ciências da natureza (química, física e biologia).",
-      "A reaplicação do exame tem questões diferentes das adotadas nos dois domingos da aplicação regular, mas segue a mesma estrutura de avaliação.",
-      "A elaboração de provas diferentes busca preservar a igualdade de condições entre os participantes e evitar que o conhecimento prévio das questões da aplicação regular represente uma vantagem para quem fará a reaplicação.",
-      "De acordo com o edital do Enem 2026 , podem solicitar a reaplicação somente quem faltou a um ou dois dias de provas do Enem nas seguintes situações:",
-      "Ao todo, o Enem foi aplicado em 1.901 municípios do país, em 14.868 locais de prova.",
-      "No primeiro dia de provas, o MEC registrou a falta de energia em 39 locais de provas: dois no estado do Amapá, um em Minas Gerais e 36 no Rio de Janeiro. No segundo dia, foram contabilizados episódios em 11 locais de aplicação: quatro em Minas Gerais, três na Bahia, dois no Paraná, um no Maranhão e um no Piauí.Os estudantes dessas localidades podem pedir a reaplicação das provas.",
-      "O Enem 2026 registrou 5,05 milhões de inscritos confirmados. O segundo dia registrou taxa de abstenção de 36%, enquanto o primeiro dia marcou 32% de ausências.",
-      "Nos últimos quatro anos, a ausência do segundo dia do Enem ficou entre 30% e 32%. O ministro Barchini credita o aumento à inscrição automática de todos os concluintes do ensino médio público, medida implementada neste ano."
-    ]
-  },
-  {
     "id": "camara-1311429-projeto-preve-protecao-contra-",
     "title": "Projeto prevê proteção contra ofertas abusivas de crédito para idosos",
     "summary": "O texto está em análise na Câmara dos Deputados.",
@@ -1673,43 +1710,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "“O crescimento da população idosa, aliado à rápida digitalização dos serviços financeiros, ampliou a exposição desse público a práticas comerciais altamente invasivas”, diz o deputado.",
       "O projeto, que tramita em caráter conclusivo , será analisado pelas comissões de Defesa dos Direitos da Pessoa Idosa; de Finanças e Tributação; e de Constituição e Justiça e de Cidadania (CCJ) da Câmara. Para virar lei, também precisa ser aprovado pelo Senado.",
       "Saiba mais sobre a tramitação de projetos de lei"
-    ]
-  },
-  {
-    "id": "ebc-1710598",
-    "title": "Lula quer espaço de lazer e atenção para idosos",
-    "summary": "O presidente Luiz Inácio Lula da Silva disse, nesta sexta-feira (27), ter um projeto de criação de espaços de convivência para idosos , onde possam praticar atividades físicas, se entreter com música ou outras formas de lazer, além de terem acesso a atendimento médico.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-quer-espaco-de-lazer-e-atencao-para-idosos",
-    "publishedAt": "27/11/2026 às 16:51",
-    "category": "Política",
-    "ingestedAt": "27/11/2026 às 17:11",
-    "imageUrl": "https://imagens.ebc.com.br/w3Ygs5QWnEYdtjNazJvQV2tKBgk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/55677452205_0a77910366_o.jpg?itok=dWXizHPo",
-    "imageCaption": "Lula quer espaço de lazer e atenção para idosos",
-    "imageCredit": "Marcelo Brandão - Repórter da Agência Brasil*",
-    "imageAlt": "Lula quer espaço de lazer e atenção para idosos",
-    "author": "Marcelo Brandão - Repórter da Agência Brasil*",
-    "tags": [
-      "Política",
-      "Lula",
-      "idosos",
-      "votos"
-    ],
-    "content": [
-      "O presidente Luiz Inácio Lula da Silva disse, nesta sexta-feira (27), ter um projeto de criação de espaços de convivência para idosos , onde possam praticar atividades físicas, se entreter com música ou outras formas de lazer, além de terem acesso a atendimento médico.",
-      "O presidente destacou que não se trata de um asilo, e sim de um lugar para onde possam ir a hora em que quiserem. A ideia seria construir locais assim com apoio das prefeituras.",
-      "Lula esteve no Hospital Universitário Gaffrée e Guinle (HUGG) , no Rio de Janeiro. Lá, ele conheceu as atividades do Renascer, programa de extensão, ensino e pesquisa da Universidade Federal do Estado do Rio de Janeiro (Unirio) dedicado à promoção da saúde e da qualidade de vida da pessoa idosa.",
-      "Além de atendimento médico, os idosos têm aula de teatro, dança, fazem exercícios físicos e, para a memória, participam de grupos de discussão sobre assuntos atuais, além de outras atividades.",
-      "No momento, o programa atende a cerca de 300 idosos, de segunda a sexta. Entre eles estão Leia de Souza da Costa, de 71 anos, e Antônia de Souza Damião, de 75 anos. A primeira chegou ao programa com dores no joelho e descobriu que precisava se exercitar mais.",
-      "\"Vivia em casa, não fazia nada, só cuidava de neto, depois que eu conheci o Renascer, os netos são mamãe e papai que cuidam\", brincou a moradora de Piedade, na zona norte. Ela conta que o projeto traz muita alegria e, quando chega o fim do dia, nenhum dos idosos quer ir para casa.",
-      "Antônia sai de casa às 7h e pega ônibus, trem e metrô, todos dias para chegar ao hospital. O trajeto dura duas horas. \"Só não venho quando meu filho me pede para ficar com minha netinha\", explica a moradora de Magalhães Bastos, na zona oeste. Ela faz várias aulas no programa, mas chegou há dez anos para tratar incontinência urinária. \"Eu era muito tímida, só falo com você agora, porque apendi no teatro.\"",
-      "De acordo com a Unirio, o programa estimula a construção de conhecimentos sobre o processo de envelhecimento, por meio do pensar e agir coletivos, além de praticar a cidadania.",
-      "Lula agradeceu aos idosos que saíram de casa, mesmo com saúde frágil e dificuldade de mobilidade , para votar no segundo turno. O voto dos idosos era tido como importante pela campanha de Lula (PT) para conseguir a virada sobre Flávio Bolsonaro (PL).",
-      "Le assistiu a um vídeo, que também circulou pelas redes sociais, com idosos indo votar no segundo turno mesmo em condições frágeis de saúde. O presidente afirmou que chorou como poucas vezes na vida diante das imagens.",
-      "Mais cedo, também no estado do Rio de Janeiro, Lula visitou estudantes e agradeceu pela mobilização que culminou na vitória de virada nas eleições.",
-      "*Colaborou a repórter Isabela Vieira, do Rio de Janeiro.",
-      "*Matéria atualizada às 18h36 para acréscimo de informações sobre o programa Renascer."
     ]
   },
   {
