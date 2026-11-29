@@ -5,6 +5,73 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1710707",
+    "title": "Palmeiras conquista pela quarta vez a Libertadores da América",
+    "summary": "Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026).",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/palmeiras-conquista-pela-quarta-vez-libertadores-da-america",
+    "publishedAt": "28/11/2026 às 20:09",
+    "category": "Esportes",
+    "ingestedAt": "28/11/2026 às 21:14",
+    "imageUrl": "https://imagens.ebc.com.br/cnczAXNC_njYpdOVmlUNdElrsjM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/palmeiras-libertadores1.jpg?itok=u17pGQe2",
+    "imageCaption": "Palmeiras conquista pela quarta vez a Libertadores da América",
+    "imageCredit": "Rodrigo Pereira Ricardo",
+    "imageAlt": "Palmeiras conquista pela quarta vez a Libertadores da América",
+    "author": "Rodrigo Pereira Ricardo",
+    "tags": [
+      "Esportes",
+      "futebol",
+      "Libertadores",
+      "2026",
+      "Palmeiras"
+    ],
+    "content": [
+      "Com um gol do paraguaio Ramón Sosa, aos 6 minutos do segundo tempo, o Palmeiras superou o Estudiantes de La Plata (Argentina) por 1 a 0 e sagrou-se tetracampeão da Libertadores (1999, 2020, 2021 e 2026).",
+      "A conquista foi comemorada neste sábado (28), no Estádio Centenário, em Montevidéu, no Uruguai. Quem também brilhou na partida foi o goleiro Carlos Miguel, ao fazer defesas decisivas e evitar o empate que levaria a decisão para a prorrogação e, possivelmente, para os pênaltis.",
+      "Com mais esta taça, o técnico português Abel Ferreira chega ao terceiro título do torneio mais importante da América do Sul.",
+      "Na próxima semana, no domingo (6 de dezembro), o Verdão poderá dar nova volta olímpica, já que disputa a final da Copa do Brasil contra o Grêmio, na Arena Mané Garrincha, em Brasília.",
+      "Jogadores do Palmeiras e do Estudiantes disputam a bola na final da Libertadores 2026 - REUTERS/Agustin Marcarian",
+      "Um primeiro tempo de emoções raras. Com mais posse de bola, o Palmeiras teve dificuldade para impor sua superioridade técnica.",
+      "A melhor chance saiu dos pés de Lucas Evangelista, que fez boa jogada individual e acertou a trave após desvio de Marcos Rojo.",
+      "Faltou futebol e sobrou provocação: o árbitro venezuelano Jesús Valenzuela precisou aplicar seis cartões amarelos apenas na etapa inicial, sendo três para palmeirenses (Flaco López, Giay e Carlos Miguel) e três para os argentinos (González Pírez, Tiago Palacios e Marcos Rojo).",
+      "Na volta do intervalo, Abel Ferreira substituiu Piquerez por Arthur, a pedido do próprio lateral. A jogada do gol da vitória nasceu justamente pela esquerda: Marlon Freitas passou para Arthur, que cruzou para a grande área. O colombiano Jhon Arias escorou de cabeça e deu uma bela assistência para o arremate de primeira de Ramón Sosa, sem chances para o goleiro uruguaio Fernando Muslera.",
+      "Em desvantagem, os argentinos foram para cima, mas pararam em Carlos Miguel, que defendeu uma bicicleta de Guido Carrillo e uma cabeçada à queima-roupa de Edwuin Cetré. Mesmo com os acréscimos no fim do segundo tempo, nada foi capaz de conter a festa palmeirense.",
+      "Atletas do Palmeiras comemoram a conquista de mais uma Copa Libertadores após a vitória contra o Estudiantes - REUTERS/Agustin Marcarian"
+    ]
+  },
+  {
+    "id": "ebc-1710703",
+    "title": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+    "summary": "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+    "publishedAt": "28/11/2026 às 16:02",
+    "category": "Política",
+    "ingestedAt": "28/11/2026 às 21:14",
+    "imageUrl": "https://imagens.ebc.com.br/SEelVmF8XBYRkhyth6TEE2BIV9w=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/2026-11-28t102629z_1279784742_rc2xwoadobdn_rtrmadp_3_israel-palestinians-gaza.jpg?itok=UGmlonOI",
+    "imageCaption": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+    "imageCredit": "Emma Farge e Nidal al-Mughrabi - Repórteres da Reuters*",
+    "imageAlt": "Médicos Sem Fronteiras condena ataque que matou 2 funcionários em Gaza",
+    "author": "Emma Farge e Nidal al-Mughrabi - Repórteres da Reuters*",
+    "tags": [
+      "Internacional",
+      "Médicos sem Fronteiras",
+      "condenação",
+      "ataque",
+      "morte"
+    ],
+    "content": [
+      "A organização humanitária Médicos Sem Fronteiras (MSF) manifestou indignação após um ataque com drone israelense ter matado dois de seus funcionários que trabalhavam como guardas do lado de fora de uma clínica médica em Gaza.",
+      "As Forças Armadas de Israel confirmaram o ataque dessa sexta-feira (27), mas afirmaram que os dois funcionários da MSF eram \"terroristas se passando por trabalhadores humanitários\". Não foram apresentadas provas para sustentar essa alegação.",
+      "As Forças Armadas israelenses identificaram os dois como Ahmed Sufyan Muhammad Ali Abu Hasira e Moaz Yousef Alitsbach, membros do grupo islâmico palestino Hamas, afirmando que o último era comandante de uma célula de artilharia.",
+      "O ataque eleva para 17 o número total de funcionários da MSF mortos em Gaza desde que o ataque do Hamas a Israel, em 7 de outubro de 2023, desencadeou uma ofensiva militar no enclave palestino, informou a organização médica em comunicado divulgado durante a madrugada. Os homens estavam desarmados, afirmou a organização.",
+      "Em resposta às alegações de Israel sobre seus funcionários, a MSF denunciou uma \"campanha de difamação\" que, segundo a organização, faz parte de um esforço para desacreditar a instituição e outros grupos humanitários em Gaza.",
+      "* É proibida a reprodução deste conteúdo."
+    ]
+  },
+  {
     "id": "ebc-1710700",
     "title": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
     "summary": "A guarda costeira grega informou, neste sábado (28), que encontrou os corpos de dois migrantes e resgatou 41 na ilha de Gavdos, no Mar Mediterrâneo, além de ter levado cerca de mil outros migrantes de embarcações ao largo de Creta até a costa, em mais de uma dúzia de operações.",
@@ -14,12 +81,16 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     "publishedAt": "28/11/2026 às 15:14",
     "category": "Política",
     "ingestedAt": "28/11/2026 às 16:04",
+    "imageUrl": "https://imagens.ebc.com.br/Wk8tLyPfq5bJtqflU59QDDnQg8Q=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/grecia_encontra_dois_migrantes_mortos_e_resgata_41_perto_de_creta.jpg?itok=GNrKnsBM",
+    "imageCaption": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
+    "imageCredit": "Angeliki Koutantou - Repórter da Reuters*",
+    "imageAlt": "Grécia encontra dois migrantes mortos e resgata 41 perto de Creta",
     "author": "Angeliki Koutantou - Repórter da Reuters*",
     "tags": [
       "Internacional",
       "Grécia",
-      "migrantes",
-      "resgate",
+      "Migrantes",
+      "Resgate",
       "Mediterrâneo"
     ],
     "content": [
@@ -84,13 +155,17 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     "publishedAt": "28/11/2026 às 14:57",
     "category": "Política",
     "ingestedAt": "28/11/2026 às 16:04",
+    "imageUrl": "https://imagens.ebc.com.br/3b7VC8zT_Fli9u2IjIH7LoMpOog=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/08/05/_int1688.jpg?itok=n-MyL7kZ",
+    "imageCaption": "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha",
+    "imageCredit": "Bruno Bocchini - Repórter da Agência Brasil",
+    "imageAlt": "Linha 17-Ouro do Metrô de São Paulo volta a operar após falha",
     "author": "Bruno Bocchini - Repórter da Agência Brasil",
     "tags": [
       "Geral",
-      "Metrô",
+      "metrô",
       "São Paulo",
-      "Paralisação",
-      "Linha 17-Ouro"
+      "paralisação",
+      "linha 17-ouro"
     ],
     "content": [
       "O funcionamento da Linha 17-Ouro do Metrô de São Paulo foi normalizado na tarde deste sábado (28) após uma falha ter parado a circulação dos trens durante toda a manhã. De acordo com a Companhia do Metropolitano de São Paulo, o problema ocorreu entre as 6h15 e as 12h15 devido à queda de energia na subestação elétrica de Campo Belo.",
@@ -1654,41 +1729,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     ]
   },
   {
-    "id": "ebc-1710545",
-    "title": "Lula garante benefícios em novo governo, mas defende revisão",
-    "summary": "O presidente Luiz Inácio Lula da Silva defendeu, nesta sexta-feira (27), uma revisão nos programas sociais do governo federal, porque, segundo ele, pessoas estão recebendo benefícios sem ter direito. Ato de estudantes da UFF deu pontapé em mobilização por virada de Lula.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-garante-beneficios-em-novo-governo-mas-defende-revisao",
-    "publishedAt": "27/11/2026 às 14:01",
-    "category": "Política",
-    "ingestedAt": "27/11/2026 às 15:42",
-    "imageUrl": "https://imagens.ebc.com.br/6Fq2yf5qI-oGF2s4s9JsbPF3QSc=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/27/toms7145_2.jpg?itok=xMIzbmca",
-    "imageCaption": "Lula garante benefícios em novo governo, mas defende revisão",
-    "imageCredit": "Marcelo Brandão - Repórter da Agência Brasil",
-    "imageAlt": "Lula garante benefícios em novo governo, mas defende revisão",
-    "author": "Marcelo Brandão - Repórter da Agência Brasil",
-    "tags": [
-      "Política",
-      "eleições 2026",
-      "Lula",
-      "UFF",
-      "Rio de Janeiro"
-    ],
-    "content": [
-      "O presidente Luiz Inácio Lula da Silva defendeu, nesta sexta-feira (27), uma revisão nos programas sociais do governo federal, porque, segundo ele, pessoas estão recebendo benefícios sem ter direito.",
-      "Segundo o presidente, existe uma cidade do país com mais pescadores declarados do que habitantes.",
-      "“Não é possível permitir as pessoas que não têm direito recebendo, e as pessoas que têm direito não recebem. Isso não é correto.”",
-      "Lula discursou para estudantes em Niterói (RJ) e falou brevemente sobre economia. Defendeu investimento em industrialização para fazer o país crescer e afirmou que o governo deverá ter mais controle sobre os gastos públicos. “O Brasil precisa crescer. E para crescer, não podemos gastar dinheiro à toa, temos que gastar o dinheiro certo.”",
-      "Em seu discurso, ele também garantiu investimento em educação, inclusive em escolas de tempo integral. “A educação continuará intacta”.",
-      "Ontem (26), o Palácio do Planalto confirmou a escolha pelo banqueiro Luiz Carlos Trabuco para comandar o ministério da Fazenda no próximo mandato de Lula, que começa em janeiro.",
-      "Trabuco é um nome muito conhecido no mercado financeiro e atualmente preside o Conselho de Administração do Bradesco. Seu nome foi muito bem recebido pelo setor, que reagiu prontamente.",
-      "Em fala aos estudantes de Niterói, Lula lembrou e agradeceu pelo ato protagonizado pelos estudantes da Universidade Federal Fluminense (UFF) logo no dia seguinte ao resultado do primeiro turno das eleições, quando ficou em segundo lugar, atrás de Flávio Bolsonaro.",
-      "O ato marcou o início do movimento de virada na campanha de Lula, que se confirmaria nas urnas, no segundo turno. “É uma visita de agradecimento à lição que vocês deram ao Brasil.”",
-      "Veja no Repórter Brasil Tarde, da TV Brasil"
-    ]
-  },
-  {
     "id": "ibge-48794",
     "title": "Caicó (RN): IBGE destaca alcance global e oportunidades da CONFEST/CONFEGE 2026 no Seridó potiguar",
     "summary": "O Instituto Brasileiro de Geografia e Estatística (IBGE) realizou nesta quinta-feira (26), no campus da Universidade do Estado do Rio Grande do Norte (UERN), em Caicó, no Seridó potiguar, uma coletiva pública para apresentar a programação.",
@@ -1752,52 +1792,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Notícia",
       "Brasil",
       "Estatísticas"
-    ]
-  },
-  {
-    "id": "ebc-1710315",
-    "title": "Rádio Nacional transmite Fluminense e Cruzeiro pelo Brasileirão",
-    "summary": "As emoções do duelo entre Fluminense e Cruzeiro, válido pela 37ª rodada do Campeonato Brasileiro Série A 2026, ganham transmissão na Rádio Nacional, emissora pública da Empresa Brasil de Comunicação, nesta sexta-feira (27), a partir das 20h.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/radio-nacional-transmite-fluminense-e-cruzeiro-pelo-brasileirao",
-    "publishedAt": "27/11/2026 às 09:02",
-    "category": "Esportes",
-    "ingestedAt": "27/11/2026 às 15:42",
-    "imageUrl": "https://imagens.ebc.com.br/B6v9heR9SUsxpMvxOuzq6WYfb3U=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/fluminensexcruzeiro.jpg?itok=9PK5y-kU",
-    "imageCaption": "Rádio Nacional transmite Fluminense e Cruzeiro pelo Brasileirão",
-    "imageCredit": "Rádio Nacional",
-    "imageAlt": "Rádio Nacional transmite Fluminense e Cruzeiro pelo Brasileirão",
-    "author": "Rádio Nacional",
-    "tags": [
-      "Esportes",
-      "Rádio Nacional",
-      "Fluminense e Cruzeiro",
-      "Brasileirão",
-      "Futebol"
-    ],
-    "content": [
-      "As emoções do duelo entre Fluminense e Cruzeiro, válido pela 37ª rodada do Campeonato Brasileiro Série A 2026, ganham transmissão na Rádio Nacional, emissora pública da Empresa Brasil de Comunicação, nesta sexta-feira (27), a partir das 20h. A bola rola em pleno Maracanã, no Rio de Janeiro (RJ).",
-      "Fluminense (4º) e Cruzeiro (3º) integram o G4 da tabela do campeonato, que é liderada pelo Flamengo e tem o Palmeiras na sequência. O Fluminense vem de uma vitória contra o Mirassol no domingo (22) por 1 a 0. O Cruzeiro também venceu a sua última disputa, contra a Chapecoense no sábado (21), por 2 a 1.",
-      "A transmissão da Rádio Nacional começa com a faixa Show de Bola Nacional e contará com uma equipe completa para levar ao público todas as emoções dos confrontos. A cobertura da partida tem um time de peso na equipe de esportes da emissora: a narração fica por conta de André Luiz Mendes e comentários de Mário Silva. Por fim, Mauricio Costa comanda a reportagem e o plantão de informações.",
-      "A transmissão da partida entra no ar para parte da rede em AM e OC, além da FM no Rio de Janeiro, no Alto Solimões e parceiros da Rede Nacional de Comunicação Pública (RNCP). A Nacional FM nas demais praças segue com o conteúdo musical. O ouvinte pode ficar ligado nas produções preferidas pelo dial, no app Rádios EBC e no site da emissora. Os áudios ainda estão disponíveis em tempo real por streaming nas duas plataformas.",
-      "O Campeonato Brasileiro é a liga brasileira de futebol profissional entre clubes do Brasil, sendo a principal competição futebolística no país. Por meio da disputa, são indicados os representantes brasileiros para a Copa Libertadores da América (junto ao campeão da Copa do Brasil).",
-      "Vinte clubes participam do torneio. No decorrer da temporada, cada time joga duas vezes contra os outros (em um sistema de pontos corridos), uma vez em seu estádio e a outra no de seu adversário, em um total de 38 jogos.",
-      "As equipes recebem três pontos por vitória e um por empate. Os clubes são classificados pelo total de pontos, depois pelo saldo de gols e, em seguida, pelos gols marcados. Em caso de empate entre dois ou mais times, os critérios de desempate são: maior número de vitórias; maior saldo de gols; maior número de gols pró; confronto direto; menor número de cartões vermelhos recebidos; e menor número de cartões amarelos recebidos.",
-      "Esporte que é paixão do povo brasileiro, o futebol é um dos destaques da programação da Rádio Nacional, emissora pública referência em transmissões de partidas no país há décadas. Os jogos das principais competições e as notícias mais importantes têm espaço nas jornadas esportivas diárias.",
-      "Os torcedores podem ficar ligados pelo rádio, site ou streaming para acompanhar as emoções das disputas entre os maiores clubes brasileiros. Antes e depois dos confrontos, o ouvinte se informa sobre a preparação das equipes e a repercussão do placar nas ondas da Nacional. A análise sobre os resultados da rodada ainda ganha janela diária para um rico debate em produções consagradas no radiojornalismo esportivo.",
-      "A equipe da Rádio Nacional reúne craques da crônica esportiva. São produtores, jornalistas e apresentadores que buscam o diferencial da notícia. Além de informar o público nas ondas do rádio, o time também faz bonito na telinha da TV Brasil . Os profissionais fazem o programa Stadium, terça a sexta, às 18h30.",
-      "Sempre ao vivo, as tradicionais produções da emissora pública trazem análises e apurações atualizadas. O esporte tem espaço destacado na programação do canal. O telejornal diário Repórter Brasil, às 12h15 e às 19h, também oferece uma ampla cobertura dos principais resultados do dia.",
-      "Campeonato Brasileiro 2026 Série A – Fluminense X Cruzeiro – sexta-feira (27), a partir das 20h, na Rádio Nacional.",
-      "Rádio Nacional na internet e nas redes sociais",
-      "Site: https://radionacional.ebc.com.br",
-      "Instagram: https://www.instagram.com/radionacionalbr",
-      "Spotify: https://open.spotify.com/user/vpj3k8ogjwf1nkv4nap3tlruv",
-      "YouTube: http://youtube.com/radionacionalbr",
-      "Facebook: https://www.facebook.com/radionacionalbr",
-      "X: https://x.com/radionacionalbr",
-      "Streaming: https://aovivo.ebc.com.br/embed-audio.html?emissora=radio-nacional-do-rio-de-janeiro",
-      "Saiba como sintonizar a Rádio Nacional"
     ]
   },
   {
