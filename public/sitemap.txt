@@ -12,6 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1711426/
+https://sociedadeativa.github.io/noticias/ebc-1711424/
+https://sociedadeativa.github.io/noticias/ebc-1711422/
+https://sociedadeativa.github.io/noticias/ebc-1711421/
 https://sociedadeativa.github.io/noticias/ebc-1711416/
 https://sociedadeativa.github.io/noticias/ebc-1711414/
 https://sociedadeativa.github.io/noticias/ebc-1711410/
@@ -51,10 +55,6 @@ https://sociedadeativa.github.io/noticias/ebc-1711336/
 https://sociedadeativa.github.io/noticias/camara-1326120-lei-cria-dia-nacional-da-music/
 https://sociedadeativa.github.io/noticias/ebc-1711337/
 https://sociedadeativa.github.io/noticias/ebc-1711335/
-https://sociedadeativa.github.io/noticias/camara-1325861-participantes-de-debate-na-cam/
-https://sociedadeativa.github.io/noticias/camara-1326054-comissao-aprova-inclusao-de-pe/
-https://sociedadeativa.github.io/noticias/ebc-1711327/
-https://sociedadeativa.github.io/noticias/ebc-1711329/
 https://sociedadeativa.github.io/noticias/ibge-48865/
 https://sociedadeativa.github.io/noticias/ibge-48859/
 https://sociedadeativa.github.io/noticias/ibge-48858/
