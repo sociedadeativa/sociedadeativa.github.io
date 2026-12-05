@@ -7,7 +7,7 @@ import { B3MarketRankings } from "../types/market";
 export const OFFICIAL_B3_MARKET_DATA: B3MarketRankings = {
   "tradingSession": "04/12/2026",
   "timestamp": "04/12/2026 18:18",
-  "lastSuccessfulUpdate": "05/12/2026, 00:00:29",
+  "lastSuccessfulUpdate": "05/12/2026, 15:33:23",
   "marketStatus": "fechado",
   "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 04/12/2026)",
   "isDelayed": true,
@@ -99,9 +99,9 @@ export const OFFICIAL_B3_MARKET_DATA: B3MarketRankings = {
       "change": -1.1,
       "changePercent": -1.89,
       "formattedChangePercent": "-1,89%",
-      "financialVolume": 711003665,
-      "formattedFinancialVolume": "R$ 711,0 mi",
-      "shareVolume": 12484700,
+      "financialVolume": 710906850,
+      "formattedFinancialVolume": "R$ 710,9 mi",
+      "shareVolume": 12483000,
       "tradingSession": "04/12/2026",
       "timestamp": "04/12/2026 18:05",
       "source": "B3"
