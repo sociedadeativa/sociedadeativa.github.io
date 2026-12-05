@@ -12,6 +12,7 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1711407/
 https://sociedadeativa.github.io/noticias/ebc-1711406/
 https://sociedadeativa.github.io/noticias/ebc-1711404/
 https://sociedadeativa.github.io/noticias/ebc-1711398/
@@ -53,7 +54,6 @@ https://sociedadeativa.github.io/noticias/camara-1325959-comissao-aprova-porte-d
 https://sociedadeativa.github.io/noticias/camara-1325840-governo-e-setor-privado-propoe/
 https://sociedadeativa.github.io/noticias/ebc-1711298/
 https://sociedadeativa.github.io/noticias/ebc-1711295/
-https://sociedadeativa.github.io/noticias/ebc-1711278/
 https://sociedadeativa.github.io/noticias/ibge-48865/
 https://sociedadeativa.github.io/noticias/ibge-48859/
 https://sociedadeativa.github.io/noticias/ibge-48858/

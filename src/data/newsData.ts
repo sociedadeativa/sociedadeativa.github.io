@@ -5,6 +5,52 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1711407",
+    "title": "Governo amplia ações contra queimadas na Região Norte",
+    "summary": "Em meio às queimadas que atingem a Região Norte, o governo federal anunciou uma série de medidas para reforçar o combate aos incêndios florestais e ampliar a assistência às populações afetadas.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/governo-amplia-acoes-contra-queimadas-na-regiao-norte",
+    "publishedAt": "04/12/2026 às 21:33",
+    "category": "Governo",
+    "ingestedAt": "05/12/2026 às 03:22",
+    "imageUrl": "https://imagens.ebc.com.br/1T-kHxRTiYWejknvdlX8FacaIrg=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/22/whatsapp_image_2019-09-16_at_18.34.09_copy.jpg?itok=zrbKQqgt",
+    "imageCaption": "Governo amplia ações contra queimadas na Região Norte",
+    "imageCredit": "Wellton Máximo – Repórter da Agência Brasil",
+    "imageAlt": "Governo amplia ações contra queimadas na Região Norte",
+    "author": "Wellton Máximo – Repórter da Agência Brasil",
+    "tags": [
+      "Meio Ambiente",
+      "queimadas",
+      "incêndios",
+      "Amazônia Legal",
+      "Região Norte"
+    ],
+    "content": [
+      "Em meio às queimadas que atingem a Região Norte, o governo federal anunciou uma série de medidas para reforçar o combate aos incêndios florestais e ampliar a assistência às populações afetadas.",
+      "As ações envolvem investimentos na saúde, contratação de brigadistas, envio de aeronaves, apoio às comunidades indígenas e operações de segurança pública.",
+      "Entre as iniciativas estão a mobilização de equipes de emergência, a distribuição de alimentos e a destinação de recursos para prevenção e combate ao fogo em unidades de conservação da Amazônia Legal.",
+      "Em Santarém (PA), foi inaugurada a Unidade Básica de Saúde (UBS) Ipanema/Cambuquira , construída com investimento federal de R$ 1,9 milhão. A unidade conta com equipes de Saúde da Família e Saúde Bucal, consultórios, sala de vacinação e farmácia básica, incluindo atendimento à população indígena Warao.",
+      "A estrutura integra o Plano Nacional de Adaptação do Setor Saúde às Mudanças Climáticas (AdaptaSUS) e busca ampliar o atendimento à população exposta à fumaça das queimadas.",
+      "Outra medida prevê a mobilização da Força Nacional do SUS e da Secretaria de Saúde Indígena para atender 86 aldeias de Santarém, Belterra e Óbidos, onde vivem 9.961 indígenas.",
+      "Desse total, 3.928 pessoas, distribuídas em 28 aldeias, estão em risco de desassistência. Os atendimentos estão previstos para duas etapas: de 7 a 21 de dezembro e de 5 a 19 de janeiro.",
+      "A operação terá apoio do Distrito Sanitário Especial Indígena (DSEI) Guamá-Tocantins. Quarenta e uma aldeias dependem exclusivamente de transporte aéreo.",
+      "O governo também viabilizou a contratação de 2.038 brigadistas temporários e a aquisição de 2.335 kits de equipamentos de proteção individual (EPIs) para ações no Pará, Amazonas e Amapá .",
+      "No Amapá, o Ibama, por meio do Prevfogo, confirmou o envio de um helicóptero e dois aviões Air Tractor para reforçar o combate aos incêndios em Laranjal do Jari e municípios vizinhos.",
+      "As aeronaves terão funções complementares:",
+      "No Pará, as Forças Armadas também participam da operação com duas aeronaves KC-390 Millennium da Força Aérea Brasileira e um helicóptero do Exército.",
+      "O Fundo Amazônia anunciou R$ 93,8 milhões para fortalecer a prevenção e o combate aos incêndios em 154 unidades de conservação federais da Amazônia Legal.",
+      "Executado pelo Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), o projeto prevê:",
+      "A iniciativa terá duração de 30 meses e abrangerá os nove estados da Amazônia Legal.",
+      "O governo também solicitou o envio de agentes da Força Nacional de Segurança Pública para proteger brigadistas e apoiar ações contra incêndios criminosos.",
+      "No Amapá, foi formalizado pedido à Polícia Federal para investigar a possível origem criminosa das queimadas no sul do estado.",
+      "Entre 2023 e 2026, o apoio federal à segurança pública nos nove estados da Amazônia Legal chegou a aproximadamente R$ 2,4 bilhões. Desse total, R$ 139,8 milhões foram destinados a operações ambientais de prevenção e combate a incêndios e repressão a crimes ambientais.",
+      "Na área humanitária, a Companhia Nacional de Abastecimento (Conab) entregará 2,5 mil cestas de alimentos na região de Santarém. Uma nova remessa está prevista para 10 de dezembro.",
+      "O governo também destinou R$ 53,5 milhões ao Programa de Aquisição de Alimentos (PAA), que apoia agricultores familiares e comunidades tradicionais afetadas por eventos climáticos, além de garantir o acesso da população a alimentos.",
+      "As medidas integram uma mobilização federal que reúne diferentes ministérios e órgãos públicos para enfrentar os incêndios, proteger comunidades vulneráveis e ampliar a capacidade de resposta a emergências ambientais na Região Norte."
+    ]
+  },
+  {
     "id": "ebc-1711406",
     "title": "Vigilante é morto por PM após ser rendido por homem armado em SP",
     "summary": "Um vigilante de uma empresa na capital paulista foi morto por um policial militar (PM) na última quarta-feira (4), após o trabalhador ter sido rendido por um homem armado. O vigilante pode ter sido confundido com o assaltante pelo PM.",
@@ -1512,44 +1558,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Em 2025, houve aumento do Índice de Gini (0,511) em relação a 2024 (0,504). O indicador avalia a desigualdade de renda. O índice vai de 0 a 1 - quanto maior, pior a desigualdade. Isso se deve ao menor crescimento do RDPC nos estratos mais baixos de renda. Na simulação que considera o Gini sem os efeitos de benefícios de programas sociais, o valor foi de 0,547 em 2025, com crescimento em relação a 2024 (0,542).",
       "Segundo o IBGE, num exercício hipotético de cálculo do indicador sem os benefícios de programas sociais, o Índice de Gini seria 7% maior em 2025. Nas regiões Norte e Nordeste, o impacto dessa ausência seria maior, chegando a, respectivamente, 13% e 15,5%.",
       "Matéria ampliada às 11h45, para incluir as taxas de pobreza e extrema pobreza por tópico."
-    ]
-  },
-  {
-    "id": "ebc-1711278",
-    "title": "Estudo mostra avanços da influência do crime organizado na Amazônia",
-    "summary": "O crime organizado vem ampliando sua influência sobre territórios, economias locais e relações sociais na Amazônia Legal. A avaliação consta da quinta edição do Cartografias da Violência na Amazônia 2026, divulgada pelo Fórum Brasileiro de Segurança Pública (FBSP).",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/estudo-mostra-avancos-da-influencia-do-crime-organizado-na-amazonia",
-    "publishedAt": "04/12/2026 às 10:11",
-    "category": "Justiça",
-    "ingestedAt": "04/12/2026 às 16:51",
-    "imageUrl": "https://imagens.ebc.com.br/N-rFBvJe2GRBQS-2QCf_NLYbPnk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/05/12/pf_ti_kayapo_3.jpg?itok=kV0AhUfL",
-    "imageCaption": "Estudo mostra avanços da influência do crime organizado na Amazônia",
-    "imageCredit": "Pedro Peduzzi - Repórter da Agência Brasil",
-    "imageAlt": "Estudo mostra avanços da influência do crime organizado na Amazônia",
-    "author": "Pedro Peduzzi - Repórter da Agência Brasil",
-    "tags": [
-      "Justiça",
-      "Amazônia",
-      "Crime Organizado",
-      "influência",
-      "Estudo"
-    ],
-    "content": [
-      "O crime organizado vem ampliando sua influência sobre territórios, economias locais e relações sociais na Amazônia Legal. A avaliação consta da quinta edição do Cartografias da Violência na Amazônia 2026, divulgada pelo Fórum Brasileiro de Segurança Pública (FBSP). O documento observou a formação de novas formas de governança criminal na região.",
-      "Segundo o estudo, a Amazônia Legal não pode mais ser compreendida apenas como área de passagem das rotas internacionais de drogas, mas como um território estratégico para organizações criminosas ampliarem sua capacidade de acumulação econômica, controle territorial e influência sobre a vida das populações locais.",
-      "O levantamento identificou indícios da presença de facções em 423 dos 773 municípios da Amazônia Legal, o equivalente a 54,7% do total. Nessas localidades vivem cerca de 25 milhões de pessoas, ou 86% da população regional. O número de municípios com presença faccional mais que dobrou desde 2023.",
-      "Para os pesquisadores, a expansão das facções ocorre simultaneamente ao fortalecimento de conexões entre diferentes atividades ilícitas . O relatório aponta articulações entre narcotráfico, garimpo ilegal, exploração de madeira, grilagem de terras, tráfico de pessoas e lavagem de dinheiro, que passam a compartilhar infraestrutura, rotas, financiamento e mecanismos de proteção.",
-      "O Comando Vermelho (CV) foi identificado em 346 municípios da Amazônia Legal e o Primeiro Comando da Capital (PCC), em 120.",
-      "Segundo o estudo, enquanto o CV apresenta maior inserção nos mercados locais de drogas, o PCC tende a priorizar o controle logístico e os circuitos nacionais e internacionais de comercialização. Os autores do levantamento ressaltam que essas diferenças não são absolutas.",
-      "Em 2025, a Amazônia Legal registrou 7.358 mortes violentas intencionais, com taxa de 25,8 por 100 mil habitantes, 35% acima da média nacional. Apesar da redução de 9,2% em relação ao ano anterior, a violência segue mais intensa fora dos grandes centros urbanos.",
-      "O relatório também criou uma classificação para medir a exposição econômica dos municípios ao crime organizado. O levantamento identificou 350 municípios em situação de alta ou extrema exposição, concentrando 43% da população regional e 40% do Produto Interno Bruto (PIB) da Amazônia Legal, equivalente a R$ 417,6 bilhões.",
-      "Os pesquisadores observam que esses valores não representam recursos controlados pelas organizações criminosas, mas a dimensão da economia localizada em áreas mais expostas à sua atuação.",
-      "Outro indicador destacado pelo estudo diz respeito ao narcotráfico. Em 2025, as forças de segurança apreenderam 46,6 toneladas de cocaína na região. Em exercício ilustrativo feito pelos pesquisadores, esse volume corresponderia a cerca de US$ 700 milhões, valor que colocaria a droga na sexta posição entre as principais commodities regionais.",
-      "O relatório defende maior integração entre órgãos de segurança, inteligência, fiscalização ambiental e proteção territorial, além do fortalecimento da cooperação entre países amazônicos e da investigação financeira para combater a lavagem de dinheiro.",
-      "Os pesquisadores argumentam que a governança criminal não pode ser enfrentada por meio de respostas fragmentadas ou exclusivamente repressivas.",
-      "Por fim, recomendam evitar abordagens inspiradas na guerra às drogas, o enquadramento do fenômeno como narcoterrorismo, a expansão do encarceramento como eixo central da política penal, bem como estratégias limitadas a apreensões de drogas e prisões de operadores locais."
     ]
   },
   {
