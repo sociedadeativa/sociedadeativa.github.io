@@ -12,6 +12,9 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1711481/
+https://sociedadeativa.github.io/noticias/ebc-1711480/
+https://sociedadeativa.github.io/noticias/ebc-1711479/
 https://sociedadeativa.github.io/noticias/ebc-1711477/
 https://sociedadeativa.github.io/noticias/ebc-1711476/
 https://sociedadeativa.github.io/noticias/ebc-1711474/
@@ -51,9 +54,6 @@ https://sociedadeativa.github.io/noticias/ebc-1711406/
 https://sociedadeativa.github.io/noticias/ebc-1711404/
 https://sociedadeativa.github.io/noticias/ebc-1711398/
 https://sociedadeativa.github.io/noticias/ebc-1711399/
-https://sociedadeativa.github.io/noticias/ebc-1711397/
-https://sociedadeativa.github.io/noticias/ebc-1711396/
-https://sociedadeativa.github.io/noticias/ebc-1711392/
 https://sociedadeativa.github.io/noticias/camara-1326190-comissao-aprova-politica-perma/
 https://sociedadeativa.github.io/noticias/camara-1326243-comissao-aprova-oferta-de-tecn/
 https://sociedadeativa.github.io/noticias/camara-1325953-conselho-de-comunicacao-social/
