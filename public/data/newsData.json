@@ -1,5 +1,32 @@
 [
   {
+    "id": "ebc-1711575",
+    "title": "Casarões onde viveram Portinari e Barão de Mauá desabam no Rio",
+    "summary": "Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/casaroes-onde-viveram-portinari-e-barao-de-maua-desabam-no-rio",
+    "publishedAt": "07/12/2026 às 21:23",
+    "category": "Política",
+    "ingestedAt": "08/12/2026 às 07:01",
+    "author": "Douglas Corrêa - Repórter da Agência Brasil",
+    "tags": [
+      "Cultura",
+      "Casarões",
+      "Desabamento",
+      "Rio de Janeiro",
+      "Política"
+    ],
+    "content": [
+      "Dois casarões históricos desabaram no Rio de Janeiro. O mais recente ocorreu na madrugada deste domingo (6). O casarão onde morou o pintor Cândido Portinari desabou parcialmente na rua Cosme Velho, na zona sul da cidade. O primeiro desabamento foi da casa onde morou o Barão de Mauá, em Santa Teresa, região central da cidade, ocorrido na última sexta-feira (4).",
+      "A Defesa Civil interditou o imóvel onde viveu Portinari após o desabamento parcial. O local já havia sido desapropriado o casarão e será incluído em um leilão pelo programa Reviver Patrimônio, da prefeitura do Rio. No Casarão do Barão, equipes da defesa civil municipal e da Secretaria Municipal de Conservação vistoriaram a estrutura e isolaram o entorno. A fachada e os fundos ficaram de pé.",
+      "Entre 1943 e 1950, Portinari viveu no casarão que funcionava como ateliê do pintor e onde produziu mais de mil obras, entre elas, as telas da série Retirantes e o painel Tiradentes . O terreno conta com um ateliê-galpão projetado pelo arquiteto Oscar Niemeyer e recebeu visitas de Carlos Drummond de Andrade, Jorge Amado, Graciliano Ramos e Vinicius de Moraes.",
+      "Conhecida como Casarão do Barão, na rua Paschoal Carlos Magno, o imóvel onde morou o Barão de Mauá, considerado um dos maiores empresários, banqueiros, industriais e políticos do Brasil Imperial e reconhecido como pioneiro da modernização econômica e industrial do país no século XIX. também foi habitado pela pintora Djanira, que o transformou em ponto de encontro de artistas e intelectuais e na Pensão Mauá. O imóvel já estava desocupado há vários anos e foi colocado à venda por R$ 5 milhões. Devido ao estado de conservação, não aparecerem interessados na compra.",
+      "Em nota, a prefeitura do Rio informou que desapropriou 18 imóveis como parte da recuperação do patrimônio histórico da cidade. Desse total, 11 estão localizados na Rua do Teatro e no entorno do Largo de São Francisco de Paula, na região central da cidade. Outros sete imóveis serão leiloados.",
+      "A nota diz ainda que “a prefeitura do Rio seguirá avaliando imóveis em processo de degradação na cidade para identificar aqueles que poderão ser desapropriados no futuro”."
+    ]
+  },
+  {
     "id": "ebc-1711574",
     "title": "Pix bate recorde e supera 330 milhões de transações em um dia",
     "summary": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (4). Pela primeira vez, a modalidade superou a marca de 330 milhões de transações em 24 horas.",
@@ -1465,6 +1492,28 @@
     ]
   },
   {
+    "id": "ibge-48935",
+    "title": "Espaço Censos da CONFEST/CONFEGE 2026 discutirá os desafios e as inovações dos censos da próxima década",
+    "summary": "Mesa de abertura do Espaço Censos A mesa de abertura terá início às 14h, no dia 8/12, no espaço Censos, no pavilhão Morton e reunirá as seguintes autoridades e técnicos: - Marcio Pochmann, presidente do IBGE- Fernando Souza Damasco, - Coordenador-Geral.",
+    "source": "IBGE",
+    "sourceUrl": "https://agenciadenoticias.ibge.gov.br",
+    "articleUrl": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48935-espaco-censos-da-confest-confege-2026-discutira-os-desafios-e-as-inovacoes-dos-censos-da-proxima-decada-no-brasil.html",
+    "publishedAt": "07/12/2026 às 07:54",
+    "category": "Brasil",
+    "ingestedAt": "08/12/2026 às 07:01",
+    "imageUrl": "https://agenciadenoticias.ibge.gov.br/images/agenciadenoticias/ibge/2026_12/natallocal.jpg",
+    "imageCaption": "Espaço Censos da CONFEST/CONFEGE 2026 discutirá os desafios e as inovações dos censos da próxima década",
+    "imageCredit": "Agência IBGE Notícias",
+    "imageAlt": "Espaço Censos da CONFEST/CONFEGE 2026 discutirá os desafios e as inovações dos censos da próxima década",
+    "author": "Agência IBGE Notícias",
+    "tags": [
+      "ibge",
+      "Notícia",
+      "Brasil",
+      "Estatísticas"
+    ]
+  },
+  {
     "id": "ibge-48930",
     "title": "De 8 a 10/12, Natal será o centro do mundo das estatísticas, geociências e dados",
     "summary": "Destaques CONFEST/CONFEGE coloca em debate a importância para o IBGE, o Brasil e o mundo, em especial o Sul Global, a reunião de mil especialistas num cenário de grande mudança geopolítica, de inovação e desigualdade na Era Digital.",
@@ -1668,98 +1717,6 @@
       "O avanço na avaliação ocorre em meio à ampliação dos negócios relacionados à agenda ambiental. Em setembro de 2026, a carteira de crédito sustentável do Banco do Brasil alcançou R$ 431,5 bilhões, o equivalente a aproximadamente 30% do volume total de crédito da instituição.",
       "A carteira reúne financiamentos destinados a atividades como:",
       "Durante a 31ª Conferência das Nações Unidas sobre as Mudanças Climáticas de 2026 (COP31) , o banco ampliou a cooperação internacional em iniciativas relacionadas a finanças sustentáveis, transição energética, conservação da biodiversidade e mercado de carbono. A instituição anunciou parcerias com instituições multilaterais, organismos internacionais, governos e sociedade civil."
-    ]
-  },
-  {
-    "id": "ebc-1711485",
-    "title": "Exército israelense mata líder da ala armada do Hamas em Gaza",
-    "summary": "As forças armadas de Israel informaram neste domingo (6) que mataram o líder da ala armada do Hamas em um ataque na madrugada em Gaza . Segundo moradores locais e profissionais de saúde, o ataque causou a morte de seis pessoas, incluindo duas crianças.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/exercito-israelense-mata-lider-da-ala-armada-do-hamas-em-gaza",
-    "publishedAt": "06/12/2026 às 17:04",
-    "category": "Política",
-    "ingestedAt": "06/12/2026 às 21:59",
-    "imageUrl": "https://imagens.ebc.com.br/SephouewZd35iRoepSsc7Q7SU7w=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/06/2026-12-06t145850z_1290621165_rc2a2pae8a4d_rtrmadp_3_israel-palestinians-gaza-hamas.jpg?itok=SilbwqZC",
-    "imageCaption": "Exército israelense mata líder da ala armada do Hamas em Gaza",
-    "imageCredit": "Alexander Cornwell, Nidal al-Mughrabi e Eman Abouhassira - Repórteres da Reuters*",
-    "imageAlt": "Exército israelense mata líder da ala armada do Hamas em Gaza",
-    "author": "Alexander Cornwell, Nidal al-Mughrabi e Eman Abouhassira - Repórteres da Reuters*",
-    "tags": [
-      "Internacional",
-      "Gaza",
-      "Israel",
-      "Benjamin Netanyahu",
-      "Política"
-    ],
-    "content": [
-      "As forças armadas de Israel informaram neste domingo (6) que mataram o líder da ala armada do Hamas em um ataque na madrugada em Gaza . Segundo moradores locais e profissionais de saúde, o ataque causou a morte de seis pessoas, incluindo duas crianças.",
-      "O líder do Hamas Nafez Sbeih foi morto no ataque aéreo à cidade de Gaza, informou o exército israelense em um comunicado. Um representante do Hamas confirmou a morte de Sbeih em uma postagem no X.",
-      "Israel já matou cinco líderes da ala militar do Hamas desde 7 de outubro de 2023, quando militantes liderados pelo grupo lançaram o ataque transfronteiriço contra Israel que desencadeou a guerra de Gaza.",
-      "Testemunhas na cidade de Gaza afirmaram que o ataque ocorrido durante a madrugada atingiu um prédio de apartamentos. O Ministério da Educação palestino em Gaza identificou as duas crianças mortas como Elias Zughra, de 6 anos, e Bilal Abu Shaaban, de 17 anos.",
-      "O Ministério da Saúde de Gaza informou que 12 pessoas também ficaram feridas no ataque.",
-      "O representante do Hamas, Bassem Naim, descreveu a morte de Sbeih como uma “grave tragédia” em uma postagem no X. Fontes do Hamas informaram à Reuters que outro alto representante do grupo, Malek Shubair, também foi morto.",
-      "Uma foto da Reuters do funeral de Sbeih, realizado em Gaza neste domingo, mostrava três corpos envoltos em mortalhas e bandeiras do Hamas.",
-      "O primeiro-ministro israelense, Benjamin Netanyahu , afirmou em uma declaração conjunta com seu ministro da Defesa que eles haviam ordenado o ataque. Eles afirmaram que Sbeih estava envolvido há anos em ações contra civis e soldados israelenses e prometeram que Israel continuaria a “ajustar contas” com todos os líderes do Hamas.",
-      "Questionado sobre os relatos de que outras pessoas, incluindo as duas crianças, haviam sido mortas, um porta-voz militar disse à Reuters que medidas haviam sido tomadas para minimizar os danos à população civil.",
-      "Israel vem realizando ataques quase diários contra Gaza desde que concordou com um cessar-fogo mediado pelos EUA em outubro de 2025. Ambos os lados se acusam mutuamente de violar o cessar-fogo.",
-      "Mais de 74 mil palestinos foram mortos em Gaza desde o início da guerra, incluindo 1.739 desde que o cessar-fogo entrou em vigor, segundo o Ministério da Saúde de Gaza, que afirma que muitas das vítimas eram mulheres e crianças.",
-      "O ministério não informa quantos combatentes podem estar entre os mortos e, embora o Hamas tenha confirmado a morte de vários líderes, o grupo não divulgou quantas baixas sofreu.",
-      "De acordo com um oficial militar israelense, acredita-se que cerca de 23 mil militantes do Hamas e de outros grupos tenham sido mortos.",
-      "Cerca de 1,2 mil pessoas foram mortas em Israel no ataque liderado pelo Hamas em 2023 que desencadeou a guerra, segundo dados israelenses, e centenas de soldados israelenses morreram nos combates em Gaza, incluindo cinco desde o cessar-fogo.",
-      "*É proibida a reprodução deste material."
-    ]
-  },
-  {
-    "id": "ebc-1711484",
-    "title": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
-    "summary": "Um pelotão de fuzilamento executou o atirador de Fort Hood, Nidal Hasan, de 56 anos, pelo massacre que ele cometeu em 2009, marcando a primeira vez em 65 anos que as Forças Armadas dos EUA executam um soldado.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
-    "publishedAt": "06/12/2026 às 16:39",
-    "category": "Política",
-    "ingestedAt": "06/12/2026 às 21:59",
-    "imageUrl": "https://imagens.ebc.com.br/OtVoFQjwkU2Wgh1eXuW2ZbUOxwA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/06/2026-12-05t194433z_251313674_rc2v1pabz52t_rtrmadp_3_usa-military-execution.jpg?itok=IYaKD73v",
-    "imageCaption": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
-    "imageCredit": "Phil Stewart e Matt Spetalnick - Repórteres da Reuters*",
-    "imageAlt": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
-    "author": "Phil Stewart e Matt Spetalnick - Repórteres da Reuters*",
-    "tags": [
-      "Internacional",
-      "EUA",
-      "Donald Trump",
-      "Fuzilamento",
-      "Política"
-    ],
-    "content": [
-      "Um pelotão de fuzilamento executou o atirador de Fort Hood, Nidal Hasan, de 56 anos, pelo massacre que ele cometeu em 2009, marcando a primeira vez em 65 anos que as Forças Armadas dos EUA executam um soldado.",
-      "A execução – a primeira realizada pelo Exército por meio de pelotão de fuzilamento desde a Segunda Guerra Mundial – ocorreu após o fracasso do recurso de última hora do ex-psiquiatra militar à Suprema Corte dos EUA. A execução ocorreu nesse sábado (5) na base do Texas onde ele matou 13 pessoas, no pior tiroteio já registrado em uma instalação militar dos EUA.",
-      "Ele estava sentado em uma “cadeira de execução” e as acusações contra ele foram lidas, informou o Exército. Um capuz foi colocado sobre sua cabeça antes que a ordem de disparar fosse dada por volta das 16h15, segundo testemunhas de duas organizações de mídia, a Fox News e a Reuters.",
-      "O pelotão de fuzilamento era composto por 14 soldados que se ofereceram voluntariamente para a tarefa. Quatro deles dispararam munição real, nove dispararam balas de festim e um oficial estava no comando, segundo o Exército.",
-      "Cerca de 55 sobreviventes e familiares das vítimas assistiram à execução, informou o Exército. Alguns deles optaram por assistir de perto por meio de um circuito fechado de TV em Fort Hood, disse um oficial. As imagens foram gravadas para fins de arquivo, disse o oficial, que falou sob condição de anonimato.",
-      "O sargento-ajudante aposentado do Exército Alonzo Lunsford, que sobreviveu após ser baleado várias vezes por Hasan, estava entre aqueles que testemunharam a execução. “Foi um encerramento”, disse ele aos repórteres.",
-      "Enquanto a execução ocorria do lado de fora de um grande galpão, Hasan vestia um macacão bordô e estava preso por uma série de correias pretas, segundo os repórteres do grupo de imprensa. Sua testa, boca e nariz estavam cobertos por um tecido antes que o capuz fosse colocado sobre sua cabeça, disseram eles.",
-      "Os membros do pelotão de fuzilamento estavam em posição com rifles com mira telescópica apoiados em uma mesa alta antes que um oficial gritasse: “Prontos, mirem, fogo”, relataram os repórteres.",
-      "Hasan não proferiu nenhuma última palavra e não emitiu nenhum som quando foi atingido, disseram as testemunhas da imprensa, que não viram sinais de sangue ou movimento por parte de Hasan. Um médico então usou um estetoscópio para verificar seu coração antes de declarar sua morte, disseram os repórteres.",
-      "Hasan optou por abrir mão de uma última refeição e não procurou aconselhamento espiritual de um capelão muçulmano antes de sua morte, informou o Exército.",
-      "“Este foi um ato de justiça pelas 13 belas almas que Hasan assassinou”, postou o presidente Donald Trump em sua plataforma Truth Social. “Tanta dor e sofrimento, tantas famílias destruídas pelas ações monstruosas desse terrorista.”",
-      "O plano para a execução de Hasan assumiu conotações políticas depois que o secretário de Defesa, Pete Hegseth, inicialmente tentou transmitir a execução ao vivo para o mundo. Trump acabou vetando a transmissão após um amplo clamor público, mas aprovou a morte de Hasan por fuzilamento, um plano proposto por Hegseth.",
-      "Hegseth disse em outubro que era “óbvio” que Hasan morreria por fuzilamento, afirmando que a morte do ex-major do Exército deveria refletir a hora, o local e a forma de seu ataque.",
-      "Críticos da execução por fuzilamento, incluindo alguns especialistas jurídicos, afirmam que isso corre o risco de transformar Hasan em mártir.",
-      "Janai Nelson, presidente do Legal Defense Fund, uma organização sem fins lucrativos de direitos civis, condenou a execução.",
-      "“Isso marca mais um capítulo horrível na história da violência sancionada pelo Estado neste país.”",
-      "Ao falar no sábado no Fórum Reagan de Defesa Nacional em Simi Valley, Califórnia, Hegseth chamou Hasan de “terrorista islâmico” e “um dos piores da nossa geração”, acrescentando que a justiça havia sido feita com sua execução.",
-      "Hasan, nascido nos EUA de pais palestinos, não demonstrou remorso pelo ataque de 2009, quando gritou “Allahu Akbar” - que em árabe significa “Deus é o maior” - e abriu fogo contra seus pares soldados. Além dos mortos, 31 ficaram feridos.",
-      "A polícia militar atirou em Hasan durante o ataque, deixando-o parcialmente paralisado e dependente de uma cadeira de rodas.",
-      "Hasan, que foi condenado por um tribunal militar em 2013 e sentenciado à morte, defendeu-se sozinho durante o julgamento e admitiu desde o início que era o assassino. Ele afirmou ter agido para defender muçulmanos e combatentes talibãs no Afeganistão contra as forças norte-americanas.",
-      "Ele tentou, de última hora, obter um adiamento judicial. Mas a Suprema Corte negou na sexta-feira seu pedido de adiamento da execução, enquanto ele contestava sua condenação e sentença. Um juiz de tribunal federal, um tribunal de apelação e, finalmente, a Suprema Corte rejeitaram novamente os recursos finais na madrugada de sábado.",
-      "John G. Baker, defensor público federal do Distrito Oeste da Carolina do Norte e um dos advogados que auxiliou Hasan em suas tentativas de suspender a execução, classificou o caso como um “espetáculo bárbaro e politizado” por parte do governo, que subordina a \"Constituição à sua busca por retaliação”.",
-      "“É uma afronta a uma sociedade civilizada e uma mancha em nossa consciência”, disse Baker, um brigadeiro-general aposentado do Corpo de Fuzileiros Navais dos EUA.",
-      "Centenas de soldados foram executados por pelotão de fuzilamento durante a Guerra Civil dos EUA, de 1861 a 1865, muitas vezes por deserção, mas isso tem sido raro na história moderna dos EUA.",
-      "A última execução por pelotão de fuzilamento das Forças Armadas ocorreu em 1945. A última vez que um soldado foi condenado à morte foi por enforcamento, em 1961.",
-      "A ideia de usar pelotões de fuzilamento está voltando a ganhar força tanto no sistema judicial federal quanto no estadual, impulsionada por casos de grande repercussão envolvendo injeções letais mal executadas e pelas dificuldades em obter os medicamentos necessários para a execução. A Carolina do Sul executou três pessoas por pelotão de fuzilamento em 2025.",
-      "*É proibida a reprodução deste material."
     ]
   },
   {
