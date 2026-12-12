@@ -7,7 +7,7 @@ import { B3MarketRankings } from "../types/market";
 export const OFFICIAL_B3_MARKET_DATA: B3MarketRankings = {
   "tradingSession": "11/12/2026",
   "timestamp": "11/12/2026 18:21",
-  "lastSuccessfulUpdate": "11/12/2026, 23:59:04",
+  "lastSuccessfulUpdate": "12/12/2026, 03:17:15",
   "marketStatus": "fechado",
   "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 11/12/2026)",
   "isDelayed": true,
