@@ -12,6 +12,7 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1712228/
 https://sociedadeativa.github.io/noticias/ebc-1712227/
 https://sociedadeativa.github.io/noticias/ebc-1712226/
 https://sociedadeativa.github.io/noticias/ebc-1712225/
@@ -54,7 +55,6 @@ https://sociedadeativa.github.io/noticias/camara-1328940-texto-aprovado-da-pec-d
 https://sociedadeativa.github.io/noticias/ebc-1712073/
 https://sociedadeativa.github.io/noticias/ebc-1712072/
 https://sociedadeativa.github.io/noticias/ebc-1712070/
-https://sociedadeativa.github.io/noticias/ebc-1712068/
 https://sociedadeativa.github.io/noticias/camara-1328897-pec-do-ajuste-fiscal-cria-regr/
 https://sociedadeativa.github.io/noticias/camara-1328742-comissao-aprova-projeto-que-ga/
 https://sociedadeativa.github.io/noticias/bcb-21358-banco-central-divulga-pagina-c/
