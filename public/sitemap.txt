@@ -12,6 +12,8 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/camara-1331308-congresso-aprova-os-projetos-d/
+https://sociedadeativa.github.io/noticias/ebc-1712822/
 https://sociedadeativa.github.io/noticias/camara-1331009-congresso-rejeita-vetos-a-18-p/
 https://sociedadeativa.github.io/noticias/ebc-1712823/
 https://sociedadeativa.github.io/noticias/ebc-1712821/
@@ -54,8 +56,6 @@ https://sociedadeativa.github.io/noticias/camara-1331011-comissao-aprova-projeto
 https://sociedadeativa.github.io/noticias/ebc-1712708/
 https://sociedadeativa.github.io/noticias/ebc-1712704/
 https://sociedadeativa.github.io/noticias/camara-1331035-comissao-aprova-inclusao-de-no/
-https://sociedadeativa.github.io/noticias/ebc-1712701/
-https://sociedadeativa.github.io/noticias/camara-1330978-comissao-aprova-criacao-de-fun/
 https://sociedadeativa.github.io/noticias/ibge-49110/
 https://sociedadeativa.github.io/noticias/ibge-49111/
 https://sociedadeativa.github.io/noticias/ibge-49094/
