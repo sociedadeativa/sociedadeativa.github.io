@@ -12,7 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1712959/
+https://sociedadeativa.github.io/noticias/ebc-1712958/
 https://sociedadeativa.github.io/noticias/ebc-1712956/
+https://sociedadeativa.github.io/noticias/ebc-1712947/
 https://sociedadeativa.github.io/noticias/ebc-1712888/
 https://sociedadeativa.github.io/noticias/ebc-1712946/
 https://sociedadeativa.github.io/noticias/ebc-1712945/
@@ -52,9 +55,6 @@ https://sociedadeativa.github.io/noticias/ebc-1712881/
 https://sociedadeativa.github.io/noticias/ebc-1712861/
 https://sociedadeativa.github.io/noticias/camara-1331453-comissao-de-constituicao-e-jus/
 https://sociedadeativa.github.io/noticias/camara-1331479-comissao-aprova-projeto-que-re/
-https://sociedadeativa.github.io/noticias/ebc-1712857/
-https://sociedadeativa.github.io/noticias/ebc-1712856/
-https://sociedadeativa.github.io/noticias/ebc-1712854/
 https://sociedadeativa.github.io/noticias/ibge-49127/
 https://sociedadeativa.github.io/noticias/ibge-49129/
 https://sociedadeativa.github.io/noticias/ibge-49141/
