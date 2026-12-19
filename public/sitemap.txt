@@ -12,6 +12,7 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1712942/
 https://sociedadeativa.github.io/noticias/ebc-1712939/
 https://sociedadeativa.github.io/noticias/ebc-1712938/
 https://sociedadeativa.github.io/noticias/ebc-1712937/
@@ -57,7 +58,6 @@ https://sociedadeativa.github.io/noticias/ibge-49129/
 https://sociedadeativa.github.io/noticias/ibge-49141/
 https://sociedadeativa.github.io/noticias/camara-1331368-comissao-debate-aplicacao-da-c/
 https://sociedadeativa.github.io/noticias/ibge-49140/
-https://sociedadeativa.github.io/noticias/ebc-1712837/
 https://sociedadeativa.github.io/noticias/ebc-1712818/
 https://sociedadeativa.github.io/noticias/ebc-1712731/
 https://sociedadeativa.github.io/noticias/ebc-1712603/

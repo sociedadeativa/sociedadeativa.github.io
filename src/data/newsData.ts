@@ -5,6 +5,40 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1712942",
+    "title": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+    "summary": "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-critica-orcamento-de-r-68-bilhoes-para-emendas-parlamentares",
+    "publishedAt": "18/12/2026 às 22:59",
+    "category": "Política",
+    "ingestedAt": "19/12/2026 às 01:07",
+    "imageUrl": "https://imagens.ebc.com.br/hTyHEbsDbiMDpYOh2BuTK5atbZk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/_int6131-2.jpg?itok=JGBMKn0o",
+    "imageCaption": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+    "imageCredit": "Bruno Bocchini - Repórter da Agência Brasil",
+    "imageAlt": "Lula critica orçamento de R$ 68 bilhões para emendas parlamentares",
+    "author": "Bruno Bocchini - Repórter da Agência Brasil",
+    "tags": [
+      "Política",
+      "Lula",
+      "orçamento",
+      "Lei Orçamentária Anual"
+    ],
+    "content": [
+      "O presidente Luiz Inácio Lula da Silva criticou na noite desta sexta-feira (18) o orçamento para 2027, aprovado ontem (17) pelo Congresso Nacional, que prevê verbas de R$ 68,7 bilhões destinadas aos próprios parlamentares.",
+      "Desse total, R$ 57,4 bilhões são de emendas individuais e R$ 11,3 bilhões de recursos que poderão ser negociados pelos parlamentares.",
+      "\"Eu fiquei sabendo agora que o Congresso aprovou R$ 68 bilhões de emendas. Como é possível governar esse país? É o Congresso ter mais dinheiro do que o governo. Essa é uma coisa que nós vamos ter que enfrentar”, disse Lula ao discursar na sede do Sindicato dos Metalúrgicos de São Bernardo do Campo, em evento de filiação de novos membros do Partido dos Trabalhadores (PT).",
+      "O presidente comparou os recursos destinados às emendas com as medidas de contenção de gastos do governo e elevou o tom das críticas:",
+      "“Enquanto a gente está levando o povo ao sacrifício, cortando algumas coisas, para sobrar dinheiro para investir, eles aumentam para R$ 68 bilhões de emendas. É quase que um assalto. E a gente não pode aceitar isso. Essa pode ser a primeira briga nossa no novo mandato”, disse.",
+      "Lula disse também que pretende trabalhar em harmonia com o Senado e com a Câmara dos Deputados, mas que espera ser presidente em um regime presidencialista, “em que quem governa é o governo, quem legisla é o poder legislativo e quem julga é o judiciário”, disse.",
+      "O presidente criticou também os fundos partidário e eleitoral e disse ser contra os recursos públicos destinados aos partidos políticos.",
+      "Lula lembrou que no início do PT, os próprios membros do partido tinham de vender itens para financiar os comícios.",
+      "“Eu tinha que subir no caminhão e vender camiseta, vender macacão, vender bola, vender fita métrica para arrumar dinheiro para ir fazer o comício em outra cidade. Eu tinha muito orgulho disso\", disse.",
+      "“O dinheiro do fundo eleitoral fica a maior parte com os deputados que já têm gabinete, que já têm passagem de avião, que já ganham um bom salário. E o sindicalista ou uma associação de bairro ou o líder que quer entrar, não tem dinheiro. Então cadê a igualdade?”, questionou."
+    ]
+  },
+  {
     "id": "ebc-1712939",
     "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
     "summary": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta.",
@@ -1688,37 +1722,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Notícia",
       "Brasil",
       "Estatísticas"
-    ]
-  },
-  {
-    "id": "ebc-1712837",
-    "title": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
-    "summary": "Duas manchas de óleo foram avistadas no mar próximo ao litoral sul da Paraíba por satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) para monitorar um possível derramamento da substância por embarcação.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/satelites-indicam-mais-duas-manchas-de-oleo-no-litoral-do-nordeste",
-    "publishedAt": "18/12/2026 às 09:51",
-    "category": "Governo",
-    "ingestedAt": "18/12/2026 às 12:38",
-    "imageUrl": "https://imagens.ebc.com.br/9IMW5qBFsYKMOXXxxBPSuMIr3Xc=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/18/23fdb081-ea63-4c1b-b4b8-be60e7ee5ae0_copy.jpg?itok=V0giQsbj",
-    "imageCaption": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
-    "imageCredit": "Fabíola Sinimbú - Repórter da Agência Brasil",
-    "imageAlt": "Satélites indicam mais duas manchas de óleo no litoral do Nordeste",
-    "author": "Fabíola Sinimbú - Repórter da Agência Brasil",
-    "tags": [
-      "Meio Ambiente",
-      "manchas de óleo",
-      "litoral",
-      "Nordeste",
-      "Governo"
-    ],
-    "content": [
-      "Duas manchas de óleo foram avistadas no mar próximo ao litoral sul da Paraíba por satélites utilizados pelo Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) para monitorar um possível derramamento da substância por embarcação.",
-      "Os primeiros indícios de poluição foram avistados por banhistas em diferentes praias do estado. Nota divulgada pelo Ministério do Meio Ambiente e Mudança do Clima (MMA), na noite dessa quinta-feira (17), confirmou o aparecimento de manchas de óleo em praias de três estados do Nordeste: Pernambuco, Paraíba e Rio Grande do Norte.",
-      "De acordo com o informe, o Grupo de Acompanhamento e Avaliação (GAA) do Plano Nacional de Contingência para Incidentes de Poluição por Óleo em Águas sob Jurisdição Nacional (PNC) foi mobilizado desde a última terça-feira (15).",
-      "Siga o canal da Agência Brasil no WhatsApp",
-      "O Ibama, a Marinha e a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) acompanham a ocorrência na região e avaliam as medidas de resposta necessárias.",
-      "De acordo com o ministro do Meio Ambiente, João Paulo Capobianco, que também responde como Autoridade Nacional do PNC, o Ibama solicitou à Capitania dos Portos em Pernambuco a coleta de amostras de óleo em uma embarcação suspeita, a fim de compará-las com o material recolhido nas praias e a origem da poluição permanece sob investigação."
     ]
   },
   {
