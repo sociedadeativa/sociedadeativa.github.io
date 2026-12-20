@@ -12,7 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713005/
+https://sociedadeativa.github.io/noticias/ebc-1712896/
 https://sociedadeativa.github.io/noticias/ebc-1713003/
+https://sociedadeativa.github.io/noticias/ebc-1712999/
 https://sociedadeativa.github.io/noticias/ebc-1712890/
 https://sociedadeativa.github.io/noticias/ebc-1712882/
 https://sociedadeativa.github.io/noticias/ebc-1712694/
@@ -49,9 +52,6 @@ https://sociedadeativa.github.io/noticias/ebc-1712939/
 https://sociedadeativa.github.io/noticias/ebc-1712938/
 https://sociedadeativa.github.io/noticias/ebc-1712937/
 https://sociedadeativa.github.io/noticias/ebc-1712934/
-https://sociedadeativa.github.io/noticias/ebc-1712931/
-https://sociedadeativa.github.io/noticias/ebc-1712928/
-https://sociedadeativa.github.io/noticias/ebc-1712927/
 https://sociedadeativa.github.io/noticias/camara-1331636-comissao-aprova-projeto-que-in/
 https://sociedadeativa.github.io/noticias/camara-1331591-comissao-de-constituicao-e-jus/
 https://sociedadeativa.github.io/noticias/bcb-21368-banco-central-e-appa-firmam-pa/
