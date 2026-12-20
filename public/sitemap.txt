@@ -12,6 +12,11 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713003/
+https://sociedadeativa.github.io/noticias/ebc-1712890/
+https://sociedadeativa.github.io/noticias/ebc-1712882/
+https://sociedadeativa.github.io/noticias/ebc-1712694/
+https://sociedadeativa.github.io/noticias/ebc-1712897/
 https://sociedadeativa.github.io/noticias/ebc-1712998/
 https://sociedadeativa.github.io/noticias/ebc-1712997/
 https://sociedadeativa.github.io/noticias/ebc-1712996/
@@ -47,12 +52,7 @@ https://sociedadeativa.github.io/noticias/ebc-1712934/
 https://sociedadeativa.github.io/noticias/ebc-1712931/
 https://sociedadeativa.github.io/noticias/ebc-1712928/
 https://sociedadeativa.github.io/noticias/ebc-1712927/
-https://sociedadeativa.github.io/noticias/ebc-1712925/
 https://sociedadeativa.github.io/noticias/camara-1331636-comissao-aprova-projeto-que-in/
-https://sociedadeativa.github.io/noticias/ebc-1712922/
-https://sociedadeativa.github.io/noticias/ebc-1712920/
-https://sociedadeativa.github.io/noticias/ebc-1712915/
-https://sociedadeativa.github.io/noticias/ebc-1712913/
 https://sociedadeativa.github.io/noticias/camara-1331591-comissao-de-constituicao-e-jus/
 https://sociedadeativa.github.io/noticias/bcb-21368-banco-central-e-appa-firmam-pa/
 https://sociedadeativa.github.io/noticias/camara-1331628-comissao-aprova-inclusao-da-pr/
