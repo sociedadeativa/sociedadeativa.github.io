@@ -12,6 +12,12 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713014/
+https://sociedadeativa.github.io/noticias/ebc-1713012/
+https://sociedadeativa.github.io/noticias/ebc-1713002/
+https://sociedadeativa.github.io/noticias/ebc-1713009/
+https://sociedadeativa.github.io/noticias/ebc-1713008/
+https://sociedadeativa.github.io/noticias/ebc-1713001/
 https://sociedadeativa.github.io/noticias/ebc-1713005/
 https://sociedadeativa.github.io/noticias/ebc-1712896/
 https://sociedadeativa.github.io/noticias/ebc-1713003/
@@ -48,10 +54,6 @@ https://sociedadeativa.github.io/noticias/ebc-1712923/
 https://sociedadeativa.github.io/noticias/ebc-1712589/
 https://sociedadeativa.github.io/noticias/ebc-1712908/
 https://sociedadeativa.github.io/noticias/ebc-1712942/
-https://sociedadeativa.github.io/noticias/ebc-1712939/
-https://sociedadeativa.github.io/noticias/ebc-1712938/
-https://sociedadeativa.github.io/noticias/ebc-1712937/
-https://sociedadeativa.github.io/noticias/ebc-1712934/
 https://sociedadeativa.github.io/noticias/camara-1331636-comissao-aprova-projeto-que-in/
 https://sociedadeativa.github.io/noticias/camara-1331591-comissao-de-constituicao-e-jus/
 https://sociedadeativa.github.io/noticias/bcb-21368-banco-central-e-appa-firmam-pa/
@@ -59,8 +61,6 @@ https://sociedadeativa.github.io/noticias/camara-1331628-comissao-aprova-inclusa
 https://sociedadeativa.github.io/noticias/ibge-49127/
 https://sociedadeativa.github.io/noticias/ibge-49129/
 https://sociedadeativa.github.io/noticias/ibge-49141/
-https://sociedadeativa.github.io/noticias/ebc-1712818/
-https://sociedadeativa.github.io/noticias/ebc-1712731/
 https://sociedadeativa.github.io/noticias/bcb-21358-banco-central-divulga-pagina-c/
 https://sociedadeativa.github.io/noticias/bcb-21337-forum-pix-projeta-avancos-para/
 https://sociedadeativa.github.io/noticias/whatsapp-figurinhas-com-som-sem-borda-branca/
