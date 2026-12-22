@@ -12,8 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713107/
 https://sociedadeativa.github.io/noticias/ebc-1713105/
 https://sociedadeativa.github.io/noticias/ebc-1713106/
+https://sociedadeativa.github.io/noticias/ebc-1713103/
 https://sociedadeativa.github.io/noticias/ebc-1713097/
 https://sociedadeativa.github.io/noticias/ebc-1713096/
 https://sociedadeativa.github.io/noticias/ebc-1713094/
@@ -54,8 +56,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713041/
 https://sociedadeativa.github.io/noticias/ebc-1713040/
 https://sociedadeativa.github.io/noticias/ibge-49154/
 https://sociedadeativa.github.io/noticias/camara-1331796-medida-provisoria-preve-empres/
-https://sociedadeativa.github.io/noticias/camara-1331639-comissao-aprova-vale-cultura-e/
-https://sociedadeativa.github.io/noticias/camara-1331756-camara-pode-votar-hoje-projeto/
 https://sociedadeativa.github.io/noticias/ebc-1713014/
 https://sociedadeativa.github.io/noticias/ebc-1713009/
 https://sociedadeativa.github.io/noticias/bcb-21368-banco-central-e-appa-firmam-pa/
