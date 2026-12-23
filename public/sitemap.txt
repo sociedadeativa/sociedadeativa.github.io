@@ -12,7 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713261/
+https://sociedadeativa.github.io/noticias/camara-1308172-projeto-confirma-periodo-de-au/
 https://sociedadeativa.github.io/noticias/ebc-1713250/
+https://sociedadeativa.github.io/noticias/ebc-1713252/
 https://sociedadeativa.github.io/noticias/ebc-1713249/
 https://sociedadeativa.github.io/noticias/ebc-1713247/
 https://sociedadeativa.github.io/noticias/ebc-1713243/
@@ -27,8 +30,8 @@ https://sociedadeativa.github.io/noticias/camara-1332191-retrospectiva-2026-cama
 https://sociedadeativa.github.io/noticias/camara-1332186-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/camara-1332200-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/camara-1332206-retrospectiva-2026-aprovado-o-/
-https://sociedadeativa.github.io/noticias/ebc-1713230/
 https://sociedadeativa.github.io/noticias/camara-1332202-retrospectiva-2026-camara-apro/
+https://sociedadeativa.github.io/noticias/ebc-1713230/
 https://sociedadeativa.github.io/noticias/camara-1332194-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/camara-1332181-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/camara-1332204-retrospectiva-2026-camara-apro/
@@ -53,9 +56,6 @@ https://sociedadeativa.github.io/noticias/camara-1314165-projeto-transforma-em-l
 https://sociedadeativa.github.io/noticias/ebc-1713196/
 https://sociedadeativa.github.io/noticias/ebc-1713195/
 https://sociedadeativa.github.io/noticias/ebc-1713153/
-https://sociedadeativa.github.io/noticias/ebc-1713192/
-https://sociedadeativa.github.io/noticias/ebc-1713191/
-https://sociedadeativa.github.io/noticias/ebc-1713158/
 https://sociedadeativa.github.io/noticias/ebc-1713155/
 https://sociedadeativa.github.io/noticias/bcb-21370-bc-tem-nova-pagina-de-cotacao-/
 https://sociedadeativa.github.io/noticias/ibge-49165/

@@ -5,6 +5,73 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1713261",
+    "title": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
+    "summary": "Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma tecnologia que vai mapear os territórios.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/funai-vai-usar-tecnologia-para-comprovar-presenca-ancestral-indigena",
+    "publishedAt": "23/12/2026 às 14:29",
+    "category": "Justiça",
+    "ingestedAt": "23/12/2026 às 15:06",
+    "imageUrl": "https://imagens.ebc.com.br/s-1xgXUFO0JbAFfQYpOgSdsR1os=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_0077.jpg?itok=Gh4a_5uI",
+    "imageCaption": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
+    "imageCredit": "Fabíola Sinimbú - repórter da Agência Brasil",
+    "imageAlt": "Funai vai usar tecnologia para comprovar presença ancestral indígena",
+    "author": "Fabíola Sinimbú - repórter da Agência Brasil",
+    "tags": [
+      "Direitos Humanos",
+      "Povos Indígenas",
+      "funai",
+      "museu da amazônia",
+      "Justiça"
+    ],
+    "content": [
+      "Um acordo de cooperação técnica entre a Fundação Nacional dos Povos Indígenas (Funai) e o Museu da Amazônia (Musa), firmado nesta quarta-feira (23), vai reforçar o processo de demarcação e proteção de terras indígenas com o uso de uma tecnologia que vai mapear os territórios e identificar sinais arqueológicos da presença de ancestrais.",
+      "O acerto prevê a utilização do Lidar ( Light Detection and Ranging, termo em inglês para detecção e medição de distância por luz), uma ferramenta que coleta dados, mede distâncias e gera mapas tridimensionais de alta precisão por meio de pulsos de laser . A proposta é produzir evidências em áreas onde há escassez de documentação, para comprovar a presença no território .",
+      "Segundo a presidente da Funai, Lucia Baré, a identificação de antigas aldeias, redes de estradas, geoglifos e áreas de terra preta subsidiará políticas públicas indigenistas.",
+      "“Pode contribuir para os processos de demarcação de terras indígenas ao revelar evidências da ocupação ancestral desses territórios, muitas das quais permanecem ocultas sob a cobertura florestal”, diz.",
+      "O equipamento pode ser empregado de forma remota, com o uso de drones e outros veículos menos invasivos, que poderão acessar áreas preservadas, sem a necessidade de desmatamento.",
+      "De acordo com o coordenador do projeto de mapeamento na Funai, João Francisco Maria, o uso da ferramenta permite muitas outras aplicações além da regularização fundiária, como o monitoramento e a proteção de povos indígenas em isolamento voluntário e o resgate da memória e do patrimônio histórico dos povos indígenas .",
+      "Além disso, as informações levantadas podem dar mais robustez a processos de licenciamento ambiental, acrescentando o componente ancestral indígena.",
+      "“A Funai sai na frente com essa iniciativa inovadora, no âmbito da administração pública, que aproveita o potencial do Lidar para ampliar o impacto das políticas indigenistas”, diz.",
+      "Francisco Maria também reforça que a regulação do uso da ferramenta de forma mais ampla ainda é necessária, mas que, no termo do acordo com o Musa, foi assegurada à Funai a exclusividade sobre a aplicação dos dados e dos produtos gerados.",
+      "O Musa será o financiador do projeto e também atuará no compartilhamento da tecnologia e do conhecimento adquirido no projeto Amazônia Revelada: mapeando legados culturais , coordenado pelo arqueólogo Eduardo Góes Neves, em parceria com pesquisadores e comunidades tradicionais da floresta.",
+      "Os trabalhos de mapeamento serão iniciados nos estados do Amazonas e do Acre, a partir de um plano de trabalho e cronograma a serem elaborados em conjunto entre o Musa e as diretorias da Funai."
+    ]
+  },
+  {
+    "id": "camara-1308172-projeto-confirma-periodo-de-au",
+    "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+    "summary": "Texto está em análise na Câmara.",
+    "source": "Agência Câmara",
+    "sourceUrl": "https://www.camara.leg.br",
+    "articleUrl": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+    "publishedAt": "23/12/2026 às 14:03",
+    "category": "Congresso",
+    "ingestedAt": "23/12/2026 às 15:06",
+    "imageUrl": "https://www.camara.leg.br/midias/image/2026/10/img20260521124304690-768x473.jpg",
+    "imageCaption": "Donizette: proposta não cria novas despesas, mas esclarece a contagem de um período já reconhecido pelos tribunais",
+    "imageCredit": "Kayo Magalhães / Câmara dos Deputados",
+    "imageAlt": "Deliberação dos dispositivos 4, 5, 23 e 25 do Veto nº 51 de 2025 (PLDO 2026). Dep. Jonas Donizette (PSB - SP)",
+    "author": "Agência Câmara de Notícias",
+    "tags": [
+      "Congresso",
+      "Brasil",
+      "Notícias"
+    ],
+    "content": [
+      "Kayo Magalhães / Câmara dos Deputados",
+      "Donizette: proposta não cria novas despesas, mas esclarece a contagem de um período já reconhecido pelos tribunais",
+      "O Projeto de Lei 3348/26 estabelece expressamente que o período em que o trabalhador recebe benefício por incapacidade temporária ou permanente é equiparado a tempo de contribuição previdenciária, desde que esteja intercalado com períodos de atividade ou de contribuição. A proposta altera a Lei de Benefícios da Previdência Social e está sendo analisada pela Câmara dos Deputados.",
+      "Pelo texto, o tempo em que o segurado permanece afastado por auxílio-doença ou aposentadoria por incapacidade não se caracteriza como tempo fictício para fins de aposentadoria. A medida confirma na lei o entendimento já adotado pelos tribunais e afasta interpretações restritivas que surgiram após a reforma da Previdência de 2019 ( Emenda Constitucional 103 ).",
+      "Segundo o autor, deputado Jonas Donizette (PSB-SP), após a reforma de 2019 surgiram interpretações de que esse cômputo estaria proibido pela vedação ao tempo fictício, mas essa linha de raciocínio equipara erroneamente o afastamento por saúde a vantagens puramente artificiais do passado, como a contagem em dobro de licenças não gozadas — o verdadeiro \"tempo fictício\", que foi extinto por não ter lastro em trabalho ou contribuição.",
+      "\"A proposta não cria novas despesas nem amplia direitos, mas esclarece na legislação a contagem de um período que já é reconhecido pelos tribunais, garantindo a proteção do trabalhador quando a sua capacidade laboral esteve comprometida\", argumenta o autor.",
+      "A proposta será analisada, em caráter conclusivo , pelas comissões de Previdência, Assistência Social, Infância, Adolescência e Família; e de Constituição e Justiça e de Cidadania. Para virar lei, o texto deve ser aprovado pela Câmara e pelo Senado.",
+      "Saiba mais sobre a tramitação de projetos de lei"
+    ]
+  },
+  {
     "id": "ebc-1713250",
     "title": "Planalto afirma que segurança para a posse de Lula está garantida",
     "summary": "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada.",
@@ -24,7 +91,7 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Operação Anti Impetum",
       "Polícia Civil do DF",
       "posse do Presidente Lula",
-      "Suspeitos"
+      "suspeitos"
     ],
     "content": [
       "O Palácio do Planalto afirmou que as forças de segurança estão preparadas para assegurar a proteção da população, das autoridades e das delegações nacionais e internacionais que estarão em Brasília nos próximos dias para a posse do presidente Luiz Inácio Lula da Silva, marcada para o dia 5 de janeiro. A manifestação ocorreu após a deflagração da Operação Anti Impetum, da Polícia Civil do Distrito Federal, contra 15 suspeitos de planejar ataques na capital federal.",
@@ -34,6 +101,35 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Os policiais investigam uma rede interestadual articulada por meio de grupos de mensagens e redes sociais, para ações violentas contra instituições públicas situadas em Brasília, em período próximo à posse presidencial. Entre os locais mencionados nas comunicações analisadas estão o Congresso Nacional, o Senado Federal, o Palácio do Planalto, aeroportos e o metrô de Brasília.",
       "Os alvos da operação são suspeitos de participar de uma estrutura que envolve mobilização, administração de grupos, recrutamento, financiamento, logística, treinamento, aquisição de armas e munições, além do planejamento das ações violentas.",
       "A operação contou com o apoio da inteligência da Polícia Federal e das Polícias Civis de Pernambuco, São Paulo, Rio de Janeiro e Goiás, a partir de informações encaminhadas pelo Laboratório de Operações Cibernéticas (CiberLab) do Ministério da Justiça e Segurança Pública (MJSP) e pela Agência Brasileira de Inteligência (Abin)."
+    ]
+  },
+  {
+    "id": "ebc-1713252",
+    "title": "Sobe para dois número de mortos em desabamento na Grande SP",
+    "summary": "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sobe-para-dois-numero-de-mortos-em-desabamento-na-grande-sp",
+    "publishedAt": "23/12/2026 às 12:49",
+    "category": "Política",
+    "ingestedAt": "23/12/2026 às 15:06",
+    "imageUrl": "https://imagens.ebc.com.br/7C5yhc9C3ouBTTKSHQC1raeFdCM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/whatsapp-image-2022-02-04-at-13.12.29.jpg?itok=KTOeK8uQ",
+    "imageCaption": "Sobe para dois número de mortos em desabamento na Grande SP",
+    "imageCredit": "Vitor Abdala - Repórter da Agência Brasil",
+    "imageAlt": "Sobe para dois número de mortos em desabamento na Grande SP",
+    "author": "Vitor Abdala - Repórter da Agência Brasil",
+    "tags": [
+      "Geral",
+      "casa",
+      "desabamento",
+      "São Paulo",
+      "mortos"
+    ],
+    "content": [
+      "O Corpo de Bombeiros encontrou o corpo de uma segunda vítima do desabamento de uma casa de três andares, ocorrido na madrugada desta quarta-feira (23) em Franco da Rocha, na Grande São Paulo. De acordo com os bombeiros, as vítimas são duas mulheres.",
+      "Elas seriam a mãe e a avó da adolescente de 17 anos que foi resgatada, com vida, mais cedo. Com a ajuda de cães farejadores, os bombeiros prosseguem com as buscas pelo pai da jovem, que ainda estaria sob os escombros.",
+      "A Defesa Civil interditou preventivamente quatro imóveis que ficam na parte superior do talude que deslizou e provocou o desabamento. As famílias foram encaminhadas para as casas de parentes.",
+      "Segundo a Defesa Civil, as chuvas podem ter sido o motivo do desabamento."
     ]
   },
   {
@@ -75,7 +171,7 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
     "id": "ebc-1713247",
     "title": "Paraguai declara catástrofe climática em todo o país",
-    "summary": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida que, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas.",
+    "summary": "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas.",
     "source": "Agência Brasil",
     "sourceUrl": "https://agenciabrasil.ebc.com.br",
     "articleUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
@@ -89,13 +185,13 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     "author": "Agência Brasil*",
     "tags": [
       "Internacional",
-      "emergência ambiental",
+      "Emergência Ambiental",
       "Paraguai",
-      "cheias",
+      "Cheias",
       "El Niño"
     ],
     "content": [
-      "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida que, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas.",
+      "O presidente do Paraguai, Pedro Alliana, declarou nesta quarta-feira (23) uma catástrofe climática em todo o país. A medida, segundo ele, permitirá ao governo mobilizar as Forças Armadas para auxiliar nos trabalhos de retirada e resgate em meio a inundações generalizadas.",
       "O El Niño mais intenso já registrado está provocando fortes chuvas em grande parte da América do Sul e causou graves inundações no Paraguai.",
       "Segundo o relatório atualizado da Administração Nacional de Navegação e Portos, o rio Paraguai voltou a ter seu nível elevado em aproximadamente 15 centímetros, nas estações de medição localizadas nas principais cidades ao longo de sua margem.",
       "Concepción registrou uma alta de 15 centímetros, atingindo 9,65 metros. Assunção, por sua vez, apresentou uma subida de 15 centímetros nas últimas 24 horas, alcançando um nível de 8,82 metros.",
@@ -669,8 +765,7 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Os deputados também aprovaram o Passe Enem, que garante transporte gratuito para pessoas de baixa renda poderem chegar aos locais das provas",
       "A Câmara dos Deputados aprovou projeto de lei que cria o chamado Passe Enem para garantir, com recursos federais, o transporte público coletivo gratuito aos participantes do exame nos dias de aplicação de provas. A medida valerá para aqueles que tenham isenção de taxa por serem de baixa renda. O texto foi enviado ao Senado.",
       "De autoria da deputada Jandira Feghali e outros, o Projeto de Lei 5072/26 foi aprovado na forma de um substitutivo da relatora, deputada Lídice da Mata (PSB-BA), segundo o qual o benefício será válido para as datas regulares de realização do Exame Nacional do Ensino Médio e para as datas de reaplicação oficialmente definidas para participantes, grupos ou localidades específicos.",
-      "O benefício será restrito apenas aos participantes com isenção de taxa, segundo critérios do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), organizador do vestibular. Um regulamento definirá prioridades.",
-      "Leia mais sobre a retrospectiva da Câmara em 2026"
+      "O benefício será restrito apenas aos participantes com isenção de taxa, segundo critérios do Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (Inep), organizador do vestibular. Um regulamento definirá prioridades."
     ]
   },
   {
@@ -719,6 +814,36 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     ]
   },
   {
+    "id": "camara-1332202-retrospectiva-2026-camara-apro",
+    "title": "Retrospectiva 2026: Câmara aprova lei que institui Plano Nacional de Cultura",
+    "summary": "Nova lei traça objetivos como a distribuição equilibrada de recursos e o fortalecimento da presença da cultura nas escolas, e tem vigência de dez anos.",
+    "source": "Agência Câmara",
+    "sourceUrl": "https://www.camara.leg.br",
+    "articleUrl": "https://www.camara.leg.br/noticias/1332202-retrospectiva-2026-camara-aprova-lei-que-institui-plano-nacional-de-cultura",
+    "publishedAt": "23/12/2026 às 10:00",
+    "category": "Congresso",
+    "ingestedAt": "23/12/2026 às 13:20",
+    "imageUrl": "https://www.camara.leg.br/midias/image/2026/12/img20230627101716971-768x512.jpg",
+    "imageCaption": "Lei também prevê valorização das manifestações artísticas regionais",
+    "imageCredit": "Fernando Vivas/GOVBA",
+    "imageAlt": "Cultura - popular - festejo junino - festa junina - festa de são João",
+    "author": "Agência Câmara de Notícias",
+    "tags": [
+      "Congresso",
+      "Brasil",
+      "Notícias"
+    ],
+    "content": [
+      "Lei também prevê valorização das manifestações artísticas regionais",
+      "A Lei 15.584/26 instituiu o Plano Nacional de Cultura (PNC), com vigência de dez anos. A norma teve origem no Projeto de Lei 5894/25, do Poder Executivo, aprovado pela Câmara em setembro de 2026.",
+      "Com relatoria do deputado Pedro Uczai (PT-SC), a nova lei traça objetivos como a distribuição mais equilibrada dos recursos públicos destinados à cultura, a ampliação do acesso a equipamentos e espaços culturais e a valorização das manifestações artísticas em diferentes regiões do país. O plano também prevê o fortalecimento da presença da cultura nas escolas e a proteção dos direitos de autores e artistas no ambiente digital e no uso da inteligência artificial.",
+      "As metas serão elaboradas pelo Ministério da Cultura, com participação do Conselho Nacional de Política Cultural (CNPC), dos estados, do Distrito Federal, dos municípios e da sociedade civil.",
+      "O Comitê de Governança do Plano Nacional de Cultura (CG-PNC) será responsável pela coordenação estratégica da implementação do plano, com representantes do Ministério da Cultura, do CNPC e dos órgãos gestores de cultura dos entes federativos.",
+      "A norma também altera a lei que instituiu a Política Nacional Aldir Blanc de Fomento à Cultura. A partir de 2028, somente receberão os recursos previstos nessa política os estados, o Distrito Federal e os municípios que tiverem aderido ao Sistema Nacional de Cultura (SNC), conforme regulamentação.",
+      "Leia mais sobre a retrospectiva da Câmara em 2026"
+    ]
+  },
+  {
     "id": "ebc-1713230",
     "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
     "summary": "As Forças Armadas dos Estados Unidos (EUA) informaram, nessa terça-feira (22), que duas pessoas morreram em ataque a uma embarcação no Caribe.",
@@ -751,36 +876,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "A organização não governamental (ONG) Human Rights Watch, a Anistia Internacional e especialistas independentes da Organização das Nações Unidas (ONU) consideram os ataques execuções extrajudiciais ilegais , enquanto a União Americana pelas Liberdades Civis (Aclu) classificou as alegações do governo Trump contra aqueles que são alvo dos ataques como “afirmações infundadas e alarmistas”.",
       "Ben Saul, relator especial da ONU para direitos humanos e contraterrorismo, afirmou que há “motivos razoáveis para acreditar” que esses ataques “constituíram crimes contra a humanidade, especificamente homicídio, nos termos do direito internacional”.",
       "*É proibida a reprodução deste conteúdo."
-    ]
-  },
-  {
-    "id": "camara-1332202-retrospectiva-2026-camara-apro",
-    "title": "Retrospectiva 2026: Câmara aprova lei que institui Plano Nacional de Cultura",
-    "summary": "Nova lei traça objetivos como a distribuição equilibrada de recursos e o fortalecimento da presença da cultura nas escolas, e tem vigência de dez anos.",
-    "source": "Agência Câmara",
-    "sourceUrl": "https://www.camara.leg.br",
-    "articleUrl": "https://www.camara.leg.br/noticias/1332202-retrospectiva-2026-camara-aprova-lei-que-institui-plano-nacional-de-cultura",
-    "publishedAt": "23/12/2026 às 10:00",
-    "category": "Congresso",
-    "ingestedAt": "23/12/2026 às 13:20",
-    "imageUrl": "https://www.camara.leg.br/midias/image/2026/12/img20230627101716971-768x512.jpg",
-    "imageCaption": "Lei também prevê valorização das manifestações artísticas regionais",
-    "imageCredit": "Fernando Vivas/GOVBA",
-    "imageAlt": "Cultura - popular - festejo junino - festa junina - festa de são João",
-    "author": "Agência Câmara de Notícias",
-    "tags": [
-      "Congresso",
-      "Brasil",
-      "Notícias"
-    ],
-    "content": [
-      "Lei também prevê valorização das manifestações artísticas regionais",
-      "A Lei 15.584/26 instituiu o Plano Nacional de Cultura (PNC), com vigência de dez anos. A norma teve origem no Projeto de Lei 5894/25, do Poder Executivo, aprovado pela Câmara em setembro de 2026.",
-      "Com relatoria do deputado Pedro Uczai (PT-SC), a nova lei traça objetivos como a distribuição mais equilibrada dos recursos públicos destinados à cultura, a ampliação do acesso a equipamentos e espaços culturais e a valorização das manifestações artísticas em diferentes regiões do país. O plano também prevê o fortalecimento da presença da cultura nas escolas e a proteção dos direitos de autores e artistas no ambiente digital e no uso da inteligência artificial.",
-      "As metas serão elaboradas pelo Ministério da Cultura, com participação do Conselho Nacional de Política Cultural (CNPC), dos estados, do Distrito Federal, dos municípios e da sociedade civil.",
-      "O Comitê de Governança do Plano Nacional de Cultura (CG-PNC) será responsável pela coordenação estratégica da implementação do plano, com representantes do Ministério da Cultura, do CNPC e dos órgãos gestores de cultura dos entes federativos.",
-      "A norma também altera a lei que instituiu a Política Nacional Aldir Blanc de Fomento à Cultura. A partir de 2028, somente receberão os recursos previstos nessa política os estados, o Distrito Federal e os municípios que tiverem aderido ao Sistema Nacional de Cultura (SNC), conforme regulamentação.",
-      "Leia mais sobre a retrospectiva da Câmara em 2026"
     ]
   },
   {
@@ -1811,138 +1906,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Na segunda-feira (21), o MP-RJ pediu a condenação de cinco policiais militares do Batalhão de Choque por tortura contra um homem durante a operação . Entre as condutas relatadas na denúncia, estão golpes com um bastão de madeira, pontapés, ameaças de morte e a colocação de um pano coberto de sangue sobre a cabeça da vítima, apesar de suas queixas de sufocamento.",
       "O órgão afirma ter realizado investigações independentes para esclarecer as circunstâncias das mortes na Operação Contenção e apurar eventuais responsabilidades criminais. O trabalho reúne mais de 4 mil horas de gravações de câmeras corporais, 122 laudos periciais médico-legais e 262 depoimentos de agentes públicos.",
       "*reportagem atualizada às 18h50 para acrescentar o posicionamento da Polícia Militar do Rio de Janeiro."
-    ]
-  },
-  {
-    "id": "ebc-1713192",
-    "title": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-    "summary": "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB).",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/celina-envia-camara-projeto-para-executar-reestruturacao-do-brb",
-    "publishedAt": "22/12/2026 às 18:01",
-    "category": "Economia",
-    "ingestedAt": "22/12/2026 às 20:41",
-    "imageUrl": "https://imagens.ebc.com.br/8X2vKSomcZdFi7LBoYQYrMy4QPE=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/11/dji_20261211141131_0378_d-19.jpg?itok=gUFr6LLA",
-    "imageCaption": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-    "imageCredit": "Wellton Máximo - Repórter da Agência Brasil",
-    "imageAlt": "Celina envia à Câmara projeto para executar reestruturação do BRB",
-    "author": "Wellton Máximo - Repórter da Agência Brasil",
-    "tags": [
-      "Economia",
-      "BRB",
-      "Celina Leão",
-      "cldf"
-    ],
-    "content": [
-      "A governadora do Distrito Federal, Celina Leão, encaminhou à Câmara Legislativa do Distrito Federal (CLDF) um projeto de lei que estabelece mecanismos para executar o acordo firmado entre o Governo do DF e a União para enfrentar a crise financeira do Banco de Brasília (BRB). A proposta foi enviada em regime de urgência e deve ser votada pelos deputados distritais nesta quarta-feira (23).",
-      "O acordo foi homologado pelo ministro Luiz Fux , do Supremo Tribunal Federal (STF), em 18 de dezembro. Entre as medidas previstas, está a criação de uma empresa pública não financeira, que ficará responsável por administrar e quitar obrigações atualmente mantidas pelo BRB, principalmente depósitos judiciais, depósitos administrativos e precatórios.",
-      "Na prática, a operação pretende retirar parte dessas obrigações e os ativos problemáticos relacionados ao Banco Master do balanço do BRB, criando uma estrutura separada para administrar os recursos e realizar os pagamentos.",
-      "A empresa pública receberá dois grupos de ativos e obrigações:",
-      "A nova companhia poderá cobrar, renegociar, administrar e vender os ativos recebidos, inclusive em negociações com o responsável pela liquidação do conglomerado Master.",
-      "A estatal não poderá captar depósitos, conceder operações financeiras privativas de bancos ou atuar como instituição financeira. Sua existência será temporária, com encerramento previsto após a quitação das obrigações e a liquidação dos ativos.",
-      "Os valores pertencentes a processos judiciais não poderão ser reduzidos nem ter a destinação alterada por causa da transferência.",
-      "Além disso, ordens de saque já expedidas pela Justiça continuarão válidas. Até que o dinheiro seja liberado, os saldos terão rendimento correspondente ao maior valor entre a remuneração da poupança e a prevista no respectivo processo judicial, conforme as regras do projeto.",
-      "O projeto prevê a criação de um Fundo de Reserva Extraordinário, que ficará responsável por garantir o pagamento das obrigações transferidas à estatal.",
-      "O fundo será abastecido por diferentes fontes:",
-      "O patrimônio da nova empresa também poderá incluir imóveis públicos e 50% dos dividendos obrigatórios distribuídos pelo BRB ao governo distrital.",
-      "Caso o fundo não tenha dinheiro suficiente para cumprir os pagamentos, o governo distrital poderá contratar uma operação de crédito com a Caixa Econômica Federal.",
-      "Como garantia, poderão ser utilizadas receitas do FPE e do FPM destinadas ao Distrito Federal. O projeto não estabelece um limite financeiro para essa operação.",
-      "A contratação terá dispensa de análise prévia do Tesouro Nacional, conforme autorização do STF. A União, entretanto, não será garantidora nem assumirá a dívida.",
-      "A proposta também prevê um comitê gestor com representantes do Conselho Nacional de Justiça (CNJ), da Caixa e do governo distrital. O grupo será responsável por acompanhar a execução do acordo e estabelecer as regras de funcionamento do fundo.",
-      "Em paralelo à tramitação do projeto, Celina Leão informou que adiou a reunião com os servidores do BRB, inicialmente prevista para quarta-feira (23). Segundo a governadora, o encontro ocorrerá após a conclusão do plano de compliance (regras de governança) e reestruturação pedido pelo presidente do banco, Nelson Antônio de Souza.",
-      "O acordo busca preservar o BRB como instituição pública, enquanto estabelece mecanismos para enfrentar os impactos financeiros das operações envolvendo o Banco Master."
-    ]
-  },
-  {
-    "id": "ebc-1713191",
-    "title": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-    "summary": "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
-    "publishedAt": "22/12/2026 às 18:00",
-    "category": "Política",
-    "ingestedAt": "22/12/2026 às 20:41",
-    "imageUrl": "https://imagens.ebc.com.br/fNvZ3xVkLn3JCwpfBHPEEhDp7eY=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/13/2024-08-13t135812z_488502842_rc2yx8aqv1tn_rtrmadp_3_africa-mpox.jpg?itok=ZeZ24iQ0",
-    "imageCaption": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-    "imageCredit": "Marcelo Brandão - Repórter da Agência Brasil",
-    "imageAlt": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-    "author": "Marcelo Brandão - Repórter da Agência Brasil",
-    "tags": [
-      "Saúde",
-      "mpox",
-      "Goiás",
-      "HIV",
-      "morte"
-    ],
-    "content": [
-      "A Secretaria de Saúde de Goiás confirmou, nesta terça-feira (22), a primeira morte por Mpox no estado. Com isso, somam-se seis mortes em todo o país, com três no Rio de Janeiro e duas em São Paulo. Goiás tem 41 casos confirmados e 26 casos em investigação.",
-      "A Mpox é especialmente perigosa para pessoas imunossuprimidas, ou seja, com a imunidade mais baixa. Um exemplo são pacientes com HIV. O óbito registrado em Goiás foi, inclusive, com paciente portador do HIV.",
-      "Dos casos encontrados em Goiás, 85% são de homens e, entre todos os casos, 50% se declaram heterossexuais. Além disso, 26% dos contaminados também são portadores do HIV.",
-      "A Mpox é uma doença infecciosa causada pelo vírus MPXV, da família da varíola. A transmissão ocorre pelo contato com a pessoa doente ou material infectado. A maioria dos casos é leve ou moderada, mas formas graves podem provocar óbitos.",
-      "Os mais característicos são erupções cutâneas com pus, que surgem de pequenas manchas vermelhas, febre, dor de cabeça, dor muscular, calafrios, fraqueza e aumento de linfonodos, popularmente conhecidos como ínguas.",
-      "As lesões doem e podem coçar. Caso identifique uma delas na pele, evite manipular e procure um médico.",
-      "As partes do corpo mais afetadas são o rosto, as mãos, os pés, a boca e as regiões genital e anal.",
-      "A transmissão ocorre pelo contato prolongado com a pessoa ou material infectados. O contágio ocorre, principalmente, pelo contato com lesões na pele, com fluidos corporais e secreções respiratórias durante interações prolongadas e íntimas.",
-      "O infectado pode passar a Mpox desde o início dos sintomas até a cicatrização de todas as lesões, com a formação de uma nova camada de pele. Ao tratar uma pessoa doente, cuidadores devem usar máscaras, luvas e lavar sempre as mãos."
-    ]
-  },
-  {
-    "id": "ebc-1713158",
-    "title": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-    "summary": "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/mostra-com-80-obras-de-picasso-circula-pelo-pais-e-chega-ao-rio",
-    "publishedAt": "22/12/2026 às 17:47",
-    "category": "Política",
-    "ingestedAt": "22/12/2026 às 20:41",
-    "imageUrl": "https://imagens.ebc.com.br/YD7dpNEalUVTQyldwSvBS248fUQ=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/22/1000017341_0.jpg?itok=WbEdIxMo",
-    "imageCaption": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-    "imageCredit": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-    "imageAlt": "Mostra com 80 obras de Picasso circula pelo país e chega ao Rio",
-    "author": "Bruno de Freitas Moura ─ Repórter da Agência Brasil",
-    "tags": [
-      "Cultura",
-      "Pablo Picasso",
-      "Sesc",
-      "exposição",
-      "Rio de Janeiro"
-    ],
-    "content": [
-      "Na manhã desta terça-feira (22), uma fila com dezenas de pessoas se formava do lado de fora da Galeria Vão, novo espaço cultural que fica no Centro de Ciências e Culturas do Sesc RJ, na região central do Rio de Janeiro.",
-      "A espera do público era para acompanhar a inauguração da exposição gratuita Picasso ─ A Construção de um Gênio , organizada pelo Serviço Social do Comércio (Sesc) para receber visitantes na capital fluminense até 14 de fevereiro. Os ingressos são gratuitos, mas precisam ser retirados pela internet .",
-      "Na mostra, estão 120 obras originais sobre a trajetória do pintor e escultor Pablo Picasso (1881-1973), 80 delas produzidas pelo próprio espanhol , nascido na cidade de Málaga. O número foi definido como referência ao aniversário da instituição, que completa oito décadas em 2026.",
-      "O diretor-geral da exposição, Álvaro Moura, conta que, além de oferecer ao público obras inéditas, a mostra, que roda o país, apresenta uma forma de exibição que “chocou os europeus”, por ser feita com “linguagem abrasileirada”, caracterizada por estéticas diferentes e cores que provocam o imaginário brasileiro.",
-      "Ele descreve que a exposição é feita com muita cor e peças táteis, que reproduzem os originais presentes, além de uma narrativa mais contemporânea, “mais voltada para o público brasileiro” . Há também uma instalação que permite ao visitante se fotografar e ser exibido em um quadro pintado por uma representação virtual de Picasso.",
-      "“É um jeito diferente de pensar exposição, de mostrar um DNA brasileiro, um DNA mais alegre, mais para cima. É fazer uma exposição com a cor do Brasil, com a cara do Brasil”, explicou à Agência Brasil .",
-      "A mostra chegou ao Brasil em agosto e esteve primeiro em Vitória, antes de passar por Belo Horizonte e chegar ao Rio de Janeiro. Nas duas primeiras capitais, atraiu cerca de 115 mil visitantes. Nos próximos meses, seguirá para Brasília, Goiânia, Recife e Belém.",
-      "A data da inauguração foi perfeita para a estudante Beatriz Camargo de Souza, que se diz “fascinada pela arte”.",
-      "Ela mora em Bom Jesus do Itabapoana, no noroeste fluminense, quase na divisa com o Espírito Santo, e comemorou o fato de a abertura coincidir com a passagem dela pelo Rio.",
-      "“Foi muito bom. Ver isso tudo é uma coisa muito boa, saber que ainda tem muita gente que preserva e que aprecia esse tipo de arte”, disse à Agência Brasil .",
-      "A exposição tenta retratar as diversas fases da vida de Picasso, como o nascimento do cubismo, movimento que teve início na primeira década do Século 20 (1907), com a obra Les Demoiselles d'Avignon .",
-      "O estilo rompeu com a ideia de que a arte deve copiar a natureza, mudando a forma como o mundo enxergava a pintura e a perspectiva tradicional.",
-      "Álvaro Moura contextualiza que, até então, a história da arte consistia em reproduzir na tela o retrato o mais próximo possível da realidade da pessoa retratada.",
-      "“Picasso rompe com esse padrão ao mostrar que a arte não precisava ser apenas uma reprodução fiel. Ele transforma a terceira dimensão em duas dimensões, pegando as multifaces e colocando-as em um plano bidimensional”, descreve.",
-      "Outra parte da atração é destinada aos Saltimbancos , um conjunto de 14 gravuras que mostram acrobatas, artistas itinerantes, mães e crianças.",
-      "De acordo com os organizadores, é raro toda a suíte dos Saltimbancos estar reunida em apenas uma exposição.",
-      "Outra coleção completa é Tauromaquia , formada por 26 gravuras que ilustram touradas . Picasso conta uma única tourada do começo ao fim, dos touros no pasto, passando pela entrada na arena e pelas etapas rituais, até a morte do touro pela espada.",
-      "Um espaço da galeria é dedicado à fase em que Picasso levou a arte dele para as cerâmicas.",
-      "“Aos 60 anos, ele se reinventa e vira ceramista”, diz o diretor-geral.",
-      "Ao morrer, o pintor e escultor deixou cerca de 50 mil obras, entre pinturas, desenhos, gravuras, esculturas e cerâmicas.",
-      "O trabalho mais famoso, Guernica , não está na exposição, mas o registro do processo de criação da obra, sim.",
-      "A pintura, de 1937, retrata o bombardeio da cidade basca de Guernica, durante a Guerra Civil Espanhola, e é considerada um símbolo universal contra a violência e o sofrimento civil.",
-      "Uma fotografia original da pintura, feita por Dora Maar (1907-1997), está exposta na Galeria Vão. A fotógrafa francesa foi uma das mulheres do pintor espanhol e tem outras obras na exposição.",
-      "Outra artista que também tem parte do acervo no espaço é a pintora Françoise Gilot (1921-2023). A francesa também foi mulher de Picasso.",
-      "Uma das salas apresenta fotografias de momentos da vida pessoal de Picasso, feitas pelo fotojornalista húngaro Robert Capa (1913-1954). Uma delas é a icônica imagem de Pablo e Françoise em uma praia.",
-      "Um dos fundadores da agência Magnum, o fotógrafo de guerra é apontado como um dos responsáveis pela popularização de Picasso.",
-      "“Hoje, é a rede social que faz o artista virar um ícone. No mundo de 50, 60 anos atrás, o que fazia o artista virar um ícone eram as grandes revistas da época, a Time , a Life , a People . O mundo descobre o Picasso através das lentes de Robert Capa, em um verão na Riviera Francesa”, conta Moura.",
-      "O analista de artes visuais da Gerência de Cultura do Sesc RJ, Felipe Capello, aponta que investir em uma “exposição desse porte” para oferecê-la de forma gratuita é “uma forma de reafirmar o compromisso da instituição com as suas bases a partir da cultura”.",
-      "Em uma mensagem aos visitantes, o curador da coleção, Luca Baroni, faz uma reflexão sobre como seria a relação de Picasso, um artista que morreu há mais de 50 anos, com a inteligência artificial (IA).",
-      "Ele escreve que, em 1964, ao falar sobre os novos cérebros mecânicos ou máquinas de calcular, Picasso afirmou: \"Mas eles são inúteis. Só podem lhe dar respostas”.",
-      "Para o curador, agora, na era da IA, a provocação do artista adquire nova relevância.",
-      "“As respostas, por si só, não são suficientes. Também precisamos saber fazer perguntas. É justamente isso que a arte de Picasso continua a fazer: transformar nossa percepção da realidade e nos convidar a imaginá-la de outra maneira”, pontua."
     ]
   },
   {
