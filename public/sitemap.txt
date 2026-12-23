@@ -12,7 +12,9 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713207/
 https://sociedadeativa.github.io/noticias/ebc-1713204/
+https://sociedadeativa.github.io/noticias/ebc-1713203/
 https://sociedadeativa.github.io/noticias/ebc-1713200/
 https://sociedadeativa.github.io/noticias/camara-1314165-projeto-transforma-em-lei-a-po/
 https://sociedadeativa.github.io/noticias/ebc-1713196/
@@ -56,8 +58,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713097/
 https://sociedadeativa.github.io/noticias/ebc-1713096/
 https://sociedadeativa.github.io/noticias/ebc-1713094/
 https://sociedadeativa.github.io/noticias/ebc-1713093/
-https://sociedadeativa.github.io/noticias/ebc-1713091/
-https://sociedadeativa.github.io/noticias/ebc-1713090/
 https://sociedadeativa.github.io/noticias/ibge-49154/
 https://sociedadeativa.github.io/noticias/ebc-1713014/
 https://sociedadeativa.github.io/noticias/bcb-21368-banco-central-e-appa-firmam-pa/
