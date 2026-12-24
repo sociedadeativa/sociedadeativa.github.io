@@ -1,11 +1,11 @@
 {
   "tradingSession": "23/12/2026",
   "timestamp": "23/12/2026 18:17",
-  "lastSuccessfulUpdate": "23/12/2026, 22:45:42",
+  "lastSuccessfulUpdate": "24/12/2026, 13:58:01",
   "marketStatus": "fechado",
-  "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 23/12/2026)",
+  "marketStatusText": "Mercado Aberto (Aguardando cotações de hoje · Último Fechamento: 23/12/2026)",
   "isDelayed": true,
-  "isStale": false,
+  "isStale": true,
   "delayNotice": "Cotações públicas da B3 possuem defasagem regulatória mínima de 15 minutos durante o pregão oficial. Fora do horário regular (10h às 17h55 BRT), são exibidos os valores consolidados de fechamento da sessão mais recente.",
   "rankingMethodology": {
     "mostTradedMetric": "Volume financeiro total negociado em moeda corrente (R$), calculado pelo produto do preço unitário de fechamento pela quantidade de títulos transacionados no pregão. Não se confunde com quantidade de papéis.",
@@ -27,13 +27,14 @@
     "tradingSession": "23/12/2026",
     "timestamp": "23/12/2026 18:17",
     "marketStatus": "fechado",
-    "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 23/12/2026)",
+    "marketStatusText": "Mercado Aberto (Aguardando cotações de hoje · Último Fechamento: 23/12/2026)",
     "isDelayed": true,
-    "isStale": false,
+    "isStale": true,
     "delayNotice": "Cotações públicas com defasagem de 15 minutos (B3). Fora do horário de negociação, exibe o último fechamento oficial.",
     "source": "B3 - Brasil, Bolsa, Balcão",
     "sourceUrl": "https://b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa-b3.htm",
-    "quotationUrl": "https://b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/"
+    "quotationUrl": "https://b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/",
+    "staleNotice": "Aviso de cotações em espera: O pregão de hoje está aberto, mas a B3 ainda não disponibilizou os primeiros dados consolidados. Exibindo fechamento de 23/12/2026."
   },
   "mostTraded": [
     {
@@ -45,9 +46,9 @@
       "change": 0.24,
       "changePercent": 0.59,
       "formattedChangePercent": "+0,59%",
-      "financialVolume": 2482727112,
+      "financialVolume": 2483978832,
       "formattedFinancialVolume": "R$ 2,48 bi",
-      "shareVolume": 60495300,
+      "shareVolume": 60525800,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -77,9 +78,9 @@
       "change": 0.16,
       "changePercent": 1.14,
       "formattedChangePercent": "+1,14%",
-      "financialVolume": 714114180,
-      "formattedFinancialVolume": "R$ 714,1 mi",
-      "shareVolume": 50219000,
+      "financialVolume": 714488166,
+      "formattedFinancialVolume": "R$ 714,5 mi",
+      "shareVolume": 50245300,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -93,9 +94,9 @@
       "change": 0.37,
       "changePercent": 0.95,
       "formattedChangePercent": "+0,95%",
-      "financialVolume": 570714117,
+      "financialVolume": 570737655,
       "formattedFinancialVolume": "R$ 570,7 mi",
-      "shareVolume": 14547900,
+      "shareVolume": 14548500,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -143,9 +144,9 @@
       "change": 0.28,
       "changePercent": 3.23,
       "formattedChangePercent": "+3,23%",
-      "financialVolume": 259083776,
-      "formattedFinancialVolume": "R$ 259,1 mi",
-      "shareVolume": 28915600,
+      "financialVolume": 259185024,
+      "formattedFinancialVolume": "R$ 259,2 mi",
+      "shareVolume": 28926900,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -191,9 +192,9 @@
       "change": 0.52,
       "changePercent": 1.25,
       "formattedChangePercent": "+1,25%",
-      "financialVolume": 95489380,
+      "financialVolume": 95502064,
       "formattedFinancialVolume": "R$ 95,5 mi",
-      "shareVolume": 2258500,
+      "shareVolume": 2258800,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -209,9 +210,9 @@
       "change": -0.2,
       "changePercent": -3.73,
       "formattedChangePercent": "-3,73%",
-      "financialVolume": 65320956,
-      "formattedFinancialVolume": "R$ 65,3 mi",
-      "shareVolume": 12659100,
+      "financialVolume": 65351916,
+      "formattedFinancialVolume": "R$ 65,4 mi",
+      "shareVolume": 12665100,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -225,9 +226,9 @@
       "change": -0.18,
       "changePercent": -2.05,
       "formattedChangePercent": "-2,05%",
-      "financialVolume": 127536348,
-      "formattedFinancialVolume": "R$ 127,5 mi",
-      "shareVolume": 14795400,
+      "financialVolume": 127560484,
+      "formattedFinancialVolume": "R$ 127,6 mi",
+      "shareVolume": 14798200,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -241,9 +242,9 @@
       "change": -0.17,
       "changePercent": -1.54,
       "formattedChangePercent": "-1,54%",
-      "financialVolume": 65184129,
+      "financialVolume": 65190651,
       "formattedFinancialVolume": "R$ 65,2 mi",
-      "shareVolume": 5996700,
+      "shareVolume": 5997300,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
@@ -273,12 +274,13 @@
       "change": -0.06,
       "changePercent": -0.41,
       "formattedChangePercent": "-0,41%",
-      "financialVolume": 357436208,
-      "formattedFinancialVolume": "R$ 357,4 mi",
-      "shareVolume": 24753200,
+      "financialVolume": 357905508,
+      "formattedFinancialVolume": "R$ 357,9 mi",
+      "shareVolume": 24785700,
       "tradingSession": "23/12/2026",
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
     }
-  ]
+  ],
+  "staleNotice": "Aviso de cotações em espera: O pregão de hoje está aberto, mas a B3 ainda não disponibilizou os primeiros dados consolidados. Exibindo fechamento de 23/12/2026."
 }
