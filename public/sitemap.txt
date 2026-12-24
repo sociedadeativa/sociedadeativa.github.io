@@ -12,6 +12,9 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713305/
+https://sociedadeativa.github.io/noticias/ebc-1713304/
+https://sociedadeativa.github.io/noticias/ebc-1713302/
 https://sociedadeativa.github.io/noticias/ebc-1713299/
 https://sociedadeativa.github.io/noticias/ebc-1713297/
 https://sociedadeativa.github.io/noticias/ebc-1713292/
@@ -21,12 +24,14 @@ https://sociedadeativa.github.io/noticias/ebc-1713288/
 https://sociedadeativa.github.io/noticias/ebc-1713285/
 https://sociedadeativa.github.io/noticias/ebc-1713284/
 https://sociedadeativa.github.io/noticias/ebc-1713282/
+https://sociedadeativa.github.io/noticias/camara-1332465-comissao-aprova-criacao-de-sis/
 https://sociedadeativa.github.io/noticias/ebc-1713280/
 https://sociedadeativa.github.io/noticias/ebc-1713278/
 https://sociedadeativa.github.io/noticias/ebc-1713277/
 https://sociedadeativa.github.io/noticias/ebc-1713271/
 https://sociedadeativa.github.io/noticias/ebc-1713267/
 https://sociedadeativa.github.io/noticias/ebc-1713266/
+https://sociedadeativa.github.io/noticias/camara-1332441-comissao-aprova-projeto-que-es/
 https://sociedadeativa.github.io/noticias/ebc-1713264/
 https://sociedadeativa.github.io/noticias/ebc-1713261/
 https://sociedadeativa.github.io/noticias/camara-1308172-projeto-confirma-periodo-de-au/
@@ -50,11 +55,6 @@ https://sociedadeativa.github.io/noticias/camara-1332202-retrospectiva-2026-cama
 https://sociedadeativa.github.io/noticias/ebc-1713230/
 https://sociedadeativa.github.io/noticias/camara-1332194-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/camara-1332181-retrospectiva-2026-camara-apro/
-https://sociedadeativa.github.io/noticias/camara-1332204-retrospectiva-2026-camara-apro/
-https://sociedadeativa.github.io/noticias/camara-1332189-retrospectiva-2026-camara-apro/
-https://sociedadeativa.github.io/noticias/camara-1332183-retrospectiva-2026-camara-apro/
-https://sociedadeativa.github.io/noticias/camara-1332198-retrospectiva-2026-camara-apro/
-https://sociedadeativa.github.io/noticias/camara-1332175-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/ibge-49167/
 https://sociedadeativa.github.io/noticias/ibge-49166/
 https://sociedadeativa.github.io/noticias/ebc-1713155/
