@@ -602,7 +602,7 @@
     "description": "Principal índice acionário da América Latina e termômetro do mercado de capitais brasileiro. Composto pelas ações e units das empresas de maior negociabilidade e representatividade na B3.",
     "methodologySummary": "Índice de retorno total ponderado pelo valor de mercado das ações em circulação (free float). Rebalanceado a cada quatro meses pela B3. Cotações públicas possuem defasagem regulatória mínima de 15 minutos durante o pregão.",
     "marketStatus": "fechado",
-    "marketStatusText": "Mercado Aberto (Aguardando cotações de hoje · Último Fechamento: 23/12/2026)",
+    "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 23/12/2026)",
     "isDelayed": true,
     "delayNotice": "Cotações públicas com defasagem regulatória mínima de 15 minutos (B3). Fora do horário de negociação, exibe o último fechamento oficial verificado.",
     "quoteTimestamp": "23/12/2026 18:17",
@@ -657,7 +657,6 @@
       }
     ],
     "sessionDate": "23/12/2026",
-    "isStale": true,
-    "staleNotice": "Aviso de cotações em espera: O pregão de hoje está aberto, mas a B3 ainda não disponibilizou os primeiros dados consolidados. Exibindo fechamento de 23/12/2026."
+    "isStale": false
   }
 ]

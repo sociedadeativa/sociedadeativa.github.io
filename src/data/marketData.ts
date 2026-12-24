@@ -7,11 +7,11 @@ import { B3MarketRankings } from "../types/market";
 export const OFFICIAL_B3_MARKET_DATA: B3MarketRankings = {
   "tradingSession": "23/12/2026",
   "timestamp": "23/12/2026 18:17",
-  "lastSuccessfulUpdate": "24/12/2026, 16:20:37",
+  "lastSuccessfulUpdate": "24/12/2026, 20:39:18",
   "marketStatus": "fechado",
-  "marketStatusText": "Mercado Aberto (Aguardando cotações de hoje · Último Fechamento: 23/12/2026)",
+  "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 23/12/2026)",
   "isDelayed": true,
-  "isStale": true,
+  "isStale": false,
   "delayNotice": "Cotações públicas da B3 possuem defasagem regulatória mínima de 15 minutos durante o pregão oficial. Fora do horário regular (10h às 17h55 BRT), são exibidos os valores consolidados de fechamento da sessão mais recente.",
   "rankingMethodology": {
     "mostTradedMetric": "Volume financeiro total negociado em moeda corrente (R$), calculado pelo produto do preço unitário de fechamento pela quantidade de títulos transacionados no pregão. Não se confunde com quantidade de papéis.",
@@ -33,14 +33,13 @@ export const OFFICIAL_B3_MARKET_DATA: B3MarketRankings = {
     "tradingSession": "23/12/2026",
     "timestamp": "23/12/2026 18:17",
     "marketStatus": "fechado",
-    "marketStatusText": "Mercado Aberto (Aguardando cotações de hoje · Último Fechamento: 23/12/2026)",
+    "marketStatusText": "Mercado Fechado (Último Fechamento Oficial · 23/12/2026)",
     "isDelayed": true,
-    "isStale": true,
+    "isStale": false,
     "delayNotice": "Cotações públicas com defasagem de 15 minutos (B3). Fora do horário de negociação, exibe o último fechamento oficial.",
     "source": "B3 - Brasil, Bolsa, Balcão",
     "sourceUrl": "https://b3.com.br/pt_br/market-data-e-indices/indices/indices-amplos/ibovespa-b3.htm",
-    "quotationUrl": "https://b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/",
-    "staleNotice": "Aviso de cotações em espera: O pregão de hoje está aberto, mas a B3 ainda não disponibilizou os primeiros dados consolidados. Exibindo fechamento de 23/12/2026."
+    "quotationUrl": "https://b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/"
   },
   "mostTraded": [
     {
@@ -287,6 +286,5 @@ export const OFFICIAL_B3_MARKET_DATA: B3MarketRankings = {
       "timestamp": "23/12/2026 18:05",
       "source": "B3"
     }
-  ],
-  "staleNotice": "Aviso de cotações em espera: O pregão de hoje está aberto, mas a B3 ainda não disponibilizou os primeiros dados consolidados. Exibindo fechamento de 23/12/2026."
+  ]
 };
