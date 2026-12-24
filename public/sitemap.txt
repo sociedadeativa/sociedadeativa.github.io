@@ -12,6 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713339/
+https://sociedadeativa.github.io/noticias/ebc-1713340/
+https://sociedadeativa.github.io/noticias/ebc-1713333/
+https://sociedadeativa.github.io/noticias/ebc-1713332/
 https://sociedadeativa.github.io/noticias/ebc-1713326/
 https://sociedadeativa.github.io/noticias/ebc-1713318/
 https://sociedadeativa.github.io/noticias/ebc-1713323/
@@ -51,10 +55,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713243/
 https://sociedadeativa.github.io/noticias/ebc-1713245/
 https://sociedadeativa.github.io/noticias/camara-1332208-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/camara-1332196-retrospectiva-2026-camara-apro/
-https://sociedadeativa.github.io/noticias/ebc-1713239/
-https://sociedadeativa.github.io/noticias/ebc-1713237/
-https://sociedadeativa.github.io/noticias/ebc-1713234/
-https://sociedadeativa.github.io/noticias/camara-1332210-retrospectiva-2026-camara-apro/
 https://sociedadeativa.github.io/noticias/ibge-49167/
 https://sociedadeativa.github.io/noticias/ibge-49166/
 https://sociedadeativa.github.io/noticias/ebc-1713155/
