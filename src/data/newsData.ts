@@ -14,11 +14,15 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     "publishedAt": "25/12/2026 às 12:26",
     "category": "Política",
     "ingestedAt": "25/12/2026 às 13:17",
+    "imageUrl": "https://imagens.ebc.com.br/p-Q4toDcQ7KoyEgWLJnRg0FWTkY=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/25/2026-12-21t060013z_1087659088_rc2bsmayyqvx_rtrmadp_3_nigeria-economy-election.jpg?itok=vshyoGsk",
+    "imageCaption": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
+    "imageCredit": "Tife Owolabi - Repórter da Reuters",
+    "imageAlt": "Nigéria: tumulto mata 19 após boato sobre distribuição de comida",
     "author": "Tife Owolabi - Repórter da Reuters",
     "tags": [
       "Internacional",
       "Nigéria",
-      "Fome",
+      "fome",
       "Natal",
       "Política"
     ],
@@ -43,12 +47,12 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     "ingestedAt": "25/12/2026 às 13:17",
     "imageUrl": "https://imagens.ebc.com.br/B6egvBoU4hlvnxi58tYyhZwDdBw=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8133.jpg?itok=46opUI9A",
     "imageCaption": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-    "imageCredit": "Camila Boehm - Repórter da Agência Brasil",
+    "imageCredit": "Agência Brasil",
     "imageAlt": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
-    "author": "Camila Boehm - Repórter da Agência Brasil",
+    "author": "Agência Brasil",
     "tags": [
       "Saúde",
-      "InfoGripe",
+      "Infogripe",
       "Fiocruz",
       "covid-19",
       "Política"
