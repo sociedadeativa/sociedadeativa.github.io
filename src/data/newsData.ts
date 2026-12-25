@@ -5,6 +5,45 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1713403",
+    "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+    "summary": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
+    "publishedAt": "24/12/2026 às 21:25",
+    "category": "Política",
+    "ingestedAt": "24/12/2026 às 22:38",
+    "imageUrl": "https://imagens.ebc.com.br/SGIBVFRJu5d_P7GMGMn_Ygc7XPM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=DzgRyj3P",
+    "imageCaption": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+    "imageCredit": "Agência Brasil",
+    "imageAlt": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
+    "author": "Agência Brasil",
+    "tags": [
+      "Política",
+      "Lula",
+      "Pronunciamento de Natal",
+      "segurança",
+      "emprego"
+    ],
+    "content": [
+      "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez.",
+      "No discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida.",
+      "No campo econômico e trabalhista, o presidente apontou a menor taxa de desemprego da história, a geração de mais de 10 milhões de vagas de trabalho e a saída de 4,3 milhões de beneficiários do Bolsa Família por conta da melhora de renda. Ele também mencionou o reajuste do salário mínimo acima da inflação.",
+      "\"O salário mínimo voltou a ser reajustado acima da inflação, garantindo ganho real também para as aposentadorias, pensões e BPC. Enquanto eu for presidente, nenhum trabalhador na ativa ou aposentado perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado e sei o que significa viver sem esse direito.\"",
+      "Ao abordar os desafios para o próximo mandato, Lula reconheceu que o custo de vida ainda é alto, mas lembrou medidas adotadas para aliviar o orçamento das famílias, como o imposto de renda zero para quem ganha até R$ 5 mil, luz elétrica e gás de cozinha gratuitos para quem mais precisa e medicamentos de graça no programa Farmácia Popular. Para o próximo ano, ele anunciou que os alimentos ficarão mais baratos com o fim do imposto sobre a cesta básica.",
+      "Na área da saúde, o presidente admitiu que o tempo de espera no Sistema Único de Saúde (SUS) ainda é maior do que deveria, mas destacou que o programa Agora Tem Especialistas bateu recordes em exames, consultas e cirurgias.",
+      "\"Em breve, teremos a consolidação da Rede Brasil contra o Câncer, garantindo centros de tratamento oncológico em todas as cidades com mais de 150 mil habitantes\", afirmou o presidente.",
+      "Lula afirmou que a insegurança ainda é uma realidade que preocupa muitas famílias e que não há soluções imediatas.",
+      "O presidente anunciou a implantação, no próximo ano, da tarifa zero nos finais de semana em todo o transporte público do país, incluindo o metrô, com o objetivo de garantir o direito ao lazer e ao convívio familiar.",
+      "Lula classificou como um \"feito extraordinário\" a geração de mais de 10 milhões de vagas de trabalho nos últimos quatro anos. O desafio agora, segundo ele, é melhorar a qualidade do emprego por meio da educação.",
+      "\"Reduzimos a evasão escolar com o Pé-de-Meia, que nos próximos anos vamos estender para toda a rede pública de ensino médio, além de universalizar o ensino em tempo integral\", afirmou.",
+      "\"E vem aí o Pé-de-Meia Universitário, para estudantes de baixa renda matriculados em universidades públicas. O futuro começa pela formação da nossa juventude e pela geração de oportunidades para que esses jovens permaneçam no Brasil, desenvolvendo tecnologia e conhecimento para o nosso país\", completou.",
+      "Lula afirmou ainda que o Brasil é referência mundial em transição energética e tem condições para liderar uma revolução industrial, digital e ambiental.",
+      "O presidente destacou que o país tem a maior biodiversidade do planeta e que conseguiu reduzir pela metade o desmatamento na Amazônia. \"Nosso desafio é trabalhar para chegar a zero até 2030. Cada árvore em pé se transforma em remédios, cosméticos, alimentos, oportunidades e renda. Isso faz toda a diferença\", disse."
+    ]
+  },
+  {
     "id": "ebc-1713395",
     "title": "Voos cancelados causam impacto no Aeroporto Internacional de Guarulhos",
     "summary": "O cancelamento de voos na noite dessa quarta-feira (23) causou impactos no Aeroporto Internacional de Guarulhos, em São Paulo. Vídeos publicados nas redes sociais mostram filas e reclamações de passageiros no terminal aeroportuário.",
@@ -1527,42 +1566,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Além disso, o presidente já tinha anunciado o convite ao atual ministro do Desenvolvimento, Indústria, Comércio e Serviços (MDIC), Márcio Elias Rosa, para assumir o Ministério da Defesa , e ao vice-presidente Geraldo Alckmin para comandar o novo Ministério da Segurança Pública .",
       "Embora o número total de ministérios do próximo governo ainda não esteja definido, o que foi anunciado até agora ainda representa uma parcela das indicações a serem preenchidas pelo presidente Lula. Segundo reportagens publicadas pela imprensa, a montagem da nova Esplanada prevê a ampliação do espaço de partidos de centro e centro-direita, incluindo legendas que apoiaram candidaturas adversárias na última eleição, em uma tentativa de fortalecer a base governista no Congresso Nacional.",
       "A estratégia busca garantir maior sustentação parlamentar em um cenário considerado mais desafiador a partir de 2027, especialmente no Senado, que terá uma composição mais inclinada à direita e maior presença da oposição bolsonarista."
-    ]
-  },
-  {
-    "id": "ebc-1713266",
-    "title": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-    "summary": "A Polícia Federal (PF) indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pf-indicia-paulo-guedes-por-suspeita-de-fraude-com-criptomoedas",
-    "publishedAt": "23/12/2026 às 15:34",
-    "category": "Justiça",
-    "ingestedAt": "23/12/2026 às 20:40",
-    "imageUrl": "https://imagens.ebc.com.br/0RQKyysF0NPf8mTBtsitb7GOAfM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/economia_fcpzzb_abr_202211221080.jpg?itok=WKDSB9qp",
-    "imageCaption": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-    "imageCredit": "Marcelo Brandão - repórter da Agência Brasil",
-    "imageAlt": "PF indicia Paulo Guedes por suspeita de fraude com criptomoedas",
-    "author": "Marcelo Brandão - repórter da Agência Brasil",
-    "tags": [
-      "Justiça",
-      "Paulo Guedes",
-      "criptoativos",
-      "Polícia Federal",
-      "Operação Iznop"
-    ],
-    "content": [
-      "A Polícia Federal (PF) indiciou nesta quarta-feira (23) o ex-ministro da Economia Paulo Guedes por oferta irregular de valores mobiliários.",
-      "O economista é alvo da Operação Iznop, que investiga uma organização criminosa suspeita de cometer crimes contra o Sistema Financeiro Nacional . Esse grupo estaria captando de forma fraudulenta recursos de investidores em criptomoedas.",
-      "Guedes foi indiciado junto com outras 14 pessoas. A duas também foi atribuído o crime de lavagem transnacional de capitais, mas a Polícia Federal não confirmou se o ex-ministro é uma delas.",
-      "Segundo a PF, as investigações apontam que o grupo teria estruturado uma ampla rede empresarial e comercial para oferecer ao público produtos de investimento vinculados ao mercado de criptoativos que possuíam características de títulos negociáveis, mas eram ofertados sem autorização da Comissão de Valores Mobiliários (CVM).",
-      "Os produtos financeiros ofertados prometiam rentabilidades mensais elevadas e constantes, em patamares muito superiores às aplicações de renda fixa . Não havia registro de períodos de rentabilidade negativa ou de perdas para os investidores.",
-      "A organização, segundo as investigações da PF, utilizava plataforma própria, escritórios credenciados, gestores, assessores, ações de marketing, eventos e outros mecanismos de aproximação e construção de confiança junto aos clientes e a outros potenciais investidores.",
-      "Durante seu período como ministro da Economia, no governo de Jair Bolsonaro, entre 2019 e 2022, Paulo Guedes tinha contrato de consultoria com uma empresa investigada na Operação Iznop. Essa empresa atua no ramo de criptoativos e investimentos digitais, com funcionamento concentrado no Paraná e em São Paulo.",
-      "As investigações da PF já haviam cumprido dezenas de mandados de busca e apreensão no início de dezembro . Na ocasião, houve pedido da PF à Justiça e ao Ministério Público para tornar Paulo Guedes alvo de busca e apreensão, mas o pedido foi negado.",
-      "A PF ainda vai instaurar outros 12 inquéritos autônomos para aprofundar as investigações sobre os núcleos da organização criminosa e a eventual prática de outros crimes.",
-      "Em nota, a defesa de Paulo Guedes negou qualquer irregularidade de seu cliente . Segundo seus advogados, o contrato da empresa do ex-ministro, a PG&A, é “absolutamente regular”. A nota ainda afirma que a Polícia Federal confunde uma relação comercial comum de consultoria prestada por Guedes com suposta prática de crimes.",
-      "“[O relatório] não individualiza atos de oferta irregular de valores mobiliários praticados por Paulo Guedes, tampouco demonstra sua ciência acerca da alegada irregularidade. E o motivo é simples: não há tais elementos no inquérito, porque Paulo Guedes não fez oferta de qualquer ativo nem participou de qualquer irregularidade.”"
     ]
   },
   {

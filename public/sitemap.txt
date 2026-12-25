@@ -12,6 +12,7 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713403/
 https://sociedadeativa.github.io/noticias/ebc-1713395/
 https://sociedadeativa.github.io/noticias/ebc-1713394/
 https://sociedadeativa.github.io/noticias/ebc-1713393/
@@ -53,7 +54,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713278/
 https://sociedadeativa.github.io/noticias/ebc-1713277/
 https://sociedadeativa.github.io/noticias/ebc-1713271/
 https://sociedadeativa.github.io/noticias/ebc-1713267/
-https://sociedadeativa.github.io/noticias/ebc-1713266/
 https://sociedadeativa.github.io/noticias/camara-1332441-comissao-aprova-projeto-que-es/
 https://sociedadeativa.github.io/noticias/camara-1308172-projeto-confirma-periodo-de-au/
 https://sociedadeativa.github.io/noticias/ibge-49167/
