@@ -12,6 +12,10 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713459/
+https://sociedadeativa.github.io/noticias/ebc-1713457/
+https://sociedadeativa.github.io/noticias/ebc-1713456/
+https://sociedadeativa.github.io/noticias/ebc-1713455/
 https://sociedadeativa.github.io/noticias/ebc-1713449/
 https://sociedadeativa.github.io/noticias/ebc-1713444/
 https://sociedadeativa.github.io/noticias/ebc-1713447/
@@ -48,9 +52,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713340/
 https://sociedadeativa.github.io/noticias/ebc-1713333/
 https://sociedadeativa.github.io/noticias/ebc-1713332/
 https://sociedadeativa.github.io/noticias/ebc-1713326/
-https://sociedadeativa.github.io/noticias/ebc-1713318/
-https://sociedadeativa.github.io/noticias/ebc-1713323/
-https://sociedadeativa.github.io/noticias/ebc-1713320/
 https://sociedadeativa.github.io/noticias/ibge-49182/
 https://sociedadeativa.github.io/noticias/camara-1332465-comissao-aprova-criacao-de-sis/
 https://sociedadeativa.github.io/noticias/ebc-1713271/
@@ -60,7 +61,6 @@ https://sociedadeativa.github.io/noticias/ibge-49167/
 https://sociedadeativa.github.io/noticias/ibge-49166/
 https://sociedadeativa.github.io/noticias/ebc-1713155/
 https://sociedadeativa.github.io/noticias/bcb-21370-bc-tem-nova-pagina-de-cotacao-/
-https://sociedadeativa.github.io/noticias/ebc-1713105/
 https://sociedadeativa.github.io/noticias/bcb-21368-banco-central-e-appa-firmam-pa/
 https://sociedadeativa.github.io/noticias/bcb-21358-banco-central-divulga-pagina-c/
 https://sociedadeativa.github.io/noticias/whatsapp-figurinhas-com-som-sem-borda-branca/

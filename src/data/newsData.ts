@@ -5,6 +5,151 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1713459",
+    "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+    "summary": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+    "publishedAt": "26/12/2026 às 16:04",
+    "category": "Esportes",
+    "ingestedAt": "26/12/2026 às 19:38",
+    "imageUrl": "https://imagens.ebc.com.br/yUqjcMWB9Ep5zF9IfooY62rbaJo=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/53117579548_15ba75de02_o.jpg?itok=BzMTZ4qy",
+    "imageCaption": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+    "imageCredit": "Juliano Justo – repórter da EBC",
+    "imageAlt": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+    "author": "Juliano Justo – repórter da EBC",
+    "tags": [
+      "Esportes",
+      "Rei da América 2026",
+      "Futebol",
+      "Palmeiras",
+      "Flaco López"
+    ],
+    "content": [
+      "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai.",
+      "Os atletas do time paulista disputam a honraria com os argentinos Lionel Messi, do Inter Miami, e Leandro Paredes, do Boca Juniors. O vencedor será conhecido no dia 31 de dezembro.",
+      "O último ganhador brasileiro foi Luiz Henrique, destaque do Botafogo em 2024. O uruguaio Arrascaeta, pelo Flamengo, ficou em segundo em 2022 e em terceiro em 2019, além de levar o título em 2025.",
+      "Abel Ferreira, do Palmeiras, campeão da Copa do Brasil e da Libertadores com o Palmeiras, é um dos finalistas ao prêmio de melhor técnico da América em 2026.",
+      "Joaquín Papa, treinador do Flamengo para o começo da temporada de 2027, é um dos concorrentes ao título pelo trabalho no Independiente Del Valle, do Equador. Foram três títulos em 2026: Liga Equatoriana, Taça do Equador e Supertaça Equatoriana.",
+      "Além deles, o treinador Lionel Scaloni, vice-campeão mundial com a Argentina, também está na final do prêmio de melhor técnico."
+    ]
+  },
+  {
+    "id": "ebc-1713457",
+    "title": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+    "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR).",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+    "publishedAt": "26/12/2026 às 15:24",
+    "category": "Justiça",
+    "ingestedAt": "26/12/2026 às 19:38",
+    "imageUrl": "https://imagens.ebc.com.br/6-LSG4GLgpQioLx6Kp_2ZL61MPs=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/21/55603645624_ea872fc2f4_o.jpg?itok=BdXcMxDz",
+    "imageCaption": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+    "imageCredit": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
+    "imageAlt": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+    "author": "Luiz Claudio Ferreira - Repórter da Agência Brasil",
+    "tags": [
+      "Justiça",
+      "stf",
+      "Caso Master",
+      "Edson Fachin",
+      "André Mendonça"
+    ],
+    "content": [
+      "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, estabeleceu, neste sábado (26), o prazo de cinco dias corridos, a contar de 7 de janeiro, para que o ministro André Mendonça se manifeste, caso queira, sobre o pedido da Procuradoria-Geral da República (PGR) para afastá-lo da relatoria do caso Master.",
+      "Na decisão, Fachin determinou que seja dada ciência oficial ao colega sobre a solicitação, \"facultando-lhe, querendo, manifestar-se\" dentro do período fixado",
+      "A solicitação foi protocolada pela PGR na véspera de Natal (24). No documento, a procuradoria pede o \"afastamento imediato\" de Mendonça e a troca definitiva do responsável pelo processo.",
+      "A sugestão é que a relatoria passe diretamente para a Presidência do STF ou, como segunda opção, seja feita \"a redistribuição dos feitos mediante sorteio, com a exclusão de outros ministros\".",
+      "Mesmo com o pedido da PGR, Fachin avaliou que é necessário ouvir André Mendonça antes de tomar qualquer decisão sobre o caso. No despacho, o presidente justificou que a etapa é indispensável \"em atenção à garantia do juiz natural e às atribuições regimentais do Ministro Relator\".",
+      "Apesar de o Judiciário estar em período de recesso e férias, Fachin destacou que o regimento do STF \"contempla a prática de atos durante o recesso e as férias forenses\", o que permite a tomada de decisões como essa fora do calendário regular.",
+      "Em nota à imprensa, o STF reforçou que, embora haja solicitação do afastamento de Mendonça, a PGR não pediu expressamente que a medida fosse adotada sem ouvir o atual relator. “Nem apresentou razões específicas para dispensar essa etapa\".",
+      "O presidente do STF deixou claro que a notificação enviada neste sábado é uma etapa inicial.",
+      "Segundo Fachin, ficam \"integralmente reservados para momento ulterior os exames de admissibilidade, cabimento, urgência e eventual procedência\". Com isso, a análise a respeito da solicitação da PGR ficará para depois do prazo dado ao ministro André Mendonça."
+    ]
+  },
+  {
+    "id": "ebc-1713456",
+    "title": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+    "summary": "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+    "publishedAt": "26/12/2026 às 14:51",
+    "category": "Política",
+    "ingestedAt": "26/12/2026 às 19:38",
+    "imageUrl": "https://imagens.ebc.com.br/rv38mlxrLKaRbJlHZYSaXV-Fc4I=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/fatimakassab.jpg?itok=pfYqF1jF",
+    "imageCaption": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+    "imageCredit": "Pedro Rafael Vilela – Repórter da Agência Brasil",
+    "imageAlt": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+    "author": "Pedro Rafael Vilela – Repórter da Agência Brasil",
+    "tags": [
+      "Política",
+      "Gilberto Kassab",
+      "Fátima Bezerra",
+      "Ministério das Cidades",
+      "Ministério das Mulheres"
+    ],
+    "content": [
+      "O presidente Luiz Inácio Lula da Silva anunciou neste sábado (26), durante live nas redes sociais, mais dois nomes que vão compor sua equipe de ministros a partir de 2027.",
+      "Um deles é o presidente nacional do PSD, Gilberto Kassab, ex-prefeito de São Paulo, que ocupará o Ministério das Cidades. O outro é Fátima Bezerra (PT), governadora do Rio Grande Norte em fim de mandato, indicada para o Ministério das Mulheres.",
+      "Com mais esses dois nomes, até o momento, já estão confirmadas 20 indicações para o primeiro escalão do quarto mandato de Lula, que começa no dia 5 de janeiro.",
+      "Durante a live apresentada ao lado do deputado federal André Janones (Rede-MG), o presidente destacou que está com quase todos os nomes definidos para assumir os ministérios, mas que deixará os próximos anúncios para o dia 30 de dezembro, às vésperas o Ano Novo, em uma provável nova live .",
+      "Embora o número final de pastas não esteja oficialmente definido, elas podem chegar a 41 no total. Sem citar casos específicos, Lula criticou a pressão por indicação de nomes para sua equipe e afirmou que é preciso levar em conta a necessidade de governabilidade com o Poder Legislativo.",
+      "\"Eu estou montando o meu governo pensando em uma governança de quatro anos, eu preciso de ter uma coisa construtiva para não ter problemas de votação de coisas importantes na Câmara e no Senado, numa situação mais difícil do que antes. E eu estou querendo fazer o país dar um salto de qualidade, sair de um país em vias de desenvolvimento para um país desenvolvido\", disse.",
+      "\"Quando a gente vai montar um governo, a gente não escolhe quem quer ser governo. 'Ah, tem um abaixo assinado para fulano de tal ser ministro'. Não é assim que funciona. Você tem que fazer uma investigação da correlação de forças políticas dentro do Congresso Nacional, o que você vai precisar\", acrescentou.",
+      "Lula também afirmou que quem fizer parte da gestão tem que estar com \"100% de disposição de cumprir o programa de governo\".",
+      "Lula também explicou que todos os convidados para o seu governo, até agora, passaram pelo crivo da Agência Brasileira de Inteligência (Abin) e da Polícia Federal (PF), para verificar possíveis implicações legais que pudessem impedir a nomeação.",
+      "Ainda sobre a necessidade de garantir governabilidade, Lula ponderou o fato de estar escolhendo pessoas indicadas pelos próprios partidos, com o compromisso de estarem diretamente alinhados à base do governo no Congresso. O presidente alertou que exigirá lealdade total das legendas que tiverem presença no governo.",
+      "\"Se um partido que está no governo não votar no governo, os ministros estão convidados a sair do governo e voltar a ser oposição. É simples assim. Eu não posso escolher o ministério só a partir da minha vontade. Para mim seria ótimo. O ideal seria que eu tivesse tanta gente no Congresso Nacional que eu pudesse montar um governo só do PT. A segunda coisa boa era se eu pudesse governar só com os partidos de esquerda. E isso não é possível\", disse.",
+      "Ao anunciar Kassab, o presidente elogiou a trajetória do ex-prefeito paulistano, como alguém com competência para ocupar qualquer cargo público.",
+      "Embora só tenha citado o nome de Kassab pelo PSD, Lula informou que o partido também ocupará outro ministério, sinalizando um nome do Ceará. Ele provavelmente se referia ao deputado federal Domingos Neto (PSD-CE), cotado para assumir o Ministério da Agricultura, de acordo com matérias na imprensa."
+    ]
+  },
+  {
+    "id": "ebc-1713455",
+    "title": "Programação leva público ao Museu da Imagem e do Som no Rio",
+    "summary": "O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta Brasilidades, a cultura como caminho da transformação social.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/programacao-diversa-leva-publico-ao-museu-da-imagem-e-do-som-no-rio",
+    "publishedAt": "26/12/2026 às 14:37",
+    "category": "Política",
+    "ingestedAt": "26/12/2026 às 19:38",
+    "imageUrl": "https://imagens.ebc.com.br/-YZxEtipPsJWHvLJ7oZe3aZGt4g=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/09/0g0a9306.jpg?itok=6M9qbW1u",
+    "imageCaption": "Programação leva público ao Museu da Imagem e do Som no Rio",
+    "imageCredit": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+    "imageAlt": "Programação leva público ao Museu da Imagem e do Som no Rio",
+    "author": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+    "tags": [
+      "Cultura",
+      "Museu da Imagem e do Som",
+      "Rio de Janeiro",
+      "programação gratuita",
+      "Política"
+    ],
+    "content": [
+      "O Museu da Imagem e do Som do Rio (MIS) continua até 31 de janeiro com a Temporada de Encontros e Memórias. Neste sábado (26), às 16h, o historiador, escritor e compositor Luiz Antônio Simas apresenta a aula aberta Brasilidades, a cultura como caminho da transformação social. A entrada é gratuita.",
+      "O escritor vai abordar os \"saberes que nascem nas ruas, nos terreiros, nas quadras e nos botequins como formas de inteligência e conhecimento\". A proposta é reconhecer a sabedoria popular como conhecimento legítimo, para além de uma perspectiva folclórica.",
+      "Com vista privilegiada para a Praia de Copacabana, Zona Sul do Rio, o projeto ocorre no terraço do MIS, na primeira programação cultural aberta ao público no espaço.",
+      "Amanhã (27), haverá roda com o grupo Samba du Black que apresenta grandes sucessos de samba raiz, suingue, MPB e pagodes dos anos 1990.",
+      "Até 31 de janeiro, a programação prevê shows de artistas, teatro infantil, oficinas de fotografia e percussão, encontros com roteiristas de cinema e de DJs, atividades de pré-carnaval, incluindo o ensaio geral do Bloco Quizomba. O encerramento será com o espetáculo Nara Canta Chico, de Nara Takimoto e Pedro Milman.",
+      "O cantor, compositor, saxofonista e um dos fundadores do Kid Abelha, George Israel se apresenta em janeiro, no sábado (2), às 19h. O músico participou da criação de alguns dos sucessos da banda ao longo de mais de duas décadas. No mesmo horário, no domingo (3), tem o encontro de DJs que reúne DJ Tetty, DJ Poly e DJ Fran em uma apresentação dedicada à música e à cultura das pistas.",
+      "O cantor e compositor Altay Veloso subirá ao palco no sábado seguinte (9), às 19h. Na carreira que começou nos anos 1980, teve composições gravadas por intérpretes como Alcione, Elba Ramalho, Emílio Santiago e Jorge Aragão. Também é autor da ópera Alabê de Jerusalém, obra que reúne referências musicais e culturais afro-brasileiras.",
+      "O espetáculo Enrolados: a história da Rapunzel, da Cia. Faz Assim, vai receber o público infantil A programação infantil, no domingo (10), às 17h,.",
+      "Um encontro com roteiristas de cinema para uma conversa sobre criação e escrita audiovisual está marcado para o dia 16 de janeiro, às 19h. “A atividade oferece ao público a oportunidade de conhecer os processos criativos e os caminhos que dão origem às narrativas da sétima arte”.",
+      "A música vai esquentar o dia seguinte, às 18h, com a apresentação do grupo Samba pra Roda com “um repertório dedicado ao gênero, celebrando o samba como manifestação cultural e espaço de convivência”.",
+      "Entre as atividades formativas, o jornalista e fotógrafo Diego Insfran conduz no dia 23 de janeiro, às 11h, uma nova oficina de fotografia. No dia seguinte, a atividade é dedicada ao Movimento das Mulheres Sambistas em uma oficina de percussão, às 18h, e a apresentação do Bloco da YAYA, às 19h. “Feminista e ativista, o bloco é idealizado e conduzido por mulheres, com bateria, cantoras e produção lideradas por integrantes ou mulheres formadas pelo Movimento das Mulheres Sambistas”.",
+      "Em agenda antecipada, o clima de carnaval chega no dia 30 de janeiro, às 17h, com o ensaio geral do Bloco Quizomba, que foi criado no Rio de Janeiro, em 2001, a partir de uma oficina de percussão. Depois disso, foi para as ruas com a intenção de celebrar a diversidade da música brasileira.",
+      "No repertório, marchinhas, samba, MPB e sucessos de nomes como Tim Maia, Jorge Ben Jor, Paralamas do Sucesso, Titãs, O Rappa e Alceu Valença prometem colocar o público no ritmo da folia.",
+      "O espetáculo Nara Canta Chico, que vai fazer o encerramento da temporada no dia 31 de janeiro, às 19h, passeia pelo repertório do compositor Chico Buarque e de seus parceiros musicais em apresentação intimista de voz e piano. A cantora e atriz Nara Takimoto vai levar ao público canções marcantes, como Futuros Amantes, Folhetim, Olhos nos Olhos e O Que Será e contará histórias e curiosidades sobre as composições. Nara divide a apresentação com o pianista Pedro Milman.",
+      "A Temporada de Encontros e Memórias (TEM) é realizada pela Abellie Produções, com patrocínio da Claro e da Secretaria de Estado de Cultura e Economia Criativa (SececRJ), por meio da Lei Estadual de Incentivo à Cultura.",
+      "Para a sócia-diretora da Abellie Produções, Dani Magalhães, a escola pela diversidade na programação é importante porque vai permitir que públicos diferentes encontrem motivos para visitar o museu, descobrindo novas possibilidades a cada fim de semana.",
+      "“Nossa expectativa é que a Temporada de Encontros e Memórias seja o começo de uma relação duradoura entre o MIS e a cidade, contribuindo para que o museu seja cada vez mais reconhecido também como um lugar de encontro, circulação de ideias e experiências culturais”, afirmou, em texto divulgado pela assessoria de imprensa."
+    ]
+  },
+  {
     "id": "ebc-1713449",
     "title": "Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
     "summary": "O presidente Luiz Inácio Lula da Silva se manifestou nesse sábado (26) sobre o trágico incêndio em um lar de idosos no município de Porto Belo (SC), que deixou 14 mortos e outros sete feridos. A tragédia ocorreu na noite de sexta-feira (25) na casa de repouso Lírio do Campo.",
@@ -100,7 +245,7 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "Geral",
       "Calor Extremo",
       "Rio de Janeiro",
-      "emergência ambiental",
+      "Emergência Ambiental",
       "meteorologia"
     ],
     "content": [
@@ -1352,95 +1497,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
     ]
   },
   {
-    "id": "ebc-1713318",
-    "title": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-    "summary": "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
-    "publishedAt": "24/12/2026 às 12:06",
-    "category": "Economia",
-    "ingestedAt": "24/12/2026 às 13:10",
-    "imageUrl": "https://imagens.ebc.com.br/4P-VtXE2lw6Vg8Y9BMYQkhtspBM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/_raf1006_1.jpg?itok=32-EEN3-",
-    "imageCaption": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-    "imageCredit": "Vitor Abdala - Repórter da Agência Brasil",
-    "imageAlt": "Decreto que fixa salário mínimo em R$ 1.743 é publicado",
-    "author": "Vitor Abdala - Repórter da Agência Brasil",
-    "tags": [
-      "Economia",
-      "Salário Mínimo",
-      "2027",
-      "Diário Oficial"
-    ],
-    "content": [
-      "A Presidência da República publicou o decreto que fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro. O documento foi publicado em edição extra do Diário Oficial da União nesta quarta-feira (23).",
-      "O aumento, em relação ao salário mínimo atual (R$ 1.621), é de R$ 122, ou seja, 7,5%.",
-      "Segundo o decreto, o valor diário do salário mínimo corresponderá a R$ 58,10 . Para uma carga horária semanal de 42 horas, o valor por hora será de R$ 8,30. Para uma carga semanal de 40 horas, limite máximo de trabalho ordinário a partir de 16 de dezembro, será de R$ 8,72."
-    ]
-  },
-  {
-    "id": "ebc-1713323",
-    "title": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
-    "summary": "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF).",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/prf-intensifica-fiscalizacao-nas-rodovias-que-cortam-o-rio",
-    "publishedAt": "24/12/2026 às 11:43",
-    "category": "Política",
-    "ingestedAt": "24/12/2026 às 13:10",
-    "imageUrl": "https://imagens.ebc.com.br/y9npZX3Ldk10gFRo-E6lH_mbc24=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/17/74895ae1-74a3-4716-86e0-62d3c66b3ed7.jpg?itok=Mg-HJPAV",
-    "imageCaption": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
-    "imageCredit": "Douglas Corrêa - Repórter da Agência Brasil",
-    "imageAlt": "PRF intensifica fiscalização nas rodovias que cortam o Rio",
-    "author": "Douglas Corrêa - Repórter da Agência Brasil",
-    "tags": [
-      "Geral",
-      "PRF",
-      "Operação Natal",
-      "Rio de Janeiro",
-      "Fiscalização"
-    ],
-    "content": [
-      "A fiscalização nas rodovias federais que cortam o estado do Rio de Janeiro durante o feriado de Natal é intensificada pela Polícia Rodoviária Federal (PRF). A Operação Natal, que começou nesta quinta-feira (24), vai atér domingo (27), período em que a expectativa é de aumento no fluxo de veículos em razão das viagens e confraternizações de fim de ano.",
-      "Entre as as prioridades da fiscalização está o uso obrigatório do cinto de segurança por todos os ocupantes dos veículos, inclusive no banco traseiro . Também haverá atenção especial ao transporte de crianças, verificando a utilização correta dos dispositivos de retenção, como bebê-conforto, cadeirinha e assento de elevação, conforme a idade, o peso e a altura.",
-      "Além dessas infrações, os policiais rodoviários federais vão fiscalizar comportamentos que representam riscos à segurança viária, como excesso de velocidade, ultrapassagens proibidas, embriaguez ao volante e uso do celular durante a condução.",
-      "A operação integra as ações da Operação Rodovida, iniciativa nacional da PRF voltada à prevenção de acidentes e à redução de mortes no trânsito durante os períodos de maior movimentação nas rodovias.",
-      "Em caso de emergência nas rodovias federais, a PRF pode ser acionada pelo telefone 191."
-    ]
-  },
-  {
-    "id": "ebc-1713320",
-    "title": "Onda de calor predomina em grande parte do país neste Natal",
-    "summary": "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/calor-deve-predominar-na-maior-parte-do-pais",
-    "publishedAt": "24/12/2026 às 11:22",
-    "category": "Política",
-    "ingestedAt": "24/12/2026 às 13:10",
-    "imageUrl": "https://imagens.ebc.com.br/a0jHTgSX3Xd7AEeuADwSYNznVQU=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/26/img_2793-10.jpg?itok=HOF2E8Sf",
-    "imageCaption": "Onda de calor predomina em grande parte do país neste Natal",
-    "imageCredit": "Fabíola Sinimbú - Repórter da Agência Brasil",
-    "imageAlt": "Onda de calor predomina em grande parte do país neste Natal",
-    "author": "Fabíola Sinimbú - Repórter da Agência Brasil",
-    "tags": [
-      "Meio Ambiente",
-      "regiões Centro-Oeste",
-      "Sudeste",
-      "Sul",
-      "Calor"
-    ],
-    "content": [
-      "Altas temperaturas devem predominar em grande parte do país, especialmente nas regiões Centro-Oeste, Sudeste, Sul e interior do Nordeste. Nesses locais, o Instituto Nacional de Meteorologia (Inmet) anunciou alerta de grande perigo por conta da onda de calor que deve permanecer até segunda-feira (28). As temperaturas podem ficar até 5 °C acima da média para o período em alguns locais.",
-      "No dia de Natal e no último final de semana de 2026, o Brasil terá poucas chuvas, especialmente no interior do país. Apenas o oeste da região Norte e o extremo sul da Região Sul terão chuvas nos próximos dias, informa o Inmet.",
-      "No Norte do país, as chuvas devem se concentrar especialmente nos estados do Amazonas, Acre, no oeste e norte de Rondônia, no oeste do Pará e em áreas do sul de Roraima. No sudeste do Pará e no Tocantins, as chuvas podem ocorrer de forma mais isolada. Em Boa vista a temperatura máxima chega a 37 °C.",
-      "Na Região Sul, as chuvas ficarão concentradas no centro-sul do estado do Rio Grande do Sul, com atenção especial para a faixa de fronteira com o Uruguai. Nas demais áreas do estado, em Santa Catarina e no Paraná pode chover com menos intensidade. Em Florianópolis a máxima chega a 37 °C.",
-      "No Centro-Oeste brasileiro o calor e a umidade podem formar nuvens e provocar chuvas isoladas em alguns locais de Goiás e do Mato Grosso. Em Cuiabá, os termômetros podem atingir os 39 °C.",
-      "Na Região Sudeste, as chuvas isoladas também podem cair sobre o Triângulo Mineiro e no norte de São Paulo. No Rio de Janeiro, a temperatura máxima pode chegar a 40 °C.",
-      "No Nordeste do país as chuvas localizadas podem ocorrer apenas no litoral do Maranhão e do Ceará, em outras regiões do Maranhão e do Piauí. O calor e baixa umidade exigem atenção no interior da região, alcançando até o norte de Minas-Gerais, no Centro-Oeste. A maior temperatura entre as capitais será em Teresina, onde os termômetros podem chegar a 39 °C."
-    ]
-  },
-  {
     "id": "ibge-49182",
     "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
     "summary": "O podcast \"Segundo o IBGE\" lança, nesta quinta-feira (24/12), o quarto episódio da série especial baseada na 2ª edição do informativo Pessoas com Deficiência e as Desigualdades Sociais no Brasil.",
@@ -1700,36 +1756,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "“A mudança torna a consulta e a conversão de moedas mais simples, intuitiva e organizada\", destaca Fernando Fontes, Coordenador de Comunicação Digital e Novas Mídias Institucionais no Departamento de Comunicação (Comun) do BC e responsável pela atualização.",
       "Ressalta-se que, com a nova página, mantém-se o alerta de que o BC “não assume qualquer responsabilidade pela não simultaneidade ou falta das informações prestadas, assim como por eventuais erros de paridades das moedas, ou qualquer outro, salvo a paridade relativa ao dólar dos Estados Unidos da América em relação ao real\".",
       "Além disso, a instituição “n​​ão se responsabiliza pelos atrasos ou indisponibilidade de serviços de telecomunicação, interrupção, falha ou pelas imprecisões no fornecimento dos serviços ou informações. Não assume, também, responsabilidade por qualquer perda ou dano oriundo de tais interrupções, atrasos, falhas ou imperfeições, bem como pelo uso inadequado das informações contidas na transação\"."
-    ]
-  },
-  {
-    "id": "ebc-1713105",
-    "title": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
-    "summary": "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/brasil-encerra-world-masters-de-judo-com-um-ouro-e-dois-bronzes",
-    "publishedAt": "21/12/2026 às 21:44",
-    "category": "Esportes",
-    "ingestedAt": "21/12/2026 às 22:12",
-    "imageUrl": "https://imagens.ebc.com.br/EdOiVivJlqkBSqVKUYEhlXP-NDo=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/21/guilherme_schimidt_bronze_world_masters_judo_2026.jpg.jpg?itok=pfzfoOjH",
-    "imageCaption": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
-    "imageCredit": "Agência Brasil",
-    "imageAlt": "Brasil encerra World Masters de Judô com um ouro e dois bronzes",
-    "author": "Agência Brasil",
-    "tags": [
-      "Esportes",
-      "Guilherme Schimidt",
-      "World Masters de Judô",
-      "Ouro",
-      "Nauana Silva"
-    ],
-    "content": [
-      "O Brasil subiu ao pódio três vezes (um ouro e dois bronzes) no World Masters de Judô, última competição de 2026, com os atletas mais bem ranqueados de cada categoria de peso. No encerramento da disputa em Dushanbe (Tajiquistão) no domingo (20), o brasiliense Guilherme Schimidt garantiu a medalha de bronze na categoria até 90 quilos. Na véspera, a paulista Nauana Silva já havia conquistado o ouro nos 70 kg e Shirlen Nascimento o bronze nos 57 kg na sexta (18), primeiro dia de lutas. Os medalhistas somaram pontos no ranking classificatório para a Olimpíada de Los Angeles 2028.",
-      "Bronze olímpico por equipes nos Jogos de Paris, Schimidt subiu ao pódio com vitória de virada sobre o georgiano Luka Javakhishvill, segundo cabeça de chave do torneio. O pódio no World Masters coroou uma temporada ímpar na carreira do judoca de 26 anos.",
-      "O brasiliense foi bronze no Grand Slam de Tibilisi em março e, na sequência, faturou duas pratas (Grand Slam de Astana e Grand Prix de Qingdão), bronze no Grand Prix de Lima e duas vezes ouro (Grand Slam de Budapeste e Grand Prix de Zagreb). Após o bronze em Dushanbe, Schimidt subiu para a terceira posição no ranking mundial dos 90kg.",
-      "No sábado (19), Nauana tornou-se a quinta atleta na história do judo brasileiro a ser campeã do World Masters, juntando-se a Mayra Aguiar, Rafael Silva, Maria Portela e Daniel Cargnin. A judoca paulista superou na final dos 70 kg a russa Madina Butkereit, atual vice-campeã olímpica. Desde abril, quando subiu de categoria (dos 63 kg para 70 kg) Nauana foi ouro no Pan-Americano, no Panamá, e um bronze Grand Slam de Astana.",
-      "Quem saiu do World Masters com medalha de bronze no pescoço foi Shirlen Nascimento, após passar por quatro lutas. Na úlitma delas, derrotou a mongol Ariunzaya Terbish. Atul número 5 do mundo nos 57 kg, a paranaense fecha o ano em alta. Foi bicampeã pan-americana, prata no Grand Slam de Abu Dhabi e ouro no Grand Pri de Zagreb."
     ]
   },
   {
