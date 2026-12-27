@@ -5,6 +5,74 @@ export type NewsArticle = NewsItem;
 
 export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
   {
+    "id": "ebc-1713461",
+    "title": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+    "summary": "Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da capital paulista, às 15h.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/cidade-de-sao-paulo-tem-dia-mais-quente-do-ano-com-372degc",
+    "publishedAt": "26/12/2026 às 17:08",
+    "category": "Política",
+    "ingestedAt": "27/12/2026 às 01:38",
+    "imageUrl": "https://imagens.ebc.com.br/XOFxPLKfRpk-gUQax0ENCRQ2uEM=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2024/08/31/calor_ibirapuera_04_0.jpg?itok=_230V2pX",
+    "imageCaption": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+    "imageCredit": "Agência Brasil",
+    "imageAlt": "Cidade de São Paulo tem dia mais quente do ano, com 37,2°C",
+    "author": "Agência Brasil",
+    "tags": [
+      "Meio Ambiente",
+      "Calor",
+      "Emergência Ambiental",
+      "São Paulo",
+      "Inmet"
+    ],
+    "content": [
+      "Os termômetros na capital São Paulo registraram neste sábado (26) a maior temperatura do ano: 37,2 graus Celsius (°C). O dado é do Instituto Nacional de Meteorologia (Inmet) e a marca foi aferida no bairro de Interlagos, Zona Sul da capital paulista, às 15h.",
+      "Apesar da temperatura elevada, a máxima histórica ainda são os 37,8°C registrados em 2014.",
+      "A cidade de São Paulo vem quebrando recordes de calor nesta semana. Na última quinta (25), os termômetros marcaram 36,6°C, que foi a maior temperatura para um dia de Natal em 83 anos, desde 1943.",
+      "Segundo a Defesa Civil de São Paulo, a onda de calor vai persistir em todo o estado até a próxima quinta-feira (31), mantendo temperaturas elevadas em praticamente todas as regiões.",
+      "As máximas devem chegar a pelo menos 35°C, com possibilidade de atingir 42°C em pontos isolados das regiões oeste e noroeste.",
+      "Ainda de acordo com a Defesa Civil, a passagem de uma frente fria no domingo (27) e segunda-feira (28) cria condições para tempestades com raios, granizo e rajadas de vento que podem chegar a 75 quilômetros por hora (km/h)."
+    ]
+  },
+  {
+    "id": "ebc-1713460",
+    "title": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+    "summary": "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio.",
+    "source": "Agência Brasil",
+    "sourceUrl": "https://agenciabrasil.ebc.com.br",
+    "articleUrl": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-do-rio-apura-morte-de-jovem-na-cidade-de-deus",
+    "publishedAt": "26/12/2026 às 17:00",
+    "category": "Política",
+    "ingestedAt": "27/12/2026 às 01:38",
+    "imageUrl": "https://imagens.ebc.com.br/vf337nnp5k32KxscGeymYXXgjgY=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/03/04/_d6a0205.jpg?itok=BsOU3Duc",
+    "imageCaption": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+    "imageCredit": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+    "imageAlt": "Polícia do Rio apura morte de jovem na Cidade de Deus",
+    "author": "Cristina Indio do Brasil - Repórter da Agência Brasil",
+    "tags": [
+      "Geral",
+      "Polícia do Rio",
+      "morte de jovem",
+      "Daniel dos Santos",
+      "adolescente"
+    ],
+    "content": [
+      "A Polícia Civil do Rio de Janeiro investiga a morte do adolescente de 16 anos, Daniel dos Santos, após ser atingido no peito por um disparo na Cidade de Deus, zona sudoeste do Rio.",
+      "De acordo com a Secretaria de Estado da Polícia Civil (Sepol), as investigações estão sob responsabilidade da Delegacia de Homicídios da Capital (DHC). Segundo o órgão, a denúncia da família de que a bala que feriu o jovem teria saído da arma de um policial militar está sendo investigada.",
+      "“A arma de um policial militar envolvido foi recolhida e será submetida à perícia. Testemunhas são ouvidas e outras diligências estão em andamento para esclarecer os fatos.”",
+      "Em vídeos postados nas redes sociais, moradores e parentes mostram a revolta com a morte do jovem. Em áudio, uma mulher afirma que Daniel estava com amigos soltando bombinhas quando foi atingido.",
+      "“Ele estava soltando bombinha do lado do DPO [Destacamento de Policiamento Ostensivo da Polícia Militar]. Ele e mais umas crianças. Aí o policial atirou e o tiro pegou no tórax. O menino já caiu morto.”",
+      "A família quer que as imagens das câmeras ao redor do DPO sejam analisadas nas investigações. “Tem três câmeras aqui, todas funcionando. Dá para ver pelo infravermelho. Lá de cima soltaram um tiro e mataram o moleque. Aí eu pergunto para vocês. Como é que a favela não se revolta desse jeito?”, afirmou o parente indignado com a morte de Daniel.",
+      "Moradores da Cidade de Deus e familiares do adolescente protestaram pela morte do adolescente na madrugada deste sábado (26), em frente à Unidade de Polícia Pacificadora (UPP), da Cidade de Deus. Os manifestantes atravessaram um ônibus na Estrada Miguel Salazar Mendes de Moraes, uma das principais vias da localidade, e atearam fogo em lixeiras.",
+      "Daniel foi levado para uma Unidade de Pronto Atendimento (UPA) da região, mas chegou sem vida.",
+      "“A coordenação da UPA Cidade de Deus informa que a vítima chegou à unidade na madrugada deste sábado (26) já sem vida. A equipe médica realizou manobras de reanimação, mas, infelizmente, não foi possível reverter o quadro”, informou em nota, acrescentando que o corpo foi encaminhado ao Instituto Médico Legal (IML).",
+      "Também em nota, a assessoria de imprensa da Secretaria de Estado de Polícia Militar (SEPM) informou que, conforme o comando do 18º BPM (Jacarepaguá), um adolescente foi atingido por disparo de arma de fogo na Cidade de Deus, na madrugada deste sábado (26). “Ele foi socorrido e encaminhado a uma Unidade de Pronto Atendimento da região, mas não resistiu aos ferimentos”.",
+      "A nota destaca que a Corregedoria-Geral da Corporação também apura as circunstâncias do ocorrido. “Foi acionada e atua para esclarecer os fatos. A secretaria colabora integralmente com as investigações conduzidas pela Polícia Civil”, completou.",
+      "A SEPM acrescentou que durante a manifestação de parentes e moradores após o jovem ser atingido, equipes de Rondas Especiais e Controle de Multidão (Recom) e do 18º BPM atuaram no local, e a situação foi controlada. “O policiamento permanece reforçado na região.”"
+    ]
+  },
+  {
     "id": "ebc-1713459",
     "title": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
     "summary": "Campeões da Libertadores e da Copa do Brasil em 2026, o zagueiro Gustavo Gómez e o atacante Flaco López, do Palmeiras, estão na final do prêmio Rei da América de 2026 . A premiação é uma realização do jornal El País , do Uruguai.",
@@ -1415,85 +1483,6 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "O pai pode receber o auxílio mesmo se a mãe receber o salário-maternidade. Para receber o salário-paternidade, no entanto, é preciso estar em uma das seguintes categorias: trabalhadores com carteira assinada, empregados domésticos, trabalhadores avulsos, contribuintes individuais (aqui se incluem os autônomos e microempreendedores individuais - MEI), segurados especiais (trabalhadores rurais), segurados facultativos (que contribuem para o INSS mesmo sem obrigação) e desempregados que ainda mantêm a qualidade de segurado.",
       "O pagamento será feito pela empresa, no caso dos trabalhadores com carteira assinada, ou diretamente pela Previdência Social, conforme a categoria do segurado. Para receber o benefício, é necessário apresentar a certidão de nascimento, o termo de adoção ou o termo de guarda judicial para fins de adoção. O afastamento do trabalho ou de outras atividades remuneradas durante o período do benefício é obrigatório.",
       "O pedido pode ser feito pelo site do INSS , pelo aplicativo Meu INSS ou pelo telefone 135. A central telefônica funciona de segunda a sábado, das 7h às 22h (horário de Brasília)."
-    ]
-  },
-  {
-    "id": "ebc-1713332",
-    "title": "Defeso do caranguejo-uçá já está em vigor em dez estados",
-    "summary": "A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, da Paraíba, de Pernambuco, Alagoas, Sergipe e da Bahia.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/defeso-do-caranguejo-uca-ja-esta-em-vigor-em-dez-estados-0",
-    "publishedAt": "24/12/2026 às 12:39",
-    "category": "Política",
-    "ingestedAt": "24/12/2026 às 14:53",
-    "imageUrl": "https://imagens.ebc.com.br/GdF0f4gQzruwcZI5Y99taAZKnyA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/caranguejo-uca-acervo-icmbio.jpg?itok=22BNNjiR",
-    "imageCaption": "Defeso do caranguejo-uçá já está em vigor em dez estados",
-    "imageCredit": "Fabíola Sinimbú - Repórter da Agência Brasil",
-    "imageAlt": "Defeso do caranguejo-uçá já está em vigor em dez estados",
-    "author": "Fabíola Sinimbú - Repórter da Agência Brasil",
-    "tags": [
-      "Meio Ambiente",
-      "Caranguejo-uçá",
-      "Defeso",
-      "Captura",
-      "Proibição"
-    ],
-    "content": [
-      "A captura, o transporte, beneficiamento, a industrialização e comercialização do caranguejo-uçá já está suspensa nos estados do Pará, Maranhão, Piauí, Ceará, Rio Grande do Norte, da Paraíba, de Pernambuco, Alagoas, Sergipe e da Bahia.",
-      "Os períodos de defeso para proteção da espécie na chamada andada reprodutiva, quando o caranguejo-uçá deixa a sua toca para acasalar, foi estabelecido em portaria dos Ministérios da Pesca e Aquicultura (MPA) e do Meio Ambiente e Mudança do Clima (MMA).",
-      "A publicação estabelece a suspensão em três temporadas até 2029, sendo que na primeira temporada, para os anos de 2026/2027, a suspensão vai vigorar em seis períodos para os dez estados e em um período separado para o Maranhão, Piauí, Ceará, Rio Grande do Norte, Paraíba, Alagoas, Sergipe e Bahia.",
-      "Confira o calendário da primeira temporada:",
-      "1º período - 23 de dezembro de 2026 a 28 de dezembro de 2026",
-      "2º período - de 22 de janeiro de 2027 a 27 de janeiro de 2027",
-      "3º período - de 20 de fevereiro de 2027 a 25 de fevereiro de 2027",
-      "4º período - de 8 de março de 2027 a 13 de março de 2027 (Período exclusivo para MA, PI, CE, RN, PB, PE, AL, SE e BA)",
-      "5º período - de 22 de março de 2027 a 27 de março de 2027",
-      "6º período - de 6 de abril de 2027 a 11 de abril de 2027",
-      "7º período - de 20 de abril de 2027 a 25 de abril de 2027",
-      "O estado do Amapá tem calendário próprio, que corresponde ao período de andada no estado . A primeira temporada de 2027 terá sete períodos, com início em 4 de julho, conforme o calendário a seguir:",
-      "1º período - 4 de julho de 2027 a 9 de julho de 2027;",
-      "2º período - 2 de agosto de 2027 a 7 de agosto de 2027;",
-      "3º período - 31 de agosto de 2027 a 5 de setembro de 2027;",
-      "4º período - 29 de setembro de 2027 a 4 de outubro de 2027;",
-      "5º período - 15 de outubro de 2027 a 20 de outubro de 2027;",
-      "6º período - 29 de outubro de 2027 a 3 de novembro de 2027; e",
-      "7º período - de 14 de novembro de 2027 a 19 de novembro de 2027;",
-      "De acordo com nota do Ministério da Pesca e Aquicultura, a manutenção de caranguejo-uçá vivo em cativeiro ou de estoque congelado, inteiro ou em partes, para beneficiamento e comercialização no período, deve ser informada ao Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama).",
-      "Nesse caso, deve ser apresentada a Declaração de Estoque até o último dia útil que anteceder o início de cada período de defeso, conforme o modelo estabelecido na Portaria Interministerial nº 16, de 18 de dezembro de 2024, do Ministério da Pesca e Aquicultura e do Ministério do Meio Ambiente e Mudança do Clima.",
-      "De acordo com nota divulgada pelo MPA, pescadores, comerciantes de pescado e demais integrantes da cadeia produtiva devem ficar atentos ao calendário e cumprir as restrições previstas na regulamentação.",
-      "Os demais períodos de suspensão para as próximas temporadas, entre dezembro de 2027 e novembro de 2029, podem ser consultados na portaria deste ano ou no site do MPA ."
-    ]
-  },
-  {
-    "id": "ebc-1713326",
-    "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-    "summary": "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao território cubano.",
-    "source": "Agência Brasil",
-    "sourceUrl": "https://agenciabrasil.ebc.com.br",
-    "articleUrl": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-    "publishedAt": "24/12/2026 às 12:17",
-    "category": "Governo",
-    "ingestedAt": "24/12/2026 às 13:10",
-    "imageUrl": "https://imagens.ebc.com.br/goi-PofoEC22_avrFokUq4HK-7M=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/pzzb1932.jpg?itok=kbECLwRO",
-    "imageCaption": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-    "imageCredit": "Alex Rodrigues - Repórter da Agência Brasil",
-    "imageAlt": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-    "author": "Alex Rodrigues - Repórter da Agência Brasil",
-    "tags": [
-      "Internacional",
-      "Governo Brasileiro",
-      "declarações dos EUA",
-      "Cuba",
-      "exercícios militares"
-    ],
-    "content": [
-      "O governo brasileiro repudiou as recentes ameaças dos Estados Unidos contra Cuba. Em nota divulgada na noite desta quarta-feira (23), o Ministério das Relações Exteriores critica a realização de exercícios militares pelos EUA, próximo ao território cubano.",
-      "Para o governo federal, os exercícios militares estadunidenses se somam ao bloqueio econômico “imposto ilegalmente” à ilha e representam mais uma ameaça à paz e à segurança na América Latina e no Caribe.",
-      "“A escalada da situação em Cuba é mais uma evidência das graves consequências da paralisia do Conselho de Segurança das Nações Unidas e do enfraquecimento deliberado das instituições multilaterais”, finaliza o governo brasileiro.",
-      "O posicionamento do governo brasileiro ocorre em um momento em que se multiplicam, na imprensa, notícias sobre uma possível ação militar dos Estados Unidos contra Cuba. Na semana passada, o presidente Donald Trump afirmou que algo “muito dramático” acontecerá em Cuba dentro de dois anos ou menos e que haverá responsáveis cubanos que “não terão opção senão cair”. Trump, contudo, não comentou se a Casa Branca planeja uma operação militar contra o regime cubano.",
-      "No último dia 19, ao discursar no encerramento da 8ª sessão ordinária da Assembleia Nacional do Poder Popular, o presidente de Cuba, Miguel Mario Díaz-Canel Bermúdez, sustentou que o povo cubano é o único senhor do seu destino . De acordo com Díaz-Canel, 2026 ficará inscrito na história cubana como “um dos mais terríveis, senão o mais terrível”, devido ao acúmulo de ameaças e agressões contra a ilha.",
-      "“Cuba não deseja um confronto com os Estados Unidos, como vem afirmando há quase sete décadas”, assegurou Díaz-Canel. “Estamos convencidos de que é possível chegar a um entendimento baseado no diálogo e que muitas questões de interesse para ambos os povos e países podem encontrar consenso, mas sem a expectativa ingênua e indigna de que Cuba renuncie às suas prerrogativas soberanas, à Revolução e ao socialismo.”"
     ]
   },
   {

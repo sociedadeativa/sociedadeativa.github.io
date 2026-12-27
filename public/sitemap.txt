@@ -12,6 +12,8 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713461/
+https://sociedadeativa.github.io/noticias/ebc-1713460/
 https://sociedadeativa.github.io/noticias/ebc-1713459/
 https://sociedadeativa.github.io/noticias/ebc-1713457/
 https://sociedadeativa.github.io/noticias/ebc-1713456/
@@ -50,8 +52,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713368/
 https://sociedadeativa.github.io/noticias/ebc-1713339/
 https://sociedadeativa.github.io/noticias/ebc-1713340/
 https://sociedadeativa.github.io/noticias/ebc-1713333/
-https://sociedadeativa.github.io/noticias/ebc-1713332/
-https://sociedadeativa.github.io/noticias/ebc-1713326/
 https://sociedadeativa.github.io/noticias/ibge-49182/
 https://sociedadeativa.github.io/noticias/camara-1332465-comissao-aprova-criacao-de-sis/
 https://sociedadeativa.github.io/noticias/ebc-1713271/
