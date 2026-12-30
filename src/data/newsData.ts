@@ -64,8 +64,8 @@ export const OFFICIAL_NEWS_ARTICLES: NewsItem[] = [
       "“O restabelecimento das autorizações depende das garantias prestadas e de sua validação de acordo com os procedimentos europeus, setor por setor”, disse comunicado da UE publicado no dia 11 de novembro.",
       "O governo brasileiro, por sua vez, contesta esse entendimento e afirma que a legislação nacional já restringe o uso de antimicrobianos como promotores de crescimento, seguindo referências internacionais.",
       "No final de outubro, uma auditoria realizada no Brasil concluiu que as obrigações dos exportadores “estavam plenamente operacionais e apresentaram provas suficientes do seu funcionamento eficaz”. Contudo, a proibição segue vigente.",
-      "Aprovada no Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva em 11 de abril de 2025, a Lei da Reciprocidade (nº 15.122) foi motivada, entre outros motivos, pelos tarifaços aplicados pelos Estados Unidos (EUA) contra o Brasil.",
-      "A lei estabelece mecanismos de respostas do Brasil a ações, políticas ou práticas unilaterais de outro país que impacte negativamente a competitividade econômica do Brasil. Ou seja, se um país adota uma medida que o prejudique o comércio brasileiro, o governo pode adotar contramedidas na mesma proporção do prejuízo econômico causado ao Brasil.",
+      "Aprovada no Congresso Nacional e sancionada pelo presidente Luiz Inácio Lula da Silva em 11 de abril de 2025, a Lei da Reciprocidade (nº 15.122) foi motivada, entre outros motivos, pelos tarifaços aplicados pelos Estados Unidos contra o Brasil.",
+      "A lei estabelece mecanismos de respostas do Brasil a ações, políticas ou práticas unilaterais de outro país que impacte negativamente a competitividade econômica do Brasil. Ou seja, se um país adota uma medida que prejudique o comércio brasileiro, o governo pode adotar contramedidas na mesma proporção do prejuízo econômico causado ao Brasil.",
       "Dentre essas contramedidas, o Brasil pode impor tributos ou taxas, acabar com isenções ou modificar tarifas de importação, além de restringir importações de bens ou serviços."
     ]
   },
