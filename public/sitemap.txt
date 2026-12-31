@@ -12,6 +12,8 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713894/
+https://sociedadeativa.github.io/noticias/ebc-1713893/
 https://sociedadeativa.github.io/noticias/ebc-1713889/
 https://sociedadeativa.github.io/noticias/ebc-1713886/
 https://sociedadeativa.github.io/noticias/ebc-1713884/
@@ -54,8 +56,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713819/
 https://sociedadeativa.github.io/noticias/camara-1333202-lei-cria-semana-nacional-de-en/
 https://sociedadeativa.github.io/noticias/camara-1333206-dia-da-diversidade-surda-sera-/
 https://sociedadeativa.github.io/noticias/camara-1333199-romaria-de-veranopolis-rs-ganh/
-https://sociedadeativa.github.io/noticias/ebc-1713812/
-https://sociedadeativa.github.io/noticias/camara-1333174-lei-cria-a-rota-turistica-reli/
 https://sociedadeativa.github.io/noticias/bcb-21379-banco-central-abre-concurso-co/
 https://sociedadeativa.github.io/noticias/ebc-1713796/
 https://sociedadeativa.github.io/noticias/ibge-49203/
