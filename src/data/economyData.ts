@@ -85,7 +85,7 @@ export const OFFICIAL_ECONOMIC_INDICATORS: EconomicIndicator[] = [
     "sourceAgency": "IBGE - Coordenação de Índices de Preços",
     "sourceUrl": "https://www.ibge.gov.br/estatisticas/economicas/precos-e-custos/9258-indice-nacional-de-precos-ao-consumidor.html",
     "officialSeriesCode": "Tabela SIDRA 7062 / BCB 188",
-    "updatedAt": "30/12/2026",
+    "updatedAt": "31/12/2026",
     "frequency": "Mensal",
     "category": "Inflação",
     "description": "Calcula a variação do custo de vida para famílias com rendimento entre 1 e 5 salários mínimos. É o parâmetro legal de reajuste do salário mínimo e benefícios do INSS.",
