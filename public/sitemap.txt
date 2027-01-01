@@ -12,6 +12,8 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1713992/
+https://sociedadeativa.github.io/noticias/ebc-1713990/
 https://sociedadeativa.github.io/noticias/ebc-1713988/
 https://sociedadeativa.github.io/noticias/ebc-1713986/
 https://sociedadeativa.github.io/noticias/ebc-1713985/
@@ -56,8 +58,6 @@ https://sociedadeativa.github.io/noticias/camara-1333492-formacao-da-base-aliada
 https://sociedadeativa.github.io/noticias/camara-1332327-orcamento-de-2027-limita-espac/
 https://sociedadeativa.github.io/noticias/ebc-1713857/
 https://sociedadeativa.github.io/noticias/ebc-1713856/
-https://sociedadeativa.github.io/noticias/ebc-1713852/
-https://sociedadeativa.github.io/noticias/camara-1333220-lei-prorroga-prazo-para-estado/
 https://sociedadeativa.github.io/noticias/bcb-21379-banco-central-abre-concurso-co/
 https://sociedadeativa.github.io/noticias/ibge-49203/
 https://sociedadeativa.github.io/noticias/ibge-49192/
