@@ -12,6 +12,13 @@ https://sociedadeativa.github.io/clima/
 https://sociedadeativa.github.io/sobre/
 https://sociedadeativa.github.io/termos-de-uso/
 https://sociedadeativa.github.io/politica-de-privacidade/
+https://sociedadeativa.github.io/noticias/ebc-1714058/
+https://sociedadeativa.github.io/noticias/ebc-1714057/
+https://sociedadeativa.github.io/noticias/ebc-1714056/
+https://sociedadeativa.github.io/noticias/ebc-1714055/
+https://sociedadeativa.github.io/noticias/ebc-1714054/
+https://sociedadeativa.github.io/noticias/ebc-1714048/
+https://sociedadeativa.github.io/noticias/ebc-1714022/
 https://sociedadeativa.github.io/noticias/ebc-1714020/
 https://sociedadeativa.github.io/noticias/ebc-1714019/
 https://sociedadeativa.github.io/noticias/ebc-1714018/
@@ -48,13 +55,6 @@ https://sociedadeativa.github.io/noticias/ebc-1713875/
 https://sociedadeativa.github.io/noticias/ibge-49201/
 https://sociedadeativa.github.io/noticias/ebc-1713929/
 https://sociedadeativa.github.io/noticias/ebc-1713928/
-https://sociedadeativa.github.io/noticias/ebc-1713551/
-https://sociedadeativa.github.io/noticias/ebc-1713895/
-https://sociedadeativa.github.io/noticias/ebc-1713894/
-https://sociedadeativa.github.io/noticias/ebc-1713893/
-https://sociedadeativa.github.io/noticias/ebc-1713889/
-https://sociedadeativa.github.io/noticias/ebc-1713886/
-https://sociedadeativa.github.io/noticias/ebc-1713884/
 https://sociedadeativa.github.io/noticias/camara-1333303-prorrogada-isencao-de-taxa-de-/
 https://sociedadeativa.github.io/noticias/camara-1333314-nova-lei-garante-fala-da-defes/
 https://sociedadeativa.github.io/noticias/camara-1333235-nova-lei-garante-assistencia-i/
